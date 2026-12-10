@@ -1,0 +1,6 @@
+interface:
+  display_name: "project-debug"
+  short_description: "出现根因未知的程序故障时使用：报错、崩溃、数据不对、行为异常、启动失败，「怎么坏了」「跑不起来了」。建立证据链定位技术根因并做最小修复。"
+  default_prompt: "跑不起来了，帮我看看怎么坏了。"
+policy:
+  allow_implicit_invocation: true

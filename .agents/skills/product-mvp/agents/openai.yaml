@@ -1,0 +1,6 @@
+interface:
+  display_name: "product-mvp"
+  short_description: "从零起步、仓库尚无产品基线（无 prd/、无产品 change、无产品代码）时用户带来新产品想法时使用：「我有个想法」「从零做个 X」「第一版做多少」「MVP 怎么切」。最多六问收敛首版范围，配齐设计系统、mockup 与技术底座后生成可开发的首版 change。"
+  default_prompt: "我有个想法，帮我把第一版切出来。"
+policy:
+  allow_implicit_invocation: true

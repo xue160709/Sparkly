@@ -1,0 +1,6 @@
+interface:
+  display_name: "change-report"
+  short_description: "决策或实现类 skill 更新 change 文件后的回合收口时，或用户说「看看进展」「汇报一下」「现在到哪了」时使用。作为 view.html 的唯一撰写者输出面向决策者的精炼汇报页并自检。"
+  default_prompt: "看看进展，汇报一下现在到哪了。"
+policy:
+  allow_implicit_invocation: true

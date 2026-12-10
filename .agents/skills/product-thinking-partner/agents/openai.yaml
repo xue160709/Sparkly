@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品思辨伙伴"
+  short_description: "用户想就尚未定案的想法展开思辨讨论而非立刻落实时使用：「聊聊这个想法」「帮我挑挑毛病」「还有别的可能吗」「我在纠结」。挑战前提、上移问题层级并比较真实取舍，产出可反驳的思辨判断。"
+  default_prompt: "聊聊这个想法，帮我挑挑毛病。"
+policy:
+  allow_implicit_invocation: true

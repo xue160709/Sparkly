@@ -1,0 +1,6 @@
+interface:
+  display_name: "update-prd"
+  short_description: "需要建立或维护跨 change 的产品全貌时使用：「更新 PRD」「同步一下文档」「PRD 该更新了」「建个 PRD」，以及 change 归档时的 as-built 同步。单写 prd/**（README、architecture 与模块四件套），如实描述现状。"
+  default_prompt: "更新 PRD，同步一下文档。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Change"
+  short_description: "用户显式输入 change 口令时的兼容路由入口：转发并完整执行 product-spec 的合同。"
+  default_prompt: "change"
+policy:
+  allow_implicit_invocation: true

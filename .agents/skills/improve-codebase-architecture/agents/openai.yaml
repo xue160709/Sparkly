@@ -1,0 +1,6 @@
+interface:
+  display_name: "improve-codebase-architecture"
+  short_description: "用户要求评估既有代码的结构质量时使用：「这块代码结构怎么样」「耦合太重了」「好不好测」「AI 读不懂这块」。分析模块深度、耦合接缝、可测试性与可导航性，给出可验证的加深建议。"
+  default_prompt: "这块代码结构怎么样，耦合是不是太重了？"
+policy:
+  allow_implicit_invocation: true

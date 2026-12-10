@@ -1,0 +1,6 @@
+interface:
+  display_name: "project-verify"
+  short_description: "用户明确要求正式验收、清理 changes/deferred/ 欠账，或 verify_policy 为 blocking 的 change 实现收工时使用：「正式验收一下」「按验收标准跑一遍」「清账」。逐条执行 Given/When/Then 写入精确版本证据并核销欠账。"
+  default_prompt: "正式验收一下，按验收标准跑一遍。"
+policy:
+  allow_implicit_invocation: true

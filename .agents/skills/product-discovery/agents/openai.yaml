@@ -1,0 +1,6 @@
+interface:
+  display_name: "product-discovery"
+  short_description: "已有产品基线（prd/、change 或代码）下用户提出新想法、功能请求或优先级取舍时使用：「我想加/改 X」「能不能做 X」「A 和 B 先做哪个」「找找参考/灵感」。基于现有事实按决策熵路由探索并收敛为可确认候选。"
+  default_prompt: "我想加一个功能，先帮我把方向想清楚。"
+policy:
+  allow_implicit_invocation: true

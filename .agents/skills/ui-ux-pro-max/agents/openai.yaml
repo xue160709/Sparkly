@@ -1,0 +1,6 @@
+interface:
+  display_name: "UI UX Pro Max"
+  short_description: "已有界面需要视觉与实现层面的专业建议时使用：配色、字体、组件样式、间距布局、响应式、无障碍与性能，「不好看」「不够专业」「配色帮我调一下」。检索本地设计知识库给出可落地建议。"
+  default_prompt: "配色帮我调一下，现在不够专业。"
+policy:
+  allow_implicit_invocation: true

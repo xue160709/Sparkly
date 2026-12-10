@@ -1,0 +1,6 @@
+interface:
+  display_name: "git-commit"
+  short_description: "用户明确要求提交时使用：「提交一下」「commit 吧」「把这些改动提交了」。核对范围、按逻辑分组暂存并创建 Conventional Commit。"
+  default_prompt: "提交一下。"
+policy:
+  allow_implicit_invocation: true

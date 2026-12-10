@@ -1,0 +1,6 @@
+interface:
+  display_name: "intent-decision"
+  short_description: "关键取舍存在多个互斥终局、选错难回退且用户尚未选择时使用：「两种做法不知道选哪个」「你帮我定」而后果重大或目标互相冲突。用维度探针与路径仿真收敛 Intent Spec。"
+  default_prompt: "两种做法不知道选哪个，你帮我定。"
+policy:
+  allow_implicit_invocation: true

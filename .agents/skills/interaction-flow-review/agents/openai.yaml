@@ -1,0 +1,6 @@
+interface:
+  display_name: "interaction-flow-review"
+  short_description: "审查多步骤交互的时序与状态机时使用：「挖掘一下当前交互有什么问题」「这个流程会不会有问题」，以及异步回调、取消恢复、loading 卡住、重复提交、late event 或重启后的状态归属。检查状态机、焦点归属与失败出路闭环。"
+  default_prompt: "挖掘一下当前交互有什么问题。"
+policy:
+  allow_implicit_invocation: true

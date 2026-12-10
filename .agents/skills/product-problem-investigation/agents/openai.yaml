@@ -1,0 +1,6 @@
+interface:
+  display_name: "product-problem-investigation"
+  short_description: "用户对产品现状感到别扭或困惑、且原因不清时使用：「这里用起来很怪」「为什么会这样」「用户说不好用但不知道为什么」。从表面现象追踪用户任务、页面职责、产品对象、状态与数据的根因，再给解决方向。"
+  default_prompt: "这里用起来很怪，为什么会这样？"
+policy:
+  allow_implicit_invocation: true

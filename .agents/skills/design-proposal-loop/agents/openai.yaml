@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Dialogue"
+  short_description: "用户明确要求多个完整方案互相比较或反驳、且问题高风险或决策熵高时使用：「多给几个方案对比」「这个决定很重，多想几种做法」。让少量纵向完整方案独立形成、定向反驳，以结构门、真实分叉与探针证据收敛。"
+  default_prompt: "这个决定很重，多给几个方案对比。"
+policy:
+  allow_implicit_invocation: true

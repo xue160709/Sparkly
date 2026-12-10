@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Spec"
+  short_description: "需要把已确认产品结论落盘或推进 change 生命周期时使用：「生成 spec」「生成工单」「建个 change」「这个定了」，以及设定验收档位与归档。单写 changes/** 容器、状态机、Acceptance 与 deferred/ 台账。"
+  default_prompt: "生成 spec，把这个定了的结论记下来。"
+policy:
+  allow_implicit_invocation: true

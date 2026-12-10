@@ -1,0 +1,6 @@
+interface:
+  display_name: "product-design"
+  short_description: "方向已定、需要把它变成具体方案或界面时使用：「设计一下」「做个设计出来」「怎么设计」「页面/流程怎么安排」「出个方案/原型/mockup」。基于现有产品事实产出对象模型、业务规则、信息架构、主旅程、页面状态与 1–3 份低保真 mockup。"
+  default_prompt: "设计一下，做个方案出来。"
+policy:
+  allow_implicit_invocation: true

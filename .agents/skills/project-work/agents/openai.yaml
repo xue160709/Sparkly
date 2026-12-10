@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Work"
+  short_description: "用户下达明确的开发或目标明确的小改指令时使用：「开发吧」「开始做」「实现一下」「按方案做」「快速改一下」。有 active change 时按合同与结果型 TODO 整体实现；无 change 时经 QUICK_PATCH 资格闸直通或建档。"
+  default_prompt: "开发吧。"
+policy:
+  allow_implicit_invocation: true

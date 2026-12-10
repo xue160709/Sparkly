@@ -1,0 +1,6 @@
+interface:
+  display_name: "code-review"
+  short_description: "用户明确要求审查某个给定基点的 diff、分支或 PR 时使用：「review 一下」「看看这次改动有没有问题」「审一下这个 PR」。从固定基点分别做规范与需求兑现双轴审查。"
+  default_prompt: "review 一下这次改动有没有问题。"
+policy:
+  allow_implicit_invocation: true

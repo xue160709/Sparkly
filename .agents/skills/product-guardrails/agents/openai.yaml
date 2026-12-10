@@ -1,0 +1,6 @@
+interface:
+  display_name: "product-guardrails"
+  short_description: "用户明确划出不做的边界时使用：「这个别做」「先不碰 X」「不要 Y」「以后都别 Z」。把禁止、保留、延后与拒绝方向写入或调整 GUARDRAILS.md。"
+  default_prompt: "这个别做，先不碰这块。"
+policy:
+  allow_implicit_invocation: true

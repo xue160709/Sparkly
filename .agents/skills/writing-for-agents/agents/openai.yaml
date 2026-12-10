@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent 文档写作"
+  short_description: "用户明确要求创建或修改 Skill、.agents/docs/threads.md 或渐进披露 reference 时使用：「加个 skill」「改一下这个 skill 的写法」「description 怎么写」。设计可靠的触发指针、信息层级与完成标准。"
+  default_prompt: "加个 skill，这个 description 怎么写？"
+policy:
+  allow_implicit_invocation: true

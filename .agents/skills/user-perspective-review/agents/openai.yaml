@@ -1,0 +1,6 @@
+interface:
+  display_name: "user-perspective-review"
+  short_description: "需要用户视角、用户证据或体感判断时使用：「看一下用户的感受」「用户会怎么想/怎么用」「帮我以用户身份走一遍」「整理一下反馈」。整理真实反馈、驱动实测探索或基于 USER_PROFILE.md 模拟心声，诊断端到端旅程摩擦并严格分级。"
+  default_prompt: "看一下用户的感受。"
+policy:
+  allow_implicit_invocation: true
