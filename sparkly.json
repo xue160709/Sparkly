@@ -32,7 +32,44 @@
       },
       "id": "sparkly-1",
       "baguaType": "zhen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "空想只会放大阻力，哪怕先迈出笨拙的第一步，真实反馈也会推着你往前走。",
+          "tw": "空想只會放大阻力，哪怕先邁出笨拙的第一步，真實回饋也會推著你往前走。",
+          "en": "Overthinking magnifies friction; even a clumsy first step generates real feedback that pulls you forward.",
+          "ja": "考えすぎるほど抵抗感は膨らむ。不格好でも最初の一歩を踏み出せば、現実の反応が次を教えてくれる。",
+          "ko": "생각만 거듭할수록 저항감은 커진다. 서툴더라도 첫발을 내디뎌야 현실의 피드백이 다음 길을 열어 준다."
+        },
+        "origin": {
+          "cn": "心理学中的行动偏差与启动效应指出，动机往往诞生于开始之后，而非等待之中。",
+          "tw": "心理學中的行動偏差與啟動效應指出，動機往往誕生於開始之後，而非等待之中。",
+          "en": "Behavioral psychology shows that motivation usually follows action rather than preceding it.",
+          "ja": "行動心理学の「作業興奮」が示す通り、やる気は待って湧くものではなく動き出した後に生まれる。",
+          "ko": "행동심리학의 작업 흥분 원리가 말하듯 동기는 기다릴 때가 아니라 움직이기 시작한 뒤에 생긴다."
+        },
+        "practice": {
+          "cn": "面对拖延已久的方案，先用十分钟写出一版粗糙提纲，再决定怎么改。",
+          "tw": "面對拖延已久的方案，先用十分鐘寫出一版粗糙大綱，再決定怎麼改。",
+          "en": "For a proposal you keep postponing, spend ten minutes drafting an ugly outline before editing a word.",
+          "ja": "先延ばしにしている企画書は、まず10分だけ荒い骨子を書き出してから修正を考えよう。",
+          "ko": "미뤄 둔 기획서가 있다면 완벽을 따지기 전에 10분만 투자해 거친 목차부터 적어 보자."
+        },
+        "pitfall": {
+          "cn": "别把它当成盲目蛮干的借口，方向全错时跑得越快返工越惨。",
+          "tw": "別把它當成盲目蠻幹的藉口，方向全錯時跑得越快返工越慘。",
+          "en": "Don't confuse bias to action with reckless rushing; sprinting in the wrong direction only multiplies rework.",
+          "ja": "無計画な突進の言い訳にしてはいけない。方向が違えば速く動くほど手戻りが増える。",
+          "ko": "무작정 밀어붙이는 핑계로 삼지 마라. 방향이 틀리면 빨리 움직일수록 수습 비용만 커진다."
+        },
+        "prompt": {
+          "cn": "此刻哪件事你已经想了三天，却连五分钟都没动手？",
+          "tw": "此刻哪件事你已經想了三天，卻連五分鐘都沒動手？",
+          "en": "What have you been mulling over for three days without giving it even five minutes of real work?",
+          "ja": "もう三日も考え続けているのに、まだ5分すら手を付けていないことは何だろう？",
+          "ko": "벌써 사흘째 머릿속으로만 굴리면서 정작 5분도 착수하지 않은 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -51,7 +88,44 @@
       },
       "id": "sparkly-2",
       "baguaType": "qian",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "人脑极易高估付出、低估拖延，把进度摊在表格里才能看清真实推进。",
+          "tw": "人腦極易高估付出、低估拖延，把進度攤在表格裡才能看清真實推進。",
+          "en": "Our minds overestimate effort and hide drift; a visible tracker forces honesty about actual progress.",
+          "ja": "人は努力を過大評価し停滞を見落としがちだ。表に可視化して初めて本当の前進が見える。",
+          "ko": "사람의 뇌는 노력은 과대평가하고 지연은 감춘다. 표로 드러내야 진짜 진척이 보인다."
+        },
+        "origin": {
+          "cn": "管理学名言「无法衡量就无法改进」与心理学的自我监控效应，都强调可视化反馈的力量。",
+          "tw": "管理學名言「無法衡量就無法改進」與心理學的自我監控效應，都強調視覺化回饋的力量。",
+          "en": "Rooted in self-monitoring psychology and the management maxim that what gets measured gets managed.",
+          "ja": "「測定できないものは改善できない」という経営原則と、心理学のセルフモニタリング効果に由来する。",
+          "ko": "‘측정할 수 없으면 관리할 수 없다’는 경영 격언과 심리학의 자기 모니터링 효과에서 비롯됐다."
+        },
+        "practice": {
+          "cn": "给正在推进的项目建一张极简看板，每周五花三分钟更新百分比和卡点。",
+          "tw": "給正在推進的專案建一張極簡看板，每週五花三分鐘更新百分比和卡點。",
+          "en": "Keep a minimal scorecard for your key project and spend three minutes every Friday logging progress and blockers.",
+          "ja": "進行中の案件に簡単な進捗表を作り、毎週金曜に3分だけ達成率と詰まりを記録しよう。",
+          "ko": "진행 중인 프로젝트에 간단한 진척표를 두고 매주 금요일 3분만 들여 진행률과 병목을 기록해 보자."
+        },
+        "pitfall": {
+          "cn": "警惕沉迷美化表格和打卡，把「记录进度」误当成了「推进进度」。",
+          "tw": "警惕沉迷美化表格和打卡，把「記錄進度」誤當成了「推進進度」。",
+          "en": "Beware of polishing spreadsheets and checking boxes until tracking replaces doing the actual work.",
+          "ja": "表を綺麗に飾ること自体に満足し、「記録すること」を「前に進むこと」と錯覚してはいけない。",
+          "ko": "표를 예쁘게 꾸미고 체크하는 데 빠져 ‘기록’을 ‘성과’로 착각하지 않도록 경계하라."
+        },
+        "prompt": {
+          "cn": "你口头上说「一直在做」的目标，上周实际推进了多少？",
+          "tw": "你口頭上說「一直在做」的目標，上週實際推進了多少？",
+          "en": "For the goal you claim to be working on, how much measurable ground did you actually cover last week?",
+          "ja": "「ずっと取り組んでいる」と言うその目標、先週は具体的にどれだけ進んだだろうか？",
+          "ko": "입버릇처럼 ‘계속 하고 있다’고 말하는 그 목표, 지난주 실제로 얼마나 진전됐는가?"
+        }
+      }
     },
     {
       "title": {
@@ -70,7 +144,44 @@
       },
       "id": "sparkly-3",
       "baguaType": "kun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "微小优势在时间轴上会滚雪球，前期几乎看不见变化，越到后期差距越悬殊。",
+          "tw": "微小優勢在時間軸上會滾雪球，前期幾乎看不見變化，越到後期差距越懸殊。",
+          "en": "Small daily gains look invisible early on, yet compound into an overwhelming gap over time.",
+          "ja": "日々のわずかな積み上げは序盤こそ見えにくいが、時間が経つほど雪だるま式に決定的な差を生む。",
+          "ko": "하루의 작은 개선은 초반엔 티가 나지 않지만 시간이 쌓일수록 압도적인 격차로 불어난다."
+        },
+        "origin": {
+          "cn": "源自金融复利公式，被《原子习惯》用 1.01 的 365 次方普及为成长隐喻。",
+          "tw": "源自金融複利公式，被《原子習慣》用 1.01 的 365 次方普及為成長隱喻。",
+          "en": "Borrowed from finance and popularized by James Clear in Atomic Habits using the 1.01^365 ≈ 37.78 curve.",
+          "ja": "金融の複利計算に由来し、ジェームズ・クリアーの『原子習慣』が1.01の365乗で広めた成長の比喩。",
+          "ko": "금융의 복리 공식에서 나와 제임스 클리어가 《아주 작은 습관의 힘》에서 1.01^365로 널리 알린 비유다."
+        },
+        "practice": {
+          "cn": "选一项能跨年沉淀的技能，每天固定投入二十分钟并持续输出可复用笔记。",
+          "tw": "選一項能跨年沉澱的技能，每天固定投入二十分鐘並持續輸出可複用筆記。",
+          "en": "Pick one skill that stacks across years, invest twenty daily minutes, and save reusable notes as you go.",
+          "ja": "数年単位で資産になるスキルを一つ選び、毎日20分だけ続けて再利用できるメモを残そう。",
+          "ko": "몇 년 뒤에도 남는 기술 하나를 골라 매일 20분씩 투자하고 재사용할 수 있는 기록을 쌓아 가자."
+        },
+        "pitfall": {
+          "cn": "别把机械重复当复利，每天原地踏步一万次，一年后还是原地。",
+          "tw": "別把機械重複當複利，每天原地踏步一萬次，一年後還是原地。",
+          "en": "Mindless repetition doesn't compound; repeating the same mistakes every day only entrenches stagnation.",
+          "ja": "思考停止の反復は複利にならない。同じやり方を惰性で繰り返しても一年後は元のままだ。",
+          "ko": "생각 없는 반복은 복리가 아니다. 같은 방식을 제자리걸음으로 되풀이하면 1년 뒤에도 그 자리다."
+        },
+        "prompt": {
+          "cn": "你现在的日常习惯里，哪一个正在悄悄产生「负复利」？",
+          "tw": "你現在的日常習慣裡，哪一個正在悄悄產生「負複利」？",
+          "en": "Which quiet habit in your current routine is silently compounding against you?",
+          "ja": "今のあなたの生活習慣の中で、静かに「負の複利」を生んでいるものはどれだろう？",
+          "ko": "지금 당신의 일상 습관 중 조용히 ‘마이너스 복리’를 만들고 있는 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -89,7 +200,44 @@
       },
       "id": "sparkly-4",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "把一次成败看作能力快照而非终身判决，才能从失误里榨出真正有用的升级线索。",
+          "tw": "把一次成敗看作能力快照而非終身判決，才能從失誤裡榨出真正有用的升級線索。",
+          "en": "Treating outcomes as snapshots rather than verdicts turns setbacks into usable data for upgrading your skill.",
+          "ja": "一度の成否を才能の宣告ではなく現在地の記録と捉えることで、失敗から次の伸びしろを引き出せる。",
+          "ko": "한 번의 성패를 능력의 최종 판결이 아니라 현재 스냅샷으로 봐야 실수에서 성장 단서를 건질 수 있다."
+        },
+        "origin": {
+          "cn": "由斯坦福心理学家卡罗尔·德韦克提出，用来区分「成长型思维」与「固定型思维」。",
+          "tw": "由史丹佛心理學家卡蘿·杜維克提出，用來區分「成長型思維」與「固定型思維」。",
+          "en": "Coined by Stanford psychologist Carol Dweck to contrast growth mindsets with fixed beliefs about talent.",
+          "ja": "スタンフォード大学の心理学者キャロル・ドゥエックが、硬直マインドセットとの対比で提唱した概念。",
+          "ko": "스탠퍼드 심리학자 캐럴 드웩이 고정 마인드셋과 대비되는 성장 마인드셋 개념으로 제시했다."
+        },
+        "practice": {
+          "cn": "下次方案被打回时，先问「哪块假设没验证」，而不是急着怀疑「我是不是不行」。",
+          "tw": "下次方案被打回時，先問「哪塊假設沒驗證」，而不是急著懷疑「我是不是不行」。",
+          "en": "When your work gets rejected, ask which assumption failed rather than questioning whether you are cut out for it.",
+          "ja": "企画が差し戻されたら「自分はダメだ」と落ち込む前に、どの仮説の検証が甘かったかを洗い出そう。",
+          "ko": "제안이 반려됐을 때 ‘나는 안 되나’ 자책하기 전에 어떤 가설이 검증되지 않았는지부터 따져 보자."
+        },
+        "pitfall": {
+          "cn": "成长导向不是给烂结果找安慰，没有策略调整的苦干只会让你感动自己。",
+          "tw": "成長導向不是給爛結果找安慰，沒有策略調整的苦幹只會讓你感動自己。",
+          "en": "Praising effort without changing strategy turns growth mindset into a cozy excuse for poor results.",
+          "ja": "結果が出ないことを「頑張ったからいい」と慰める道具ではない。戦略を変えない努力は自己満足だ。",
+          "ko": "성장 마인드셋은 부진한 결과를 위로하는 면죄부가 아니다. 전략 수정 없는 노력은 자기위안에 불과하다."
+        },
+        "prompt": {
+          "cn": "最近哪次受挫，你其实只是回避了复盘，却用「我尽力了」草草翻篇？",
+          "tw": "最近哪次受挫，你其實只是迴避了覆盤，卻用「我盡力了」草草翻篇？",
+          "en": "Which recent setback did you brush off with 'I tried my best' instead of examining what actually broke?",
+          "ja": "最近の挫折の中で、振り返りから逃げて「やるだけはやった」と片付けた出来事はないか？",
+          "ko": "최근 겪은 좌절 중 원인 분석은 피한 채 ‘최선을 다했다’로 덮어 버린 일은 없는가?"
+        }
+      }
     },
     {
       "title": {
@@ -108,7 +256,44 @@
       },
       "id": "sparkly-5",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "经历本身不会自动变成经验，只有经过拆解和提炼的经历，才会在下次救你一命。",
+          "tw": "經歷本身不會自動變成經驗，只有經過拆解和提煉的經歷，才會在下次救你一命。",
+          "en": "Experience alone doesn't teach; only examined experience turns into judgment you can reuse next time.",
+          "ja": "経験はただ積むだけでは知恵にならない。分解し言語化して初めて、次の判断を助ける資産になる。",
+          "ko": "경험 자체는 자동으로 실력이 되지 않는다. 뜯어보고 정리한 경험만 다음 결정의 무기가 된다."
+        },
+        "origin": {
+          "cn": "「复盘」源自围棋赛后重演棋局，后被美军行动后回顾（AAR）与现代管理广泛采用。",
+          "tw": "「覆盤」源自圍棋賽後重演棋局，後被美軍行動後回顧（AAR）與現代管理廣泛採用。",
+          "en": "Drawn from Go post-game reviews and the U.S. Army's After-Action Review (AAR) practice.",
+          "ja": "囲碁の対局後に手順を並べ直す「感想戦」や、米軍の事後検証（AAR）に由来する習慣。",
+          "ko": "바둑 대국 뒤 수순을 되짚는 복기와 미군의 사후강평(AAR)에서 현대 조직으로 확산된 습관이다."
+        },
+        "practice": {
+          "cn": "重要项目结束 48 小时内，只写三栏：预期是什么、实际发生了什么、下次改哪一条。",
+          "tw": "重要專案結束 48 小時內，只寫三欄：預期是什麼、實際發生了什麼、下次改哪一條。",
+          "en": "Within 48 hours of finishing a milestone, write three lines: expected, actual, and one concrete rule to change.",
+          "ja": "大きな仕事が終わって48時間以内に「想定・結果・次に変える一点」の3行だけ書き残そう。",
+          "ko": "중요한 일이 끝난 뒤 48시간 안에 예상·실제·다음에 바꿀 한 가지만 세 줄로 적어 두자."
+        },
+        "pitfall": {
+          "cn": "复盘最怕沦为事后追责会或自我批斗，情绪发泄完，下次照样踩同一个坑。",
+          "tw": "覆盤最怕淪為事後追責會或自我批鬥，情緒發洩完，下次照樣踩同一個坑。",
+          "en": "Reviews fail when they devolve into blame games or self-flagellation without changing a single behavior.",
+          "ja": "犯人捜しや自己否定で終わる振り返りは無意味だ。感情だけ吐き出しても同じ罠にまた落ちる。",
+          "ko": "복기가 남 탓이나 자책으로 흐르면 소용없다. 감정만 소모하고 나면 다음에도 같은 함정에 빠진다."
+        },
+        "prompt": {
+          "cn": "过去半年里，你反复踩了两次以上的同一个坑是什么？",
+          "tw": "過去半年裡，你反覆踩了兩次以上的同一個坑是什麼？",
+          "en": "What exact mistake have you repeated at least twice in the past six months?",
+          "ja": "この半年で、二度以上くり返してしまった同じ失敗は何だろうか？",
+          "ko": "지난 반년 동안 두 번 이상 반복해서 빠진 똑같은 실수는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -127,7 +312,44 @@
       },
       "id": "sparkly-6",
       "baguaType": "zhen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "随手解决两分钟内的小事，能立刻清空大脑后台内存，避免琐事滚成心理负担。",
+          "tw": "隨手解決兩分鐘內的小事，能立刻清空大腦背景記憶體，避免瑣事滾成心理負擔。",
+          "en": "Clearing two-minute tasks on the spot frees mental RAM before tiny errands snowball into background dread.",
+          "ja": "2分で片付く用事をその場で済ませれば、脳のメモリを食う未完了タスクの雪だるまを防げる。",
+          "ko": "2분 안에 끝나는 일을 바로 처리하면 머릿속 백그라운드 부담이 눈덩이처럼 불어나는 걸 막을 수 있다."
+        },
+        "origin": {
+          "cn": "出自戴维·艾伦《搞定》（GTD）时间管理体系，核心是降低任务记录与切换的摩擦成本。",
+          "tw": "出自大衛·艾倫《搞定》（GTD）時間管理體系，核心是降低任務記錄與切換的摩擦成本。",
+          "en": "From David Allen's Getting Things Done (GTD), designed to avoid tracking overhead larger than the task itself.",
+          "ja": "デビッド・アレンの『GTD』で提唱された原則で、管理の手間が実行より重くなるのを防ぐ知恵。",
+          "ko": "데이비드 앨런의 《끝도 없는 일 깔끔하게 해치우기(GTD)》에서 관리 비용이 실행보다 커지는 걸 막기 위해 제시됐다."
+        },
+        "practice": {
+          "cn": "每天集中处理消息的窗口里，凡是两分钟能回复或确认的邮件，当场发完不留待办。",
+          "tw": "每天集中處理訊息的視窗裡，凡是兩分鐘能回覆或確認的郵件，當場發完不留待辦。",
+          "en": "During your designated inbox block, answer or confirm every two-minute message right away instead of flagging it.",
+          "ja": "メールやチャットをまとめて確認する時間帯に、2分で返せる連絡はその場で完結させよう。",
+          "ko": "메시지를 몰아 보는 시간대에 2분 안에 답장·확인할 수 있는 건 보류하지 말고 그 자리에서 끝내자."
+        },
+        "pitfall": {
+          "cn": "深度工作时段千万别用它，否则每隔十分钟回一条「两分钟消息」，一整天全碎了。",
+          "tw": "深度工作時段千萬別用它，否則每隔十分鐘回一條「兩分鐘訊息」，一整天全碎了。",
+          "en": "Never apply it during deep work; answering 'quick two-minute pings' all day shatters real concentration.",
+          "ja": "集中作業中に使うと逆効果だ。「2分だけ」と割り込みに応じ続ければ、一日が細切れになる。",
+          "ko": "깊은 집중 시간에 쓰면 독이 된다. ‘2분짜리’ 연락을 수시로 받다 보면 하루가 산산조각 난다."
+        },
+        "prompt": {
+          "cn": "你待办清单里躺着哪件两分钟就能搞定、却已经烦了你一周的小事？",
+          "tw": "你待辦清單裡躺著哪件兩分鐘就能搞定、卻已經煩了你一週的小事？",
+          "en": "Which two-minute chore has been sitting on your to-do list and nagging you all week?",
+          "ja": "2分で終わるのに、一週間もToDoリストに居座って気になり続けている用事はどれ？",
+          "ko": "2분이면 끝나는데도 일주일째 할 일 목록에 남아 신경을 긁고 있는 작은 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -146,7 +368,44 @@
       },
       "id": "sparkly-7",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "注意力是有限预算，主动删掉可有可无的人事物，核心目标才有空间长出来。",
+          "tw": "注意力是有限預算，主動刪掉可有可無的人事物，核心目標才有空間長出來。",
+          "en": "Attention is a finite budget; cutting what merely clutters your life creates room for what truly matters.",
+          "ja": "注意力は有限の予算だ。なくても困らないモノや関係を削って初めて、核となる目標に余白が生まれる。",
+          "ko": "주의력은 한정된 예산이다. 없어도 되는 것들을 먼저 덜어내야 핵심 목표가 자랄 공간이 생긴다."
+        },
+        "origin": {
+          "cn": "由日本整理咨询师山下英子提出，「断绝、舍弃、脱离」本是借整理物品校准内心执念。",
+          "tw": "由日本整理諮詢師山下英子提出，「斷絕、捨棄、脫離」本是借整理物品校準內心執念。",
+          "en": "Coined by Japanese organizer Hideko Yamashita (Danshari) as a practice of releasing attachment through decluttering.",
+          "ja": "日本の整理コンサルタント山下英子が提唱した概念で、モノの手放しを通じて執着を整える思想。",
+          "ko": "일본 정리 컨설턴트 야마시타 히데코가 물건을 비우며 집착을 내려놓는 수련으로 제시한 개념이다."
+        },
+        "practice": {
+          "cn": "月底检视一次日历和订阅，至少退出一个无效群、取消一项早就没在看的付费服务。",
+          "tw": "月底檢視一次行事曆和訂閱，至少退出一個無效群、取消一項早就沒在看的付費服務。",
+          "en": "Audit your calendar and subscriptions at month-end; leave one noisy chat and cancel one unused service.",
+          "ja": "月末に予定表とサブスクを見直し、意味のないグループを一つ抜け、使っていない課金を一つ解約しよう。",
+          "ko": "월말마다 일정과 구독 목록을 점검해 불필요한 단톡방 하나를 나가고 안 쓰는 유료 서비스 하나를 해지하자."
+        },
+        "pitfall": {
+          "cn": "别把断舍离变成逃避磨合的冷漠借口，真正重要的关系和难题需要经营而非一删了之。",
+          "tw": "別把斷捨離變成逃避磨合的冷漠藉口，真正重要的關係和難題需要經營而非一刪了之。",
+          "en": "Don't weaponize decluttering to dodge hard conversations; vital relationships need repair, not abrupt deletion.",
+          "ja": "向き合うべき課題や大切な人との擦り合わせまで「断捨離」の名で切り捨ててはいけない。",
+          "ko": "단사리를 갈등 회피의 핑계로 쓰지 마라. 진짜 소중한 관계와 과제는 삭제가 아니라 조율이 필요하다."
+        },
+        "prompt": {
+          "cn": "如果明天必须砍掉你每周投入的 20% 事务，最该先删哪一项？",
+          "tw": "如果明天必須砍掉你每週投入的 20% 事務，最該先刪哪一項？",
+          "en": "If you had to cut 20% of your weekly commitments tomorrow, which one deserves to go first?",
+          "ja": "明日から毎週の予定を2割削らなければならないとしたら、最初に手放すべきものは何だろう？",
+          "ko": "내일부터 매주 쓰는 시간의 20%를 잘라내야 한다면 가장 먼저 빼야 할 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -165,7 +424,44 @@
       },
       "id": "sparkly-8",
       "baguaType": "qian",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "让人瘫痪的往往不是任务太难，而是颗粒度太大，拆到下一步具体动作就能立刻破局。",
+          "tw": "讓人癱瘓的往往不是任務太難，而是顆粒度太大，拆到下一步具體動作就能立刻破局。",
+          "en": "We stall not because goals are impossible, but because they are too chunky to act on until broken down.",
+          "ja": "動けなくなる原因は難易度よりも粒度の粗さにある。次の具体的な一手に砕けば突破口が開く。",
+          "ko": "우리를 멈추게 하는 건 난이도보다 덩어리 크기다. 당장 실행할 수 있는 동작 단위로 쪼개야 움직인다."
+        },
+        "origin": {
+          "cn": "源自工程管理的工作分解结构（WBS）与认知负荷理论，通过降低单步复杂度消除畏难情绪。",
+          "tw": "源自工程管理的工作分解結構（WBS）與認知負荷理論，透過降低單步複雜度消除畏難情緒。",
+          "en": "Grounded in Work Breakdown Structures (WBS) and cognitive load theory to reduce overwhelm per step.",
+          "ja": "プロジェクト管理のWBSと認知負荷理論に基づき、一歩あたりの負担を軽くして心理的障壁を下げる手法。",
+          "ko": "프로젝트 관리의 작업분할구조(WBS)와 인지 부하 이론에서 나와 한 단계의 부담을 낮추는 기법이다."
+        },
+        "practice": {
+          "cn": "把「写完季度报告」改成「导出数据、列三个结论、补齐两张图」，每步控制在半小时内。",
+          "tw": "把「寫完季度報告」改成「匯出數據、列三個結論、補齊兩張圖」，每步控制在半小時內。",
+          "en": "Replace 'finish quarterly report' with 'export data, draft three takeaways, build two charts,' each under 30 minutes.",
+          "ja": "「四半期報告を書く」を「データ抽出・結論3点・図表2枚」と30分単位の作業に分解しよう。",
+          "ko": "‘분기 보고서 작성’을 ‘데이터 추출·핵심 결론 3개·차트 2장’처럼 30분짜리 단계로 쪼개 보자."
+        },
+        "pitfall": {
+          "cn": "拆得太碎却不排先后顺序，只会制造一份长得令人窒息的清单，越看越不想动。",
+          "tw": "拆得太碎卻不排先後順序，只會製造一份長得令人窒息的清單，越看越不想動。",
+          "en": "Over-splitting into fifty unordered micro-tasks creates a suffocating checklist that drains momentum.",
+          "ja": "優先順位もつけずに細かく刻みすぎると、果てしないリストを眺めるだけで疲弊してしまう。",
+          "ko": "우선순위 없이 지나치게 잘게 쪼개기만 하면 끝없는 목록에 질려 오히려 실행 의욕이 꺾인다."
+        },
+        "prompt": {
+          "cn": "你眼下最怵的那个大目标，拆成今天就能做完的第一小步是什么？",
+          "tw": "你眼下最怵的那個大目標，拆成今天就能做完的第一小步是什麼？",
+          "en": "What is the single smallest step of your most intimidating goal that you could finish today?",
+          "ja": "今いちばん気が重い大きな目標を、今日中に終えられる最小の一歩にすると何になる？",
+          "ko": "지금 가장 막막한 큰 목표를 오늘 안에 끝낼 수 있는 첫 번째 작은 단계로 쪼개면 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -184,7 +480,44 @@
       },
       "id": "sparkly-9",
       "baguaType": "zhen",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "完美不是闭门憋出来的，而是拿粗糙初稿去撞真实世界，再一轮轮打磨出来的。",
+          "tw": "完美不是閉門憋出來的，而是拿粗糙初稿去撞真實世界，再一輪輪打磨出來的。",
+          "en": "Excellence rarely emerges in isolation; it is shaped by exposing rough drafts to reality and refining fast.",
+          "ja": "完成度は机上でこねて高まるものではない。粗い初版を現実に出し、反応を受けて磨くことで育つ。",
+          "ko": "완성도는 방 안에서 혼자 고민한다고 나오지 않는다. 거친 초안을 현실에 부딪혀 고쳐 갈 때 자란다."
+        },
+        "origin": {
+          "cn": "源自敏捷开发与埃里克·莱斯《精益创业》的「构建—衡量—学习」小步验证循环。",
+          "tw": "源自敏捷開發與艾瑞克·萊斯《精實創業》的「建構—衡量—學習」小步驗證循環。",
+          "en": "Inspired by Agile software development and Eric Ries's Lean Startup build-measure-learn loop.",
+          "ja": "アジャイル開発やエリック・リースの『リーン・スタートアップ』が説く「構築・計測・学習」の循環。",
+          "ko": "애자일 개발과 에릭 리스의 《린 스타트업》이 제시한 ‘만들기-측정-학습’ 순환에서 유래했다."
+        },
+        "practice": {
+          "cn": "新想法别等做到 100 分再亮相，做到 60 分就找三位真实用户试一试，记下他们皱眉的地方。",
+          "tw": "新想法別等做到 100 分再亮相，做到 60 分就找三位真實用戶試一試，記下他們皺眉的地方。",
+          "en": "Show a 60% prototype to three real users before polishing, and note the exact moments they hesitate.",
+          "ja": "100点を目指す前に60点の試作を3人に見せ、相手が迷ったり眉をひそめたりした箇所を直そう。",
+          "ko": "100점을 기다리지 말고 60점짜리 시안을 실제 사용자 세 명에게 보여 준 뒤 막히는 지점을 고치자."
+        },
+        "pitfall": {
+          "cn": "别把「先完成」当成交付半成品敷衍他人的挡箭牌，底线质量与核心可用性不能省。",
+          "tw": "別把「先完成」當成交付半成品敷衍他人的擋箭牌，底線品質與核心可用性不能省。",
+          "en": "Don't use 'done is better than perfect' to excuse sloppy work that breaks core trust or basic usability.",
+          "ja": "「まず出す」を言い訳に雑な半製品を押し付けてはいけない。最低限の品質と誠意は不可欠だ。",
+          "ko": "‘일단 완료’를 핑계로 허술한 결과물을 떠넘기지 마라. 기본 품질과 핵심 기능은 타협 대상이 아니다."
+        },
+        "prompt": {
+          "cn": "你手里哪件事其实已经够 60 分可以拿去试水，却还在自己反复抠细节？",
+          "tw": "你手裡哪件事其實已經夠 60 分可以拿去試水，卻還在自己反覆摳細節？",
+          "en": "What work in your hands is already at 60% and ready for feedback while you keep tweaking tiny details?",
+          "ja": "もう60点の出来で試せる段階なのに、細部ばかりいじって外に出していないものは何だろう？",
+          "ko": "이미 60점 수준이라 피드백을 받아 봐도 되는데 혼자 사소한 디테일만 만지작거리는 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -203,7 +536,44 @@
       },
       "id": "sparkly-10",
       "baguaType": "qian",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "忙碌不等于有效，把最清醒的精力留给决定全局的一两件事，比清空十件杂事值钱得多。",
+          "tw": "忙碌不等於有效，把最清醒的精力留給決定全局的一兩件事，比清空十件雜事值錢得多。",
+          "en": "Busyness isn't impact; reserving your sharpest hours for one or two decisive tasks beats clearing ten minor ones.",
+          "ja": "忙しさは成果ではない。雑務を10件片付けるより、大局を左右する1〜2件に最も冴えた頭を使うべきだ。",
+          "ko": "바쁨이 성과는 아니다. 잡무 열 개를 치우는 것보다 판을 바꾸는 한두 가지에 가장 맑은 에너지를 써야 한다."
+        },
+        "origin": {
+          "cn": "源自史蒂芬·柯维《高效能人士的七个习惯》第三习惯与艾森豪威尔重要紧急四象限。",
+          "tw": "源自史蒂芬·柯維《與成功有約》第三習慣與艾森豪重要緊急四象限。",
+          "en": "Rooted in Stephen Covey's 'Put First Things First' and the Eisenhower importance-urgency matrix.",
+          "ja": "スティーブン・コヴィー『7つの習慣』の第3の習慣と、アイゼンハワーのマトリクスに由来する。",
+          "ko": "스티븐 코비의 《성공하는 사람들의 7가지 습관》과 아이젠하워의 중요·긴급 매트릭스에서 나왔다."
+        },
+        "practice": {
+          "cn": "每天开工前先写下唯一一件「今天只做成它就算赢」的事，做完前不碰低价值杂活。",
+          "tw": "每天開工前先寫下唯一一件「今天只做成它就算贏」的事，做完前不碰低價值雜活。",
+          "en": "Before opening chat each morning, name the one task that makes today a win and protect it until done.",
+          "ja": "始業前に「今日これだけ終われば勝ち」という1件を決め、終えるまで低優先の雑務に触れないでおこう。",
+          "ko": "아침 업무 시작 전 ‘오늘 이것만 끝내면 성공’인 일 하나를 정하고 끝내기 전까지 잡무를 미뤄 두자."
+        },
+        "pitfall": {
+          "cn": "最隐蔽的陷阱是把「别人催得急的事」误当成「对你真正重要的事」。",
+          "tw": "最隱蔽的陷阱是把「別人催得急的事」誤當成「對你真正重要的事」。",
+          "en": "The subtlest trap is mistaking someone else's loud urgency for your own true priority.",
+          "ja": "他人が急かしてくる「緊急の用事」を、自分にとって「重要な仕事」と取り違えるのが一番の罠だ。",
+          "ko": "가장 흔한 함정은 남이 급하게 재촉하는 일을 내게 진짜 중요한 일로 착각하는 것이다."
+        },
+        "prompt": {
+          "cn": "如果今天只允许你完成一件事，你会把哪件事放上第一位？",
+          "tw": "如果今天只允許你完成一件事，你會把哪件事放上第一位？",
+          "en": "If you were only allowed to finish one thing today, what would earn the top slot?",
+          "ja": "もし今日たった一つしか終わらせられないとしたら、あなたはどれを最優先に置く？",
+          "ko": "오늘 단 한 가지 일만 끝낼 수 있다면 당신은 무엇을 맨 위에 올리겠는가?"
+        }
+      }
     },
     {
       "title": {
@@ -222,7 +592,44 @@
       },
       "id": "sparkly-11",
       "baguaType": "dui",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "漫长征途容易耗光耐心，在中途埋下可见的小奖励，大脑才愿意把坚持变成习惯。",
+          "tw": "漫長征途容易耗光耐心，在中途埋下可見的小獎勵，大腦才願意把堅持變成習慣。",
+          "en": "Long journeys drain willpower; placing small milestones with rewards teaches your brain to keep showing up.",
+          "ja": "長い道のりは気力を削ぐ。途中に小さなご褒美を置いてこそ、脳は継続を快感として学習する。",
+          "ko": "긴 여정은 의지력을 고갈시킨다. 중간마다 작은 보상을 심어 두어야 뇌가 지속을 습관으로 받아들인다."
+        },
+        "origin": {
+          "cn": "基于行为心理学的多巴胺奖赏回路与操作性条件反射，即时正反馈能显著提升行动粘性。",
+          "tw": "基於行為心理學的多巴胺獎賞迴路與操作性條件反射，即時正回饋能顯著提升行動黏性。",
+          "en": "Grounded in behavioral conditioning and dopamine reward loops, where timely reinforcement sustains habits.",
+          "ja": "行動心理学のオペラント条件づけとドーパミン報酬系に基づき、適時の正の強化が継続力を高める。",
+          "ko": "행동심리학의 조작적 조건형성과 도파민 보상 회로에 기반해 적시 보상이 지속력을 높인다."
+        },
+        "practice": {
+          "cn": "写完一个棘手模块后，合上电脑去喝杯喜欢的咖啡或散步十五分钟，明确告诉自己这是奖赏。",
+          "tw": "寫完一個棘手模組後，合上電腦去喝杯喜歡的咖啡或散步十五分鐘，明確告訴自己這是獎賞。",
+          "en": "After finishing a tough section, close your laptop for a favorite coffee or 15-minute walk and savor it consciously.",
+          "ja": "難しいパートを書き終えたらPCを閉じ、好きなコーヒーや15分の散歩を「達成のご褒美」として味わおう。",
+          "ko": "까다로운 구간을 끝냈다면 노트북을 닫고 좋아하는 커피나 15분 산책을 의식적인 보상으로 즐겨 보자."
+        },
+        "pitfall": {
+          "cn": "别选与目标背道而驰的奖励，比如减脂刚跑完步就大吃一顿，或还没完成就提前透支快乐。",
+          "tw": "別選與目標背道而馳的獎勵，比如減脂剛跑完步就大吃一頓，或還沒完成就提前透支快樂。",
+          "en": "Avoid rewards that sabotage the goal itself—or claiming the treat before the milestone is actually reached.",
+          "ja": "目標を壊す報酬や、達成前のフライングご褒美は逆効果だ。努力の成果を自分で打ち消してしまう。",
+          "ko": "목표를 망치는 보상이나 달성 전에 미리 당겨 쓰는 보상은 피하라. 공들인 노력을 스스로 무너뜨린다."
+        },
+        "prompt": {
+          "cn": "你最近完成的一件辛苦事，有好好停下来犒劳过自己吗？",
+          "tw": "你最近完成的一件辛苦事，有好好停下來犒勞過自己嗎？",
+          "en": "Did you pause to genuinely celebrate the last hard thing you finished, or just rush to the next task?",
+          "ja": "最近やり遂げた大変な仕事に対して、きちんと立ち止まって自分を労ってあげただろうか？",
+          "ko": "최근 해낸 고된 일에 대해 잠시 멈춰 스스로를 제대로 칭찬하고 보상해 주었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -241,7 +648,44 @@
       },
       "id": "sparkly-12",
       "baguaType": "kun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "用短而明确的计时把专注和休息切开，既能骗过大脑的畏难，又能防止久坐透支。",
+          "tw": "用短而明確的計時把專注和休息切開，既能騙過大腦的畏難，又能防止久坐透支。",
+          "en": "Short, bounded focus sprints lower the resistance to start while scheduled breaks prevent mental burnout.",
+          "ja": "短い時間で集中と休憩をはっきり区切ることで、着手への抵抗を下げつつ脳のオーバーヒートを防げる。",
+          "ko": "짧고 명확한 시간 단위로 집중과 휴식을 가르면 시작 부담은 줄고 두뇌 과열도 막을 수 있다."
+        },
+        "origin": {
+          "cn": "由意大利人弗朗西斯科·西里洛在 1980 年代末用一枚番茄形状厨房定时器发明。",
+          "tw": "由義大利人法蘭西斯科·西里洛在 1980 年代末用一枚番茄形狀廚房計時器發明。",
+          "en": "Invented in the late 1980s by Francesco Cirillo using a tomato-shaped kitchen timer while studying.",
+          "ja": "1980年代末、イタリアのフランチェスコ・シリロがトマト型のキッチンタイマーを使って考案した時間術。",
+          "ko": "1980년대 말 이탈리아의 프란체스코 시릴로가 토마토 모양 주방 타이머로 공부하며 고안한 기법이다."
+        },
+        "practice": {
+          "cn": "遇到不想开工的硬骨头，手机开飞行模式定 25 分钟闹钟，只求熬完这一轮再决定续不续。",
+          "tw": "遇到不想開工的硬骨頭，手機開飛航模式定 25 分鐘鬧鐘，只求熬完這一輪再決定續不續。",
+          "en": "When dreading a tough task, put your phone on airplane mode for one 25-minute sprint and commit only to that round.",
+          "ja": "気の進まない難題ほどスマホを機内モードにして25分だけ計り、まずは1セット終えることだけ狙おう。",
+          "ko": "손이 안 가는 어려운 일일수록 휴대폰을 비행기 모드로 두고 25분 한 세트만 버텨 보기로 약속하자."
+        },
+        "pitfall": {
+          "cn": "一旦真正进入深度心流，别死板地被 25 分钟铃声强行打断，工具要为人服务。",
+          "tw": "一旦真正進入深度心流，別死板地被 25 分鐘鈴聲強行打斷，工具要為人服務。",
+          "en": "Don't let a 25-minute alarm yank you out of deep flow; the timer is a starter motor, not a prison guard.",
+          "ja": "深い集中に入れた瞬間に25分のアラームで無理に中断する必要はない。手法に使われてはいけない。",
+          "ko": "깊은 몰입에 들어섰는데 25분 알람에 맞춰 억지로 끊을 필요는 없다. 도구가 주인이 되어선 안 된다."
+        },
+        "prompt": {
+          "cn": "你工作时最常在 25 分钟内打断自己的那个干扰源是什么？",
+          "tw": "你工作時最常在 25 分鐘內打斷自己的那個干擾源是什麼？",
+          "en": "What single distraction most reliably breaks your focus before 25 minutes are even up?",
+          "ja": "作業中、25分も経たないうちにあなたの集中を一番よく奪う邪魔者は何だろう？",
+          "ko": "일할 때 25분도 채 못 가서 당신의 집중을 가장 자주 끊어 놓는 방해 요소는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -260,7 +704,44 @@
       },
       "id": "sparkly-13",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "事必躬亲不是勤奋而是瓶颈，把别人做得更快更好的非核心事务交出去，才能放大你的产出。",
+          "tw": "事必躬親不是勤奮而是瓶頸，把別人做得更快更好的非核心事務交出去，才能放大你的產出。",
+          "en": "Doing everything yourself is a bottleneck, not a virtue; delegating non-core work multiplies your leverage.",
+          "ja": "何でも自分で抱え込むのは誠実さではなくボトルネックだ。得意な人に任せてこそ自分の価値が伸びる。",
+          "ko": "모든 일을 직접 하는 건 성실함이 아니라 병목이다. 비핵심 업무를 넘겨야 내 핵심 역량이 배가된다."
+        },
+        "origin": {
+          "cn": "呼应经济学中的比较优势原理，现代效率管理常将其用于个人时间与团队分工优化。",
+          "tw": "呼應經濟學中的比較優勢原理，現代效率管理常將其用於個人時間與團隊分工優化。",
+          "en": "Echoes David Ricardo's principle of comparative advantage applied to personal time and team delegation.",
+          "ja": "経済学の「比較優位」の原則に通じ、現代のチーム分業や個人時間管理で重用される考え方。",
+          "ko": "경제학의 비교우위 원리를 개인의 시간 관리와 팀 분업에 적용한 사고방식이다."
+        },
+        "practice": {
+          "cn": "算清自己的时薪与核心产出，把重复排版、家务琐事或专业外环节交给工具或更专业的人。",
+          "tw": "算清自己的時薪與核心產出，把重複排版、家務瑣事或專業外環節交給工具或更專業的人。",
+          "en": "Know your hourly leverage and hand off repetitive formatting, chores, or specialist tasks to tools or pros.",
+          "ja": "自分の時間単価と強みを把握し、定型作業や専門外の工程はツールやプロに積極的に委ねよう。",
+          "ko": "내 시간 가치와 강점을 계산해 반복 작업이나 전문 밖 영역은 도구나 전문가에게 과감히 맡겨 보자."
+        },
+        "pitfall": {
+          "cn": "核心判断力和关键客户关系绝不能外包，另外交活不给清晰标准只会换来双倍返工。",
+          "tw": "核心判斷力和關鍵客戶關係絕不能外包，另外交活不給清晰標準只會換來雙倍返工。",
+          "en": "Never outsource core judgment or key relationships—and delegating without clear criteria guarantees rework.",
+          "ja": "中核の意思決定や大切な信頼関係は外注できない。また基準を曖昧に丸投げすると倍の手戻りが起きる。",
+          "ko": "핵심 판단력과 중요한 관계는 외주 줄 수 없다. 기준 없이 떠넘기면 결국 두 배로 다시 손대야 한다."
+        },
+        "prompt": {
+          "cn": "你现在死抓着不放的哪件事，其实别人花一半时间就能做得更好？",
+          "tw": "你現在死抓著不放的哪件事，其實別人花一半時間就能做得更好？",
+          "en": "What task are you clinging to right now that someone else could finish better in half the time?",
+          "ja": "今あなたが手放せずにいる仕事の中で、他の人なら半分の時間でより上手くできることはどれ？",
+          "ko": "지금 당신이 놓지 못하고 붙잡고 있는 일 중 다른 사람이 절반의 시간으로 더 잘할 수 있는 건 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -279,7 +760,44 @@
       },
       "id": "sparkly-14",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "当任务难度刚好略高于当前能力、且没有外界打扰时，人会进入忘我高效的心流状态。",
+          "tw": "當任務難度剛好略高於當前能力、且沒有外界打擾時，人會進入忘我高效的心流狀態。",
+          "en": "Flow happens when a clear challenge sits just above your current skill and distractions stay out of reach.",
+          "ja": "課題の難しさが今の実力を少しだけ上回り、邪魔が消えたとき、人は時間を忘れるほど没頭できる。",
+          "ko": "과제 난이도가 현재 실력보다 살짝 높고 방해가 사라질 때, 사람은 시간 가는 줄 모르는 몰입에 든다."
+        },
+        "origin": {
+          "cn": "由积极心理学奠基人米哈里·契克森米哈赖在 1975 年提出，用以描述人类最优体验。",
+          "tw": "由正向心理學奠基人米哈里·契克森米哈賴在 1975 年提出，用以描述人類最優體驗。",
+          "en": "Coined in 1975 by positive psychology pioneer Mihaly Csikszentmihalyi to describe optimal human experience.",
+          "ja": "ポジティブ心理学の開拓者ミハイ・チクセントミハイが1975年に提唱した「最適体験」の概念。",
+          "ko": "긍정심리학의 선구자 미하이 칙센트미하이가 1975년 인간의 최적 경험을 설명하며 제시한 개념이다."
+        },
+        "practice": {
+          "cn": "每天预留一段 90 分钟的免打扰整块时间，关掉弹窗，只做一件目标清晰且有挑战的事。",
+          "tw": "每天預留一段 90 分鐘的免打擾整塊時間，關掉彈窗，只做一件目標清晰且有挑戰的事。",
+          "en": "Block one 90-minute uninterrupted window daily, silence alerts, and tackle one clear, slightly stretching task.",
+          "ja": "毎日90分だけ通知を切った連続枠を確保し、目標が明確で程よく手応えのある一仕事に没頭しよう。",
+          "ko": "매일 90분씩 알림을 끈 통째 시간을 확보해 목표가 분명하고 적당히 도전적인 과제 하나에만 집중하자."
+        },
+        "pitfall": {
+          "cn": "别把刷短视频的「时间飞逝」误当心流，那是被动麻木，真正的心流结束后会感到充实。",
+          "tw": "別把滑短影音的「時間飛逝」誤當心流，那是被動麻木，真正的心流結束後會感到充實。",
+          "en": "Don't confuse zoning out on short videos with flow; passive numbing drains you, while true flow energizes you.",
+          "ja": "動画を見続けて時間が溶けるのはフローではない。受動的な麻痺は虚しさを残し、真の没頭は充実感を残す。",
+          "ko": "쇼츠를 보며 시간이 순삭되는 걸 몰입으로 착각하지 마라. 수동적 마비는 공허하지만 진짜 몰입은 충만하다."
+        },
+        "prompt": {
+          "cn": "上一次让你彻底忘记看手机、做完还觉得很爽的事是什么？",
+          "tw": "上一次讓你徹底忘記看手機、做完還覺得很爽的事是什麼？",
+          "en": "What was the last activity that made you forget your phone completely and left you energized afterward?",
+          "ja": "スマホを見るのも忘れ、終えた後に心地よい充実感があった最近の体験は何だろう？",
+          "ko": "휴대폰 볼 생각조차 잊고 끝난 뒤에도 기분 좋은 충만함이 남았던 가장 최근 경험은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -298,7 +816,44 @@
       },
       "id": "sparkly-15",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "把时间拉长到三年五年再做选择，很多眼前诱人的捷径和焦虑都会立刻现出原形。",
+          "tw": "把時間拉長到三年五年再做選擇，很多眼前誘人的捷徑和焦慮都會立刻現出原形。",
+          "en": "Zooming out to a three- or five-year horizon exposes which tempting shortcuts are traps and which worries fade.",
+          "ja": "3年・5年先から逆算して選ぶと、目先の甘い近道や小さな焦りの正体がはっきり見えてくる。",
+          "ko": "시야를 3년·5년 뒤로 넓혀 판단하면 당장 달콤한 지름길과 사소한 불안의 민낯이 드러난다."
+        },
+        "origin": {
+          "cn": "源自杰夫·贝索斯长期主义股东信与投资界延迟满足理念，强调跨周期的复利护城河。",
+          "tw": "源自傑夫·貝佐斯長期主義股東信與投資界延遲滿足理念，強調跨週期的複利護城河。",
+          "en": "Popularized by Jeff Bezos's long-term shareholder letters and value investing's emphasis on durable moats.",
+          "ja": "ジェフ・ベゾスの長期主義や長期投資の遅延報酬の思想に根ざし、持続的な優位性を重視する視点。",
+          "ko": "제프 베이조스의 장기주의 주주서한과 가치투자의 지연 보상 철학에서 강조되는 관점이다."
+        },
+        "practice": {
+          "cn": "遇到纠结的职业或合作决定，先问「这件事三年后还能给我加分吗」，再决定接不接。",
+          "tw": "遇到糾結的職業或合作決定，先問「這件事三年後還能給我加分嗎」，再決定接不接。",
+          "en": "Before accepting a tricky role or partnership, ask whether it will still compound your reputation three years from now.",
+          "ja": "迷う案件やキャリアの選択ほど「3年後の自分にもプラスに残るか」を基準に引き受けよう。",
+          "ko": "고민되는 일이나 협업 제안을 받으면 ‘3년 뒤에도 내게 자산으로 남을까’를 먼저 물어보고 결정하자."
+        },
+        "pitfall": {
+          "cn": "别拿「我在看长远」当忽视当下现金流、健康或基本履约的漂亮借口，活不到长期就全白搭。",
+          "tw": "別拿「我在看長遠」當忽視當下現金流、健康或基本履約的漂亮藉口，活不到長期就全白搭。",
+          "en": "Don't invoke long-termism to ignore today's cash flow, health, or promises—you must survive the short run first.",
+          "ja": "「長期目線」を言い訳に今の資金繰りや健康、約束を疎かにしてはいけない。短期を生き抜いてこそ長期がある。",
+          "ko": "‘장기적 관점’을 핑계로 당장의 현금 흐름과 건강, 약속을 소홀히 하지 마라. 단기를 버텨야 장기도 있다."
+        },
+        "prompt": {
+          "cn": "你现在正为之焦虑的事，三年后回看还会觉得它重要吗？",
+          "tw": "你現在正為之焦慮的事，三年後回看還會覺得它重要嗎？",
+          "en": "Will the thing stressing you out today still matter when you look back three years from now?",
+          "ja": "今あなたが気をもんでいるその悩みは、3年後に振り返ってもまだ重要だろうか？",
+          "ko": "지금 당신을 애태우는 그 고민은 3년 뒤에 돌아봐도 여전히 중요할까?"
+        }
+      }
     },
     {
       "title": {
@@ -317,7 +872,44 @@
       },
       "id": "sparkly-16",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "投入和产出从来不是平均分配的，找到撬动八成结果的那两成杠杆，比平均用力聪明得多。",
+          "tw": "投入和產出從來不是平均分配的，找到撬動八成結果的那兩成槓桿，比平均用力聰明得多。",
+          "en": "Inputs and outputs are never evenly distributed; finding the vital 20% beats spreading effort evenly.",
+          "ja": "努力と成果は均等に比例しない。結果の8割を生む核心の2割を見極める方が、満遍なく頑張るより賢い。",
+          "ko": "투입과 성과는 결코 균등하지 않다. 결과의 80%를 만드는 핵심 20%를 찾는 편이 고르게 애쓰는 것보다 낫다."
+        },
+        "origin": {
+          "cn": "由意大利经济学家帕累托发现财富分布不均，后被质量管理大师朱兰提炼为「关键少数」法则。",
+          "tw": "由義大利經濟學家帕累托發現財富分布不均，後被品質管理大師朱蘭提煉為「關鍵少數」法則。",
+          "en": "Observed by economist Vilfredo Pareto in wealth distribution and generalized by Joseph Juran as the 'vital few.'",
+          "ja": "経済学者パレートの所得分布の発見をもとに、品質管理のジュランが「重要な少数」として一般化した法則。",
+          "ko": "경제학자 파레토의 소득 분포 발견을 품질경영의 대가 주란이 ‘핵심 소수’ 원리로 일반화했다."
+        },
+        "practice": {
+          "cn": "每季盘点一次客户、渠道或学习方法，把 80% 的资源向表现最好的前两成集中倾斜。",
+          "tw": "每季盤點一次客戶、管道或學習方法，把 80% 的資源向表現最好的前兩成集中傾斜。",
+          "en": "Review your clients, channels, or study habits each quarter and shift most of your time toward the top fifth.",
+          "ja": "四半期ごとに顧客・施策・学習法を棚卸しし、成果の上位2割に時間と予算を厚く配分しよう。",
+          "ko": "분기마다 고객·채널·학습법을 점검해 성과 상위 20%에 시간과 자원을 집중 재배치해 보자."
+        },
+        "pitfall": {
+          "cn": "别机械迷信 20% 而彻底放任其余 80%，安全合规、底线体验等环节出一次错就能掀翻全局。",
+          "tw": "別機械迷信 20% 而徹底放任其餘 80%，安全合規、底線體驗等環節出一次錯就能掀翻全局。",
+          "en": "Don't neglect the remaining 80% blindly; a single failure in safety, trust, or basics can wipe out all gains.",
+          "ja": "残りの8割を完全に放置してはいけない。安全や信頼の土台は一度崩れると全体が吹き飛ぶ。",
+          "ko": "나머지 80%를 아예 방치하지 마라. 안전·신뢰·기본 품질은 한 번만 무너져도 전체가 흔들린다."
+        },
+        "prompt": {
+          "cn": "你手头的工作里，哪 20% 的动作贡献了绝大部分真正的好结果？",
+          "tw": "你手頭的工作裡，哪 20% 的動作貢獻了絕大部分真正的好結果？",
+          "en": "Which 20% of your current activities actually produce the lion's share of your meaningful results?",
+          "ja": "今のあなたの仕事の中で、本当の成果の大半を生んでいる「核の2割」はどれだろう？",
+          "ko": "지금 하는 일 가운데 진짜 성과 대부분을 만들어 내는 핵심 20%는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -336,7 +928,44 @@
       },
       "id": "sparkly-17",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "任何选择的真实代价不只是花了多少钱，更是你为了它被迫放弃的最好替代方案。",
+          "tw": "任何選擇的真實代價不只是花了多少錢，更是你為了它被迫放棄的最好替代方案。",
+          "en": "The true cost of any choice isn't just its price tag, but the best alternative you had to give up for it.",
+          "ja": "選択の本当のコストは支払った額だけでなく、そのせいで諦めた最良の別案の価値まで含まれる。",
+          "ko": "어떤 선택의 진짜 비용은 지불한 돈이 아니라, 그 선택 때문에 포기한 가장 좋은 대안의 가치다."
+        },
+        "origin": {
+          "cn": "奥地利学派经济学家维塞尔提出的经济学基石概念，用来衡量稀缺资源的隐性取舍。",
+          "tw": "奧地利學派經濟學家維塞爾提出的經濟學基石概念，用來衡量稀缺資源的隱性取捨。",
+          "en": "A foundational economics concept coined by Friedrich von Wieser to measure the hidden cost of scarcity.",
+          "ja": "オーストリア学派の経済学者ヴィーザーが提唱した基本概念で、限られた資源の隠れた代償を測る。",
+          "ko": "오스트리아 학파 경제학자 비저가 희소한 자원의 숨은 대가를 측정하기 위해 정립한 핵심 개념이다."
+        },
+        "practice": {
+          "cn": "答应一个「免费的忙」或低回报兼职前，先写下这段时间本可以拿去做什么更值钱的事。",
+          "tw": "答應一個「免費的忙」或低回報兼職前，先寫下這段時間本可以拿去做什麼更值錢的事。",
+          "en": "Before saying yes to a 'free' favor or low-yield side gig, write down what higher-value option it crowds out.",
+          "ja": "「無料だから」「頼まれたから」と引き受ける前に、その時間で本来できたはずの最善の行動を書き出そう。",
+          "ko": "‘공짜니까’ 혹은 ‘부탁이니까’ 수락하기 전에 그 시간에 원래 할 수 있었던 더 가치 있는 일을 적어 보자."
+        },
+        "pitfall": {
+          "cn": "别算得太精明以至于陷入选择瘫痪，把休息、陪伴和友情都折算成金钱反而丢了生活。",
+          "tw": "別算得太精明以至於陷入選擇癱瘓，把休息、陪伴和友情都折算成金錢反而丟了生活。",
+          "en": "Don't optimize yourself into paralysis or price rest and friendship solely in cash—some value isn't monetary.",
+          "ja": "計算しすぎて決断不能になったり、休息や友情まで金額に換算して削ってしまうと本末転倒だ。",
+          "ko": "너무 따지다 결정 장애에 빠지거나 휴식과 우정까지 돈으로 환산해 잘라내면 삶이 메말라 버린다."
+        },
+        "prompt": {
+          "cn": "你最近说「好吧」接下的一件事，其实悄悄挤掉了你最想做的什么？",
+          "tw": "你最近說「好吧」接下的一件事，其實悄悄擠掉了你最想做的什麼？",
+          "en": "What recent reluctant 'yes' quietly crowded out something you truly wanted to do?",
+          "ja": "最近つい「いいよ」と引き受けたことで、本当はやりたかった何が押し出されてしまった？",
+          "ko": "최근 마지못해 ‘알겠다’고 맡은 일 때문에 정작 가장 하고 싶었던 무엇이 밀려났는가?"
+        }
+      }
     },
     {
       "title": {
@@ -355,7 +984,44 @@
       },
       "id": "sparkly-18",
       "baguaType": "dui",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "世界按你帮别人解决了多大问题来付费，而不是按你加班到几点、流了多少汗来计价。",
+          "tw": "世界按你幫別人解決了多大問題來付費，而不是按你加班到幾點、流了多少汗來計價。",
+          "en": "The world rewards the size of the problem you solve, not how late you stayed up or how hard you sweated.",
+          "ja": "社会が対価を払うのは「どれだけ苦労したか」ではなく「相手のどんな課題をどれだけ解決したか」だ。",
+          "ko": "세상은 내가 얼마나 고생했는지가 아니라 상대의 문제를 얼마나 해결했는지에 값을 매긴다."
+        },
+        "origin": {
+          "cn": "呼应彼得·德鲁克「效能优先于效率」的管理思想，区分苦劳与真实成果。",
+          "tw": "呼應彼得·杜拉克「效能優先於效率」的管理思想，區分苦勞與真實成果。",
+          "en": "Reflects Peter Drucker's distinction between efficiency (effort spent) and effectiveness (value delivered).",
+          "ja": "ピーター・ドラッカーの「効率より成果（有効性）」の思想に通じ、苦労と価値提供を明確に分ける。",
+          "ko": "피터 드러커의 ‘효율보다 효과’라는 경영 철학과 맞닿아 있으며 수고와 실제 가치를 구분한다."
+        },
+        "practice": {
+          "cn": "写周报或谈加薪时，把「我做了十件事」改写成「帮团队省了多少时间、带来了什么变化」。",
+          "tw": "寫週報或談加薪時，把「我做了十件事」改寫成「幫團隊省了多少時間、帶來了什麼變化」。",
+          "en": "In status updates or pay talks, rewrite 'I did ten tasks' into 'what time, revenue, or clarity this unlocked.'",
+          "ja": "週報や評価面談では「何を頑張ったか」ではなく「誰のどんな手間を減らし、何を変えたか」で語ろう。",
+          "ko": "주간 보고나 연봉 협상에서 ‘열 가지 일을 했다’ 대신 ‘팀의 시간과 비용을 얼마나 줄였는지’로 바꿔 말해 보자."
+        },
+        "pitfall": {
+          "cn": "别把价值狭隘等同于短期变现，信任、审美、长期基础设施往往前期看不出账面回报。",
+          "tw": "別把價值狹隘等同於短期變現，信任、審美、長期基礎設施往往前期看不出帳面回報。",
+          "en": "Don't reduce value strictly to instant cash; trust, craft, and foundations pay off long before spreadsheets show it.",
+          "ja": "価値を短期の売上だけに矮小化してはいけない。信頼や土台づくりはすぐ数字に出なくても極めて重要だ。",
+          "ko": "가치를 단기 수익으로만 좁혀 보지 마라. 신뢰와 기반 작업은 당장 숫자에 안 보여도 큰 가치를 만든다."
+        },
+        "prompt": {
+          "cn": "你这周花时间最多的一件事，究竟替谁解决了什么真实痛点？",
+          "tw": "你這週花時間最多的一件事，究竟替誰解決了什麼真實痛點？",
+          "en": "Who actually benefited—and how—from the single task that ate most of your week?",
+          "ja": "今週いちばん時間を使った仕事は、いったい誰のどんな痛みを解消しただろうか？",
+          "ko": "이번 주 가장 많은 시간을 쓴 그 일은 도대체 누구의 어떤 문제를 해결해 주었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -374,7 +1040,44 @@
       },
       "id": "sparkly-19",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "正面想不出怎么成功时，倒过来想「怎么做一定会彻底搞砸」，避开这些坑往往就赢了一半。",
+          "tw": "正面想不出怎麼成功時，倒過來想「怎麼做一定會徹底搞砸」，避開這些坑往往就贏了一半。",
+          "en": "When you can't see how to succeed, invert the problem: list what guarantees failure and systematically avoid it.",
+          "ja": "成功法が見えないときは「どうすれば確実に失敗するか」を逆算し、その地雷を避けるだけで勝率が跳ね上がる。",
+          "ko": "성공하는 법이 안 보일 땐 ‘어떻게 하면 확실히 망할까’를 거꾸로 따져 그 지뢰만 피해도 절반은 이긴다."
+        },
+        "origin": {
+          "cn": "源自数学家雅各比名言「反过来想，总是反过来想」，被查理·芒格奉为核心决策模型。",
+          "tw": "源自數學家雅各比名言「反過來想，總是反過來想」，被查理·蒙格奉為核心決策模型。",
+          "en": "From mathematician Carl Jacobi's maxim 'Invert, always invert,' championed by Charlie Munger.",
+          "ja": "数学者ヤコビの「常に逆から考えよ」に由来し、チャーリー・マンガーが意思決定の核に据えた思考法。",
+          "ko": "수학자 야코비의 ‘항상 거꾸로 생각하라’는 격언에서 나와 찰리 멍거가 핵심 의사결정 모델로 삼았다."
+        },
+        "practice": {
+          "cn": "重要项目启动前开一次「事前验尸会」：假设半年后彻底失败了，倒推最可能的三个死因并提前堵死。",
+          "tw": "重要專案啟動前開一次「事前驗屍會」：假設半年後徹底失敗了，倒推最可能的三個死因並提前堵死。",
+          "en": "Run a pre-mortem before launch: assume the project failed six months later, name the top three causes, and block them now.",
+          "ja": "重要案件の開始前に「半年後に大失敗した」と仮定し、最有力な敗因を3つ挙げて先に潰しておこう。",
+          "ko": "중요 프로젝트 시작 전 ‘6개월 뒤 완전히 실패했다’고 가정하는 사전 부검을 열어 치명적 원인 세 가지를 먼저 막아 두자."
+        },
+        "pitfall": {
+          "cn": "逆向思维不是为了唱反调显摆聪明，更不是只找问题不给方案的抬杠。",
+          "tw": "逆向思維不是為了唱反調顯擺聰明，更不是只找問題不給方案的抬槓。",
+          "en": "Inversion isn't contrarianism for ego's sake; shooting holes without proposing safeguards is just nitpicking.",
+          "ja": "単なる天邪鬼や反対のための反対と混同してはいけない。対策につなげてこそ逆算の意味がある。",
+          "ko": "역발상은 일부러 반대하며 똑똑한 척하는 게 아니다. 대책 없이 흠만 잡는 건 트집에 불과하다."
+        },
+        "prompt": {
+          "cn": "如果要把你正在做的这件事彻底搞砸，最稳妥的办法是什么？",
+          "tw": "如果要把你正在做的這件事徹底搞砸，最穩妥的辦法是什麼？",
+          "en": "If you wanted to guarantee that your current project fails, what would you do?",
+          "ja": "今進めているその取り組みを確実に台無しにしたいなら、どんな手を打つだろう？",
+          "ko": "지금 진행 중인 일을 확실하게 망치고 싶다면 어떤 행동을 하면 될까?"
+        }
+      }
     },
     {
       "title": {
@@ -393,7 +1096,44 @@
       },
       "id": "sparkly-20",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "没有绝对的好事或坏事，每个优势背后都藏着代价，每次危机里也往往带着转机。",
+          "tw": "沒有絕對的好事或壞事，每個優勢背後都藏著代價，每次危機裡也往往帶著轉機。",
+          "en": "Nothing is purely good or bad; every strength carries a hidden trade-off, and every setback holds an opening.",
+          "ja": "絶対の善悪や得失はない。長所の裏には必ず代償があり、逆境の中にも次の契機が潜んでいる。",
+          "ko": "절대적인 호재도 악재도 없다. 모든 장점 뒤에는 대가가 따르고 모든 위기 속에는 전환점이 숨어 있다."
+        },
+        "origin": {
+          "cn": "融汇老子「祸兮福所倚」的东方智慧与黑格尔辩证法，强调用动态对立统一的眼光看世界。",
+          "tw": "融匯老子「禍兮福所倚」的東方智慧與黑格爾辯證法，強調用動態對立統一的眼光看世界。",
+          "en": "Blends Laozi's insight on intertwined fortune and misfortune with Hegelian dialectics of dynamic tension.",
+          "ja": "老子の「禍福は糾える縄の如し」とヘーゲル弁証法に通じ、物事を二面性と変化の中で捉える視点。",
+          "ko": "노자의 ‘화복상전’ 지혜와 헤겔 변증법이 만나 사물을 양면성과 변화 속에서 바라보는 시각이다."
+        },
+        "practice": {
+          "cn": "极度兴奋或极度沮丧时，强迫自己在纸上写出同一件事的「另一面」：顺境找隐患，逆境找筹码。",
+          "tw": "極度興奮或極度沮喪時，強迫自己在紙上寫出同一件事的「另一面」：順境找隱患，逆境找籌碼。",
+          "en": "When euphoric or crushed, write down the flip side on paper: spot hidden risks in wins and usable leverage in losses.",
+          "ja": "舞い上がった時や落ち込んだ時ほど紙に「もう一面」を書き出そう。順境では死角を、逆境では好機を探す。",
+          "ko": "크게 들뜨거나 낙담했을 때 종이에 ‘다른 한 면’을 적어 보자. 순풍일 땐 위험을, 역풍일 땐 기회를 찾는다."
+        },
+        "pitfall": {
+          "cn": "别把辩证思维用成和稀泥的「都有道理」，看到两面是为了更精准地决策，不是放弃立场。",
+          "tw": "別把辯證思維用成和稀泥的「都有道理」，看到兩面是為了更精準地決策，不是放棄立場。",
+          "en": "Don't turn nuance into spineless fence-sitting; seeing both sides sharpens judgment rather than replacing a stand.",
+          "ja": "「どっちも一理ある」と結論をぼかす逃げ道にしてはいけない。両面を見た上で選び取るのが本来の使い方だ。",
+          "ko": "변증법을 ‘둘 다 일리 있다’며 결론을 피하는 핑계로 쓰지 마라. 양면을 보는 건 더 정확히 선택하기 위해서다."
+        },
+        "prompt": {
+          "cn": "你眼下最引以为傲的那个优势，如果过度发挥会带来什么反噬？",
+          "tw": "你眼下最引以為傲的那個優勢，如果過度發揮會帶來什麼反噬？",
+          "en": "What shadow side could your proudest strength create if you push it too far?",
+          "ja": "今あなたが一番誇りに思っている強みは、行き過ぎるとどんな裏目に出るだろうか？",
+          "ko": "지금 당신이 가장 자랑스러워하는 강점이 지나치게 발휘되면 어떤 부작용을 낳을까?"
+        }
+      }
     },
     {
       "title": {
@@ -412,7 +1152,44 @@
       },
       "id": "sparkly-21",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "行业、情绪和运气都在波浪里起伏，低谷不是世界末日，高潮也不会永远停留。",
+          "tw": "產業、情緒和運氣都在波浪裡起伏，低谷不是世界末日，高潮也不會永遠停留。",
+          "en": "Markets, moods, and luck all move in waves; troughs aren't permanent doom, and peaks never last forever.",
+          "ja": "景気も気力も運も波のように上下する。谷底は永遠の終わりではなく、頂上もずっとは続かない。",
+          "ko": "산업도 감정도 운도 파도처럼 오르내린다. 바닥이 끝이 아니듯 정점도 영원하지 않다."
+        },
+        "origin": {
+          "cn": "源自经济周期理论与投资大师霍华德·马克斯《周期》，强调判断自己正站在钟摆的哪一端。",
+          "tw": "源自經濟週期理論與投資大師霍華德·馬克斯《掌握市場週期》，強調判斷自己正站在鐘擺的哪一端。",
+          "en": "Rooted in business cycle theory and Howard Marks's Mastering the Market Cycle on reading where the pendulum stands.",
+          "ja": "景気循環論や投資家ハワード・マークスの『市場サイクルを極める』に由来し、振り子の現在地を読む視点。",
+          "ko": "경기순환 이론과 투자자 하워드 막스의 《투자와 마켓 사이클의 법칙》에서 시계추의 위치를 읽는 통찰이다."
+        },
+        "practice": {
+          "cn": "顺风赚得轻松时多存现金与口碑，逆风低谷时趁安静练内功、低成本布局，而非情绪化梭哈或躺平。",
+          "tw": "順風賺得輕鬆時多存現金與口碑，逆風低谷時趁安靜練內功、低成本布局，而非情緒化梭哈或躺平。",
+          "en": "Build reserves and goodwill during tailwinds; use downturns quietly to sharpen skills instead of panicking.",
+          "ja": "追い風の時に資金と信用を蓄え、逆風の谷底では慌てず実力を磨いて次の波に備えよう。",
+          "ko": "순풍일 때 현금과 신뢰를 비축하고, 역풍의 저점에서는 당황하지 말고 조용히 내공을 쌓아 다음 파도를 준비하자."
+        },
+        "pitfall": {
+          "cn": "别把结构性衰落误判成暂时周期，马车夫等再久也不会等来马车行业的反弹。",
+          "tw": "別把結構性衰落誤判成暫時週期，馬車夫等再久也不會等來馬車產業的反彈。",
+          "en": "Don't mistake structural obsolescence for a temporary dip; waiting out a dying paradigm won't bring it back.",
+          "ja": "構造的な衰退を一時的な不況と見誤ってはいけない。終わった産業は待っていても戻らない。",
+          "ko": "구조적 쇠퇴를 일시적 침체로 착각하지 마라. 시대가 끝난 분야는 기다려도 반등하지 않는다."
+        },
+        "prompt": {
+          "cn": "你眼下经历的顺境或低谷，是个人能力变化，还是正踩在某个大周期上？",
+          "tw": "你眼下經歷的順境或低谷，是個人能力變化，還是正踩在某個大週期上？",
+          "en": "Is your current high or slump driven by your own skill, or by a wider cycle carrying you?",
+          "ja": "今あなたが経験している好調や不調は、自分の実力の変化なのか、それとも大きな波の影響なのか？",
+          "ko": "지금 겪고 있는 호황이나 침체는 내 실력의 변화인가, 아니면 큰 사이클 위에 올라탄 결과인가?"
+        }
+      }
     },
     {
       "title": {
@@ -431,7 +1208,44 @@
       },
       "id": "sparkly-22",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "在同样能解释问题或达成目标的方案里，假设最少、环节最简的那一个往往最稳健。",
+          "tw": "在同樣能解釋問題或達成目標的方案裡，假設最少、環節最簡的那一個往往最穩健。",
+          "en": "Among plans or explanations that work equally well, the one with fewer moving parts is usually stronger.",
+          "ja": "同じ成果を出せるなら、仮定や工程が一番少ないシンプルな案ほど壊れにくく本質に近い。",
+          "ko": "같은 결과를 낼 수 있다면 가정과 단계가 가장 적은 단순한 해법이 대개 가장 튼튼하다."
+        },
+        "origin": {
+          "cn": "出自 14 世纪哲学家奥卡姆的威廉名言「如无必要，勿增实体」，是科学与工程的极简准则。",
+          "tw": "出自 14 世紀哲學家奧卡姆的威廉名言「如無必要，勿增實體」，是科學與工程的極簡準則。",
+          "en": "Attributed to 14th-century philosopher William of Ockham: entities should not be multiplied without necessity.",
+          "ja": "14世紀の哲学者オッカムのウィリアムが説いた「必要以上に仮定を増やすな」という科学と設計の原則。",
+          "ko": "14세기 철학자 오컴의 윌리엄이 남긴 ‘필요 이상으로 가정을 늘리지 말라’는 과학·설계의 원칙이다."
+        },
+        "practice": {
+          "cn": "设计流程或写方案时，逐条删掉「去掉后结果几乎不变」的步骤、指标和审批环节。",
+          "tw": "設計流程或寫方案時，逐條刪掉「去掉後結果幾乎不變」的步驟、指標和審批環節。",
+          "en": "When drafting a workflow or pitch, strip out every step, metric, or approval whose removal changes almost nothing.",
+          "ja": "業務フローや企画書を見直し、「削っても結果がほぼ変わらない手順や指標」を容赦なく省こう。",
+          "ko": "업무 절차나 기획안을 짤 때 ‘빼도 결과가 거의 달라지지 않는 단계와 지표’를 과감히 걷어 내자."
+        },
+        "pitfall": {
+          "cn": "简化不等于粗暴阉割，砍掉真正决定因果的关键变量，只会得到错得干脆的答案。",
+          "tw": "簡化不等於粗暴閹割，砍掉真正決定因果的關鍵變數，只會得到錯得乾脆的答案。",
+          "en": "Simplifying isn't dumbing down; cutting an essential variable just gives you a cleanly wrong answer.",
+          "ja": "単純化は雑な省略ではない。本質的な変数を切り落とせば、すっきり間違った答えにたどり着くだけだ。",
+          "ko": "단순화는 무작정 생략하는 게 아니다. 핵심 변수를 잘라내면 깔끔하게 틀린 답만 얻게 된다."
+        },
+        "prompt": {
+          "cn": "你目前正在执行的一套复杂流程里，哪一步其实纯属给自己增加仪式感？",
+          "tw": "你目前正在執行的一套複雜流程裡，哪一步其實純屬給自己增加儀式感？",
+          "en": "Which step in your current routine exists purely for ceremony rather than actual results?",
+          "ja": "今あなたが回している複雑な手順の中で、実は安心感のためだけに続けている工程はどれ？",
+          "ko": "지금 따르고 있는 복잡한 절차 가운데 사실상 안심용 의식에 불과한 단계는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -450,7 +1264,44 @@
       },
       "id": "sparkly-23",
       "baguaType": "gen",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "最常撞翻我们的不是突如其来的黑天鹅，而是早已站在面前、却人人假装看不见的庞大隐患。",
+          "tw": "最常撞翻我們的不是突如其來的黑天鵝，而是早已站在面前、卻人人假裝看不見的龐大隱患。",
+          "en": "What wrecks us most isn't a freak surprise, but a massive, obvious threat everyone keeps pretending not to see.",
+          "ja": "本当に致命傷になるのは想定外の事件より、目の前で大きく育っているのに見ぬふりをしてきた危険だ。",
+          "ko": "우리를 무너뜨리는 건 뜻밖의 사건보다 눈앞에 뻔히 보이는데도 외면해 온 거대한 위험이다."
+        },
+        "origin": {
+          "cn": "米歇尔·渥克在 2013 年提出，用来形容高概率、高冲击却总被拖延忽视的危机。",
+          "tw": "米歇爾·渥克在 2013 年提出，用來形容高機率、高衝擊卻總被拖延忽視的危機。",
+          "en": "Coined by policy analyst Michele Wucker in 2013 for highly probable, high-impact threats people procrastinate on.",
+          "ja": "政策アナリストのミシェル・ヴッカーが2013年に提唱した、高確率で巨大なのに放置されがちなリスクの比喩。",
+          "ko": "정책 분석가 미셸 부커가 2013년 제시한 개념으로, 확률과 파급력이 큰데도 방치되는 위험을 뜻한다."
+        },
+        "practice": {
+          "cn": "列出生活和工作里「早晚会爆、但你一直拖着没处理」的三件事，本周先拆掉最大那颗雷。",
+          "tw": "列出生活和工作裡「早晚會爆、但你一直拖著沒處理」的三件事，本週先拆掉最大那顆雷。",
+          "en": "List three obvious problems you've been putting off—health, debt, or tech debt—and defuse the biggest one this week.",
+          "ja": "健康・家計・技術負債など「いずれ爆発すると知りつつ放置している問題」を3つ挙げ、最大の1件を今週処理しよう。",
+          "ko": "건강·재정·업무 부채처럼 ‘언젠가 터질 줄 알면서 미뤄 둔 문제’ 세 가지를 적고 가장 큰 것부터 이번 주에 처리하자."
+        },
+        "pitfall": {
+          "cn": "别把精力全耗在焦虑小概率奇闻上，却对体检异常、单一大客户依赖这类明牌危机视而不见。",
+          "tw": "別把精力全耗在焦慮小機率奇聞上，卻對健檢異常、單一大客戶依賴這類明牌危機視而不見。",
+          "en": "Don't obsess over exotic tail risks while ignoring glaring red flags like burnout, health warnings, or single-client reliance.",
+          "ja": "滅多に起きない珍事を怖がる一方で、体調の異変や依存リスクなど明白な警告から目を逸らしてはいけない。",
+          "ko": "희박한 이변만 걱정하면서 건강 이상이나 단일 고객 의존 같은 명백한 경고등을 무시하지 마라."
+        },
+        "prompt": {
+          "cn": "你生活或工作里那头已经冲到眼皮底下、你却还在拖延的「灰犀牛」是谁？",
+          "tw": "你生活或工作裡那頭已經衝到眼皮底下、你卻還在拖延的「灰犀牛」是誰？",
+          "en": "What glaring 'gray rhino' in your work or life is charging straight at you while you keep looking away?",
+          "ja": "あなたの仕事や暮らしの中で、すぐ目の前に迫っているのに先送りし続けている「灰色のサイ」は何だろう？",
+          "ko": "당신의 일이나 삶에서 이미 코앞까지 다가왔는데도 계속 외면하고 있는 ‘회색 코뿔소’는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -469,7 +1320,44 @@
       },
       "id": "sparkly-24",
       "baguaType": "gen",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "凡是系统留了漏洞的地方，早晚会在最关键的时刻出岔子，与其祈祷好运不如提前备好兜底。",
+          "tw": "凡是系統留了漏洞的地方，早晚會在最關鍵的時刻出岔子，與其祈禱好運不如提前備好兜底。",
+          "en": "Wherever a system leaves room for failure, it will eventually bite at the worst moment—design safeguards instead of hoping.",
+          "ja": "ミスが起き得る余地は、最も困る瞬間に必ず現実になる。運を祈るより先に仕組みと代替案を用意しよう。",
+          "ko": "실수가 날 여지가 남아 있으면 가장 중요한 순간에 반드시 터진다. 운을 빌기보다 미리 안전장치를 두어야 한다."
+        },
+        "origin": {
+          "cn": "源自 1949 年美国航空工程师爱德华·墨菲在火箭滑车实验后对防呆设计的工程警示。",
+          "tw": "源自 1949 年美國航空工程師愛德華·墨菲在火箭滑車實驗後對防呆設計的工程警示。",
+          "en": "Born in 1949 when aerospace engineer Edward Murphy warned against designs that allow parts to be wired wrong.",
+          "ja": "1949年、航空技師エドワード・マーフィーが実験の配線ミスから導いた、フールプルーフ設計の教訓。",
+          "ko": "1949년 항공 엔지니어 에드워드 머피가 배선 실수 실험을 계기로 남긴 실수 방지 설계의 교훈이다."
+        },
+        "practice": {
+          "cn": "重要汇报、上线或出行前，提前做好离线备份、B 计划和检查清单，把致命失误挡在发生前。",
+          "tw": "重要簡報、上線或出行前，提前做好離線備份、B 計畫和檢查清單，把致命失誤擋在發生前。",
+          "en": "Before any high-stakes launch, talk, or trip, prepare an offline backup, a Plan B, and a five-item checklist.",
+          "ja": "大切な発表やリリース、出張の前にはオフライン控え・代替案・確認リストを整えて致命傷を防ごう。",
+          "ko": "중요한 발표·출시·출장 전에는 오프라인 백업과 플랜 B, 체크리스트를 준비해 치명적 사고를 차단하자."
+        },
+        "pitfall": {
+          "cn": "墨菲定律是工程预防工具，不是宿命论式的自我诅咒，别因此陷入「反正一定会倒霉」的悲观。",
+          "tw": "墨菲定律是工程預防工具，不是宿命論式的自我詛咒，別因此陷入「反正一定會倒楣」的悲觀。",
+          "en": "It is a call for defensive design, not fatalism; don't let it turn into a pessimistic prophecy that everything is doomed.",
+          "ja": "「どうせ失敗する」という悲観論ではない。防げるミスを仕組みで潰すための前向きな安全設計の発想だ。",
+          "ko": "머피의 법칙은 ‘어차피 망한다’는 비관론이 아니다. 막을 수 있는 실수를 시스템으로 예방하자는 실용 원칙이다."
+        },
+        "prompt": {
+          "cn": "你接下来最关键的那场交付，如果现场出了岔子，你的 B 计划是什么？",
+          "tw": "你接下來最關鍵的那場交付，如果現場出了岔子，你的 B 計畫是什麼？",
+          "en": "If something breaks during your next high-stakes meeting or delivery, what is your Plan B?",
+          "ja": "次に控えている大事な本番で想定外のトラブルが起きたら、あなたはどの代替案に切り替える？",
+          "ko": "앞으로 다가온 가장 중요한 발표나 미팅에서 돌발 변수가 터진다면 당신의 플랜 B는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -488,7 +1376,44 @@
       },
       "id": "sparkly-25",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "单一视角只能看到局部切片，主动切换角色和立场审视同一件事，盲区才会浮出水面。",
+          "tw": "單一視角只能看到局部切片，主動切換角色和立場審視同一件事，盲區才會浮出水面。",
+          "en": "A single viewpoint captures only one slice; stepping into another role or frame exposes the blind spots you missed.",
+          "ja": "一つの立場からは断面しか見えない。役割や視点を意識的に切り替えて初めて、自分の死角が浮かび上がる。",
+          "ko": "하나의 시선으로는 단면만 보인다. 역할과 입장을 바꿔 바라봐야 내 사각지대가 비로소 드러난다."
+        },
+        "origin": {
+          "cn": "呼应爱德华·德·博诺《六顶思考帽》与心理学的观点采择理论，用来打破确认偏误。",
+          "tw": "呼應愛德華·狄波諾《六頂思考帽》與心理學的觀點採擇理論，用來打破確認偏誤。",
+          "en": "Echoes Edward de Bono's Six Thinking Hats and psychological perspective-taking to counter confirmation bias.",
+          "ja": "エドワード・デボノの『6つの帽子思考法』や心理学の視点取得に通じ、確証バイアスを破る技法。",
+          "ko": "에드워드 드 보노의 《여섯 색깔 생각 모자》와 심리학의 관점 수용 이론에서 확증 편향을 깨는 방법이다."
+        },
+        "practice": {
+          "cn": "和同事或伴侣僵持不下时，先完整复述对方最在意的利益和顾虑，再拿出双方都能接受的解法。",
+          "tw": "和同事或伴侶僵持不下時，先完整複述對方最在意的利益和顧慮，再拿出雙方都能接受的解法。",
+          "en": "During a stalemate with a teammate or partner, state their core concern accurately before proposing your own solution.",
+          "ja": "意見が平行線になったら、まず相手が一番守りたい利益と懸念を自分の言葉で言い換えてから提案しよう。",
+          "ko": "동료나 연인과 의견이 부딪힐 때 상대가 가장 우려하는 지점을 먼저 정확히 짚어 준 뒤 대안을 제시해 보자."
+        },
+        "pitfall": {
+          "cn": "别把「换位思考」用成委屈自己的无底线退让，理解对方立场不等于认同对方所有要求。",
+          "tw": "別把「換位思考」用成委屈自己的無底線退讓，理解對方立場不等於認同對方所有要求。",
+          "en": "Understanding another angle doesn't mean surrendering your boundaries; empathy is clarity, not self-erasure.",
+          "ja": "相手の立場を理解することは、言いなりになることではない。境界線を保ったまま視野を広げるのが肝心だ。",
+          "ko": "입장을 이해하는 것과 무조건 양보하는 것은 다르다. 경계를 지키면서도 시야를 넓히는 것이 핵심이다."
+        },
+        "prompt": {
+          "cn": "最近让你最恼火的一场分歧，如果站在对方鞋子里看，他其实在担心什么？",
+          "tw": "最近讓你最惱火的一場分歧，如果站在對方鞋子裡看，他其實在擔心什麼？",
+          "en": "In your most frustrating recent disagreement, what was the other person genuinely afraid of losing?",
+          "ja": "最近いちばん腹が立った意見の食い違いで、相手の靴を履いて見れば相手は何を恐れていたのだろう？",
+          "ko": "최근 가장 답답했던 갈등에서 상대 입장에 서 본다면 그는 실제로 무엇을 잃을까 봐 두려워했을까?"
+        }
+      }
     },
     {
       "title": {
@@ -507,7 +1432,44 @@
       },
       "id": "sparkly-26",
       "baguaType": "gen",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "真正决定安全边际的不是你的能力圈有多大，而是你能不能诚实认清它的边界在哪。",
+          "tw": "真正決定安全邊際的不是你的能力圈有多大，而是你能不能誠實認清它的邊界在哪。",
+          "en": "What protects you isn't how big your circle of competence is, but how honestly you know where its edge lies.",
+          "ja": "大切なのは能力の輪の大きさよりも、その境界線を自分が正確に知っていることだ。",
+          "ko": "안전마진을 결정하는 건 능력 범위의 크기가 아니라 그 경계가 어디인지 솔직하게 아는 것이다."
+        },
+        "origin": {
+          "cn": "由沃伦·巴菲特与查理·芒格在伯克希尔股东信中反复强调，是理性决策与风险控制的核心。",
+          "tw": "由華倫·巴菲特與查理·蒙格在波克夏股東信中反覆強調，是理性決策與風險控制的核心。",
+          "en": "A cornerstone mental model popularized by Warren Buffett and Charlie Munger in Berkshire Hathaway letters.",
+          "ja": "ウォーレン・バフェットとチャーリー・マンガーが株主への手紙で繰り返し説いた投資と判断の鉄則。",
+          "ko": "워런 버핏과 찰리 멍거가 버크셔 해서웨이 주주서한에서 거듭 강조한 의사결정의 핵심 원칙이다."
+        },
+        "practice": {
+          "cn": "重仓下注或跨界前，把事实分成「真懂」「模糊」「盲区」三栏，只对第一栏下重注。",
+          "tw": "重倉下注或跨界前，把事實分成「真懂」「模糊」「盲區」三欄，只對第一欄下重注。",
+          "en": "Before a major bet or pivot, sort the facts into 'truly know,' 'fuzzy,' and 'blind'—and stake real capital only on the first.",
+          "ja": "大きな決断の前に「確実に分かる・曖昧・全く知らない」の3列に分け、本気の勝負は最初の列だけに絞ろう。",
+          "ko": "큰 베팅이나 전환 전에 ‘확실히 아는 것·어설픈 것·모르는 것’ 세 칸으로 나누고 첫 칸에만 크게 걸자."
+        },
+        "pitfall": {
+          "cn": "别把能力圈当成画地为牢的舒适区，圈外可以用小成本学习扩边，只是别拿身家去赌。",
+          "tw": "別把能力圈當成畫地為牢的舒適區，圈外可以用小成本學習擴邊，只是別拿身家去賭。",
+          "en": "A circle of competence isn't a cage; you should expand it through cheap experiments, just never with high-stakes bets.",
+          "ja": "能力の輪を「新しいことに挑戦しない言い訳」にしてはいけない。小さく学んで広げ、大きく賭けるのは輪の内側だけにする。",
+          "ko": "능력 범위를 안주하는 핑계로 삼지 마라. 작은 비용으로 배워 경계를 넓히되, 큰 판돈만 안에서 거는 것이다."
+        },
+        "prompt": {
+          "cn": "你最近最自信的那个判断，究竟是真懂规律，还是刚好蹭了一次运气？",
+          "tw": "你最近最自信的那個判斷，究竟是真懂規律，還是剛好蹭了一次運氣？",
+          "en": "Was your most confident recent judgment backed by real mastery, or just a lucky break you mistook for skill?",
+          "ja": "最近いちばん自信を持った判断は、本当に本質を見抜いていたのか、それともたまたま運が良かっただけか？",
+          "ko": "최근 가장 자신했던 판단은 진짜 원리를 꿰뚫은 결과인가, 아니면 우연히 운이 따라준 것인가?"
+        }
+      }
     },
     {
       "title": {
@@ -526,7 +1488,44 @@
       },
       "id": "sparkly-27",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "高手做决定先看地板再看天花板：只要最坏结果不会把你踢出牌桌，才值得去博上限。",
+          "tw": "高手做決定先看地板再看天花板：只要最壞結果不會把你踢出牌桌，才值得去博上限。",
+          "en": "Good decision-makers check the floor before the ceiling: only chase upside when the worst case won't knock you out.",
+          "ja": "賢い決断は上限より先に下限を見る。最悪の事態でも退場せずに済むと分かってから勝負に出るのだ。",
+          "ko": "고수는 천장보다 바닥을 먼저 본다. 최악의 결과가 나와도 판에서 쫓겨나지 않을 때만 상방을 노린다."
+        },
+        "origin": {
+          "cn": "呼应纳西姆·塔勒布「避免毁灭风险」的底线原则与现代风险管理中的下行保护思想。",
+          "tw": "呼應納西姆·塔雷伯「避免毀滅風險」的底線原則與現代風險管理中的下行保護思想。",
+          "en": "Echoes Nassim Taleb's rule of avoiding ruin and modern risk management's focus on downside protection.",
+          "ja": "ナシーム・タレブの「破滅リスクの回避」と、現代リスク管理におけるダウンサイド保護の原則に基づく。",
+          "ko": "나심 탈레브의 ‘파멸 위험 회피’ 원칙과 현대 리스크 관리의 하방 방어 사고에서 비롯됐다."
+        },
+        "practice": {
+          "cn": "辞职、创业或大额投资前，写清最坏情况的财务与心理兜底线，确认扛得住再签字。",
+          "tw": "辭職、創業或大額投資前，寫清最壞情況的財務與心理兜底線，確認扛得住再簽字。",
+          "en": "Before quitting, launching, or investing big, write down your exact worst-case financial and emotional floor first.",
+          "ja": "転職・起業・大きな投資の前に、最悪ケースの資金と生活の防衛ラインを紙に書き、耐えられると確認してから動こう。",
+          "ko": "퇴사·창업·큰 투자 전에 최악의 경우 감당할 재무·심리적 마지노선을 먼저 적어 보고 버틸 수 있을 때 실행하자."
+        },
+        "pitfall": {
+          "cn": "把风险思维歪曲成「零风险才行动」，只会让你因为过度保守而错失所有可承受的成长机会。",
+          "tw": "把風險思維歪曲成「零風險才行動」，只會讓你因為過度保守而錯失所有可承受的成長機會。",
+          "en": "Demanding zero risk isn't prudence—it's paralysis that forfeits every affordable bet worth taking.",
+          "ja": "「リスクがゼロでないと動かない」と極端に振れると、許容できる好機まで全て逃してしまう。",
+          "ko": "리스크 관리를 ‘위험이 0일 때만 움직인다’로 오해하면 감당 가능한 기회까지 모두 놓치게 된다."
+        },
+        "prompt": {
+          "cn": "你现在犹豫不敢做的那个决定，最坏的结果真有你脑补的那么致命吗？",
+          "tw": "你現在猶豫不敢做的那個決定，最壞的結果真有你腦補的那麼致命嗎？",
+          "en": "For the decision you are hesitating on right now, is the worst case truly as fatal as your fear makes it?",
+          "ja": "今あなたが踏み切れずにいる決断は、最悪の結果になっても本当に取り返しがつかないほど致命的だろうか？",
+          "ko": "지금 망설이고 있는 그 결정, 최악의 결과가 나와도 정말 머릿속 상상만큼 치명적일까?"
+        }
+      }
     },
     {
       "title": {
@@ -545,7 +1544,44 @@
       },
       "id": "sparkly-28",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "个人努力乘以时代势能才是最终速度，顺着结构性大潮走，事半功倍；逆潮硬扛，费力不讨好。",
+          "tw": "個人努力乘以時代勢能才是最終速度，順著結構性大潮走，事半功倍；逆潮硬扛，費力不討好。",
+          "en": "Effort multiplied by tailwind determines real speed; riding structural shifts beats rowing heroically upstream.",
+          "ja": "個人の努力に時代の追い風が掛かって初めて速さが出る。構造変化に乗る方が、逆流に抗うより遥かに遠くへ行ける。",
+          "ko": "개인의 노력에 시대의 흐름이 곱해져야 진짜 속도가 난다. 거대한 파도를 타는 편이 거슬러 노 젓는 것보다 낫다."
+        },
+        "origin": {
+          "cn": "承袭《孙子兵法》「求之于势」与现代商业战略中对技术代际迁移和人口结构的观察。",
+          "tw": "承襲《孫子兵法》「求之於勢」與現代商業戰略中對技術代際遷移和人口結構的觀察。",
+          "en": "Draws on Sun Tzu's concept of momentum (shi) and modern strategy's focus on demographic and technological shifts.",
+          "ja": "『孫子』の「勢いに求める」の思想や、技術革新・人口動態を読む現代の経営戦略に通じる考え方。",
+          "ko": "《손자병법》의 ‘형세를 읽는다’는 지혜와 기술·인구 변화를 읽는 현대 전략론에 뿌리를 둔다."
+        },
+        "practice": {
+          "cn": "每年花半天研究你所在行业未来三年的工具与需求变化，把学习预算投向正在变大而不是变小的池子。",
+          "tw": "每年花半天研究你所在產業未來三年的工具與需求變化，把學習預算投向正在變大而不是變小的池子。",
+          "en": "Spend half a day each year mapping how tools and demand in your field will shift over three years, and invest there.",
+          "ja": "年に半日は業界の3年後の道具と需要の変化を調べ、縮小する市場ではなく広がる領域に学びを投じよう。",
+          "ko": "매년 반나절은 내 업계의 3년 뒤 도구와 수요 변화를 점검해 줄어드는 곳이 아닌 커지는 영역에 학습을 투자하자."
+        },
+        "pitfall": {
+          "cn": "分清「十年大趋势」和「三个月伪风口」，盲目追热点只会每次都当最后一棒接盘侠。",
+          "tw": "分清「十年大趨勢」和「三個月偽風口」，盲目追熱點只會每次都當最後一棒接盤俠。",
+          "en": "Don't confuse a ten-year structural shift with a three-month hype cycle—chasing noise leaves you holding the bag.",
+          "ja": "10年続く潮流と3ヶ月で消える流行を混同してはいけない。話題だけを追えばいつも高値掴みになる。",
+          "ko": "10년 갈 큰 흐름과 석 달짜리 반짝 유행을 구분하라. 소문만 쫓다가는 매번 끝물만 잡게 된다."
+        },
+        "prompt": {
+          "cn": "你现在深耕的赛道，三年后是水涨船高，还是水位正在慢慢退去？",
+          "tw": "你現在深耕的賽道，三年後是水漲船高，還是水位正在慢慢退去？",
+          "en": "Three years from now, will the tide in your current lane be rising—or quietly receding?",
+          "ja": "今あなたが力を注いでいる領域は、3年後に追い風が強まっているか、それとも潮が引いているか？",
+          "ko": "지금 공들이고 있는 분야는 3년 뒤 물이 차오르고 있을까, 아니면 서서히 빠져나가고 있을까?"
+        }
+      }
     },
     {
       "title": {
@@ -564,7 +1600,44 @@
       },
       "id": "sparkly-29",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "世界充满不确定性，聪明人追求的不是「次次必赢」，而是长期反复下注依然占优的胜率与赔率。",
+          "tw": "世界充滿不確定性，聰明人追求的不是「次次必贏」，而是長期反覆下注依然占優的勝率與賠率。",
+          "en": "In an uncertain world, smart thinkers stop hunting for guarantees and repeatedly take bets with positive expected value.",
+          "ja": "不確実な世界で狙うべきは「毎回必勝」ではなく、繰り返すほど優位が積み上がる勝率と期待値だ。",
+          "ko": "불확실한 세상에서 현명한 사람은 ‘무조건 이기는 한 방’이 아니라 반복할수록 유리한 확률과 기대값을 택한다."
+        },
+        "origin": {
+          "cn": "源自贝叶斯概率更新与扑克冠军安妮·杜克《对赌》，主张用决策质量而非单次输赢评判对错。",
+          "tw": "源自貝氏機率更新與撲克冠軍安妮·杜克《高勝算決策》，主張用決策品質而非單次輸贏評判對錯。",
+          "en": "Rooted in Bayesian reasoning and Annie Duke's Thinking in Bets, separating decision quality from single-run luck.",
+          "ja": "ベイズ確率論やアニー・デューク『確率思考』に由来し、一度の結果ではなく判断の質で評価する思考法。",
+          "ko": "베이즈 확률론과 애니 듀크의 《생각을 바꾸는 생각들》에서 단일 결과가 아닌 결정의 질을 평가하는 사고법이다."
+        },
+        "practice": {
+          "cn": "做重要选择前给每个选项估个胜率和盈亏比，哪怕 70% 胜率输了也不否定方法，而是用新证据微调概率。",
+          "tw": "做重要選擇前給每個選項估個勝率和盈虧比，哪怕 70% 勝率輸了也不否定方法，而是用新證據微調機率。",
+          "en": "Estimate rough odds and payoff before big calls; if a 70% bet loses, update your odds with new evidence rather than scrapping the method.",
+          "ja": "大事な選択ほど勝率と損益比をざっくり見積もり、7割の勝負で外れても方法論を捨てず新情報で確率を更新しよう。",
+          "ko": "중요한 선택 전 승률과 손익비를 가늠해 보고, 70% 확률이 빗나가도 원칙을 버리기보다 새 증거로 확률을 갱신하자."
+        },
+        "pitfall": {
+          "cn": "别用「这是小概率事件」敷衍本可避免的失误，也别把靠运气赢来的烂决策当成实力。",
+          "tw": "別用「這是小機率事件」敷衍本可避免的失誤，也別把靠運氣贏來的爛決策當成實力。",
+          "en": "Don't excuse avoidable mistakes as 'bad luck,' and never mistake a reckless bet that got lucky for real skill.",
+          "ja": "防げたミスを「運が悪かった」で片付けたり、無謀な賭けが当たったのを実力と勘違いしてはいけない。",
+          "ko": "막을 수 있던 실수를 ‘운이 없었다’로 넘기거나, 무리한 선택이 운 좋게 맞은 걸 실력으로 착각하지 마라."
+        },
+        "prompt": {
+          "cn": "你最近一次成功或失败，里面大概有几成是决策对错，几成纯粹是运气？",
+          "tw": "你最近一次成功或失敗，裡面大概有幾成是決策對錯，幾成純粹是運氣？",
+          "en": "In your most recent win or loss, how much was decision quality and how much was pure luck?",
+          "ja": "最近の成功や失敗のうち、判断の良さによる部分と単なる運の割合はそれぞれ何割くらいだろう？",
+          "ko": "최근의 성공이나 실패 가운데 판단의 몫은 몇 할이고 순전한 운의 몫은 몇 할이었을까?"
+        }
+      }
     },
     {
       "title": {
@@ -583,7 +1656,44 @@
       },
       "id": "sparkly-30",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "不轻信热搜、权威或直觉，先把「事实」和「观点」拆开，再检查证据链是否站得住脚。",
+          "tw": "不輕信熱搜、權威或直覺，先把「事實」和「觀點」拆開，再檢查證據鏈是否站得住腳。",
+          "en": "Pause before trusting trends, authority, or gut instinct; separate raw facts from opinions and test the evidence.",
+          "ja": "流行や権威、直感をうのみにせず、まず「事実」と「解釈」を分け、根拠がつながっているか確かめる力。",
+          "ko": "유행·권위·직감을 곧이곧대로 믿지 말고, 먼저 ‘사실’과 ‘의견’을 가른 뒤 근거가 탄탄한지 검증하라."
+        },
+        "origin": {
+          "cn": "溯源至古希腊苏格拉底诘问法与现代科学实证精神，核心是用追问剥离情绪与逻辑漏洞。",
+          "tw": "溯源至古希臘蘇格拉底詰問法與現代科學實證精神，核心是用追問剝離情緒與邏輯漏洞。",
+          "en": "Traces back to Socratic questioning and scientific inquiry, stripping away emotional spin to test logic.",
+          "ja": "古代ギリシャのソクラテス式問答法と科学の実証精神に根ざし、感情と論理の飛躍を問いで見抜く姿勢。",
+          "ko": "고대 그리스 소크라테스 문답법과 과학적 실증 정신에서 출발해 질문으로 논리의 허점을 가려낸다."
+        },
+        "practice": {
+          "cn": "看到让你立刻愤怒或狂喜的爆款结论时，先停十秒查一手信源，问一句「反例和样本量在哪」。",
+          "tw": "看到讓你立刻憤怒或狂喜的爆款結論時，先停十秒查一手信源，問一句「反例和樣本數在哪」。",
+          "en": "When a viral claim triggers instant outrage or excitement, pause ten seconds to check the primary source and counterexamples.",
+          "ja": "一瞬で怒りや歓喜を煽る話題を見たら10秒立ち止まり、一次情報と反例・母数を確認する癖をつけよう。",
+          "ko": "순간 분노나 환호를 불러일으키는 주장을 보면 10초 멈춰 원출처와 표본 크기, 반례부터 확인하자."
+        },
+        "pitfall": {
+          "cn": "批判性思维不是逢人就杠的犬儒主义，只质疑别人却从不怀疑自己偏见的，其实只是傲慢。",
+          "tw": "批判性思維不是逢人就槓的犬儒主義，只質疑別人卻從不懷疑自己偏見的，其實只是傲慢。",
+          "en": "Critical thinking isn't cynical contrarianism; questioning everyone else while sparing your own biases is just ego.",
+          "ja": "何にでも噛みつく皮肉屋ではない。他人ばかり疑って自分の思い込みを検証しないのは単なる傲慢だ。",
+          "ko": "비판적 사고는 무조건 딴지 거는 냉소주의가 아니다. 남만 의심하고 내 편견은 의심하지 않는 건 오만일 뿐이다."
+        },
+        "prompt": {
+          "cn": "你深信不疑的某个「常识」，如果让你找三条反证，你能找出来吗？",
+          "tw": "你深信不疑的某個「常識」，如果讓你找三條反證，你能找出來嗎？",
+          "en": "If you had to argue against one belief you treat as obvious common sense, could you find three counterpoints?",
+          "ja": "あなたが当然の常識だと信じていることに対して、あえて反証を3つ挙げるとしたら何が出る？",
+          "ko": "당신이 당연한 상식이라 믿는 생각에 반례 세 가지를 찾아보라면 떠올릴 수 있는가?"
+        }
+      }
     },
     {
       "title": {
@@ -602,7 +1712,44 @@
       },
       "id": "sparkly-31",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "别总照抄行业惯例，把问题一层层剥到不可再分的基本事实，再从底层重新搭出解法。",
+          "tw": "別總照抄產業慣例，把問題一層層剝到不可再分的基本事實，再從底層重新搭出解法。",
+          "en": "Stop copying industry habits; strip a problem down to its irreducible truths and rebuild the solution from there.",
+          "ja": "前例や常識をそのまま真似ず、これ以上分解できない根本の事実まで削ぎ落としてから一から組み直す発想。",
+          "ko": "업계 관행을 그대로 베끼지 말고, 더 이상 쪼갤 수 없는 근본 사실까지 내려간 뒤 밑바닥부터 다시 설계하라."
+        },
+        "origin": {
+          "cn": "源自亚里士多德《形而上学》，后经埃隆·马斯克在航天与电池成本拆解中广为人知。",
+          "tw": "源自亞里斯多德《形上學》，後經伊隆·馬斯克在航太與電池成本拆解中廣為人知。",
+          "en": "Defined by Aristotle as the foundational basis from which things are known, and popularized in engineering by Elon Musk.",
+          "ja": "アリストテレス『形而上学』の根本原理に由来し、イーロン・マスクがロケットや電池のコスト分解で広めた。",
+          "ko": "아리스토텔레스의 《형이상학》에서 출발해 일론 머스크가 로켓·배터리 원가 분석에 적용하며 널리 알려졌다."
+        },
+        "practice": {
+          "cn": "面对「大家一直这么做」的高成本环节，连问三句「物理或人性上必须如此吗」寻找新解法。",
+          "tw": "面對「大家一直這麼做」的高成本環節，連問三句「物理或人性上必須如此嗎」尋找新解法。",
+          "en": "When someone says 'that's how it's always done,' ask what is truly fixed by physics or human need versus mere habit.",
+          "ja": "「昔からこうだから」という高コストな常識に対し、本当に変えられない制約は何なのかを三度問い直そう。",
+          "ko": "‘원래 다 그렇게 한다’는 비싼 관행을 마주하면 물리적·본질적 제약인지 단순 습관인지 세 번만 되물어 보자."
+        },
+        "pitfall": {
+          "cn": "日常小事没必要凡事从零发明轮子，第一性原理很耗脑力，只该留给真正卡脖子的关键难题。",
+          "tw": "日常小事沒必要凡事從零發明輪子，第一性原理很耗腦力，只該留給真正卡脖子的關鍵難題。",
+          "en": "Don't reinvent the wheel for trivial tasks; first-principles thinking is expensive, so save it for high-leverage bottlenecks.",
+          "ja": "日常の些細なことまでゼロから考え直すのは非効率だ。脳力を食う手法だからこそ、決定的な難題に使おう。",
+          "ko": "사소한 일상까지 매번 바닥부터 새로 발명할 필요는 없다. 에너지가 많이 드는 만큼 핵심 난제에 아껴 써라."
+        },
+        "prompt": {
+          "cn": "你眼下觉得「太贵或太难」的事，抛开惯例只看本质，还能怎么解？",
+          "tw": "你眼下覺得「太貴或太難」的事，拋開慣例只看本質，還能怎麼解？",
+          "en": "For something that feels too slow or costly right now, how would you solve the core need if you ignored conventions?",
+          "ja": "今「高すぎる・難しすぎる」と感じている課題を、世間のやり方を忘れて本質だけ見たらどう解けるだろう？",
+          "ko": "지금 ‘너무 비싸거나 어렵다’고 여기는 문제를 남들의 방식을 잊고 본질만 본다면 어떻게 풀 수 있을까?"
+        }
+      }
     },
     {
       "title": {
@@ -621,7 +1768,44 @@
       },
       "id": "sparkly-32",
       "baguaType": "kan",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "旧经验既是垫脚石也是滤镜，主动把自己倒空一格，新信息和真本事才装得进来。",
+          "tw": "舊經驗既是墊腳石也是濾鏡，主動把自己倒空一格，新資訊和真本事才裝得進來。",
+          "en": "Past expertise can become a filter; deliberately emptying your cup makes room for new evidence and real growth.",
+          "ja": "過去の成功体験は武器にも色眼鏡にもなる。意識して器の余白を空けてこそ、新しい知恵が入ってくる。",
+          "ko": "옛 경험은 디딤돌이자 색안경이다. 스스로 잔을 비워 두어야 새로운 정보와 진짜 배움이 들어온다."
+        },
+        "origin": {
+          "cn": "出自禅宗「南隐倒茶」公案，与铃木俊隆所倡导的「初心」理念一脉相承。",
+          "tw": "出自禪宗「南隱倒茶」公案，與鈴木俊隆所倡導的「初心」理念一脈相承。",
+          "en": "From the Zen parable of Master Nan-in's overflowing teacup, echoed in Shunryu Suzuki's 'Beginner's Mind.'",
+          "ja": "禅の公案「溢れる茶碗」に由来し、鈴木俊隆が説いた「初心（ビギナーズ・マインド）」に通じる教え。",
+          "ko": "선종의 ‘넘치는 찻잔’ 일화에서 유래했으며 스즈키 순류의 ‘초심(Beginner’s Mind)’과 맥을 같이한다."
+        },
+        "practice": {
+          "cn": "听新人或外行提意见时，忍住前两分钟不反驳「这个我试过」，先记下对方看到的不同角度。",
+          "tw": "聽新人或外行提意見時，忍住前兩分鐘不反駁「這個我試過」，先記下對方看到的不同角度。",
+          "en": "When a junior or outsider offers an idea, resist saying 'I tried that' for two full minutes and write down what they noticed.",
+          "ja": "後輩や異業種の意見を聞くとき、最初の2分は「それは試した」と遮らず、相手の見え方をメモしよう。",
+          "ko": "후배나 외부인의 의견을 들을 때 처음 2분은 ‘그거 해 봤다’고 자르지 말고 상대가 본 시각부터 받아 적어 보자."
+        },
+        "pitfall": {
+          "cn": "空杯不是让你毫无主见、谁说什么都全盘照收，而是先开放接收，再独立过滤判断。",
+          "tw": "空杯不是讓你毫無主見、誰說什麼都全盤照收，而是先開放接收，再獨立過濾判斷。",
+          "en": "An empty cup isn't a gullible sponge; stay open while listening, then filter everything through your own judgment.",
+          "ja": "誰の言葉でも無批判に飲み込むことではない。まず先入観を外して受け取り、そのあと自分の頭で吟味するのだ。",
+          "ko": "빈 잔은 아무 말이나 다 받아들이는 무주견이 아니다. 편견 없이 듣되, 판단은 스스로 걸러내는 것이다."
+        },
+        "prompt": {
+          "cn": "最近哪一次别人提建议时，你嘴上说着「有道理」，心里其实早就关上了门？",
+          "tw": "最近哪一次別人提建議時，你嘴上說著「有道理」，心裡其實早就關上了門？",
+          "en": "When was the last time you nodded politely to someone's advice while quietly shutting the door in your head?",
+          "ja": "最近、誰かの助言に口では「なるほど」と言いつつ、心の中では最初から扉を閉じていた場面はいつ？",
+          "ko": "최근 누군가의 조언에 입으로는 ‘맞는 말’이라면서도 속으로는 이미 귀를 닫아 버린 순간은 언제인가?"
+        }
+      }
     },
     {
       "title": {
@@ -640,7 +1824,44 @@
       },
       "id": "sparkly-33",
       "baguaType": "zhen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "好机会很少敲门送上门，与其被动等别人分配，不如自己先递出方案、发起对话、创造选项。",
+          "tw": "好機會很少敲門送上門，與其被動等別人分配，不如自己先遞出方案、發起對話、創造選項。",
+          "en": "Great opportunities rarely arrive by invitation; pitching first, starting the talk, and creating options changes the game.",
+          "ja": "良い機会は待っていても降ってこない。割り当てを待つより、自ら提案し声をかけ選択肢を作る人が掴み取る。",
+          "ko": "좋은 기회는 가만히 기다린다고 찾아오지 않는다. 배정받길 기다리기보다 먼저 제안하고 대화를 열어 선택지를 만들어야 한다."
+        },
+        "origin": {
+          "cn": "对应史蒂芬·柯维第一习惯「积极主动」与心理学的内控型人格，强调聚焦自己能影响的范围。",
+          "tw": "對應史蒂芬·柯維第一習慣「主動積極」與心理學的內控型人格，強調聚焦自己能影響的範圍。",
+          "en": "Mirrors Stephen Covey's 'Be Proactive' and psychology's internal locus of control—focusing on what you can shape.",
+          "ja": "コヴィー『7つの習慣』の第1の習慣「主体的である」と心理学の内的統制感に根ざす姿勢。",
+          "ko": "스티븐 코비의 ‘주도적이 되라’와 심리학의 내적 통제 소재 개념에서 자신이 바꿀 수 있는 영역에 집중하는 태도다."
+        },
+        "practice": {
+          "cn": "想争取的新项目、合作或资源，别等对方想起你，今天直接发一页具体想法和你能帮上的忙。",
+          "tw": "想爭取的新專案、合作或資源，別等對方想起你，今天直接發一頁具體想法和你能幫上的忙。",
+          "en": "For a role or collaboration you want, don't wait to be noticed—send a one-page idea showing how you can help today.",
+          "ja": "関わりたい案件や人がいるなら、声がかかるのを待たず今日中に1枚の具体案と貢献できる点を送ってみよう。",
+          "ko": "원하는 프로젝트나 협업이 있다면 연락이 오길 기다리지 말고 오늘 바로 구체적인 아이디어 한 장을 먼저 보내 보자."
+        },
+        "pitfall": {
+          "cn": "主动不等于不看边界的强行推销，先帮对方省事、再提自己诉求，才不会招人反感。",
+          "tw": "主動不等於不看邊界的強行推銷，先幫對方省事、再提自己訴求，才不會招人反感。",
+          "en": "Proactivity isn't pushy intrusion; lead with genuine usefulness and respect boundaries so your initiative lands well.",
+          "ja": "相手の都合を無視した押し売りになってはいけない。まず相手に価値を差し出してこそ主体性は歓迎される。",
+          "ko": "주도성은 상대의 경계를 무시한 강요가 아니다. 상대에게 도움이 되는 제안부터 꺼내야 반감을 사지 않는다."
+        },
+        "prompt": {
+          "cn": "你心里一直期待别人给你的那次机会，有没有可能这周由你自己先开口？",
+          "tw": "你心裡一直期待別人給你的那次機會，有沒有可能這週由你自己先開口？",
+          "en": "Which opportunity have you been quietly hoping someone hands you that you could ask for yourself this week?",
+          "ja": "誰かが差し出してくれるのを密かに待っているチャンスの中で、今週あなたから切り出せるものはどれ？",
+          "ko": "누군가 건네주길 은근히 기다리고 있는 기회 중 이번 주 당신이 먼저 말을 꺼낼 수 있는 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -659,7 +1880,44 @@
       },
       "id": "sparkly-34",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "外界的掌声和嘘声都带着情绪水分，守住内心那把客观标尺，才不会随别人脸色剧烈摇摆。",
+          "tw": "外界的掌聲和噓聲都帶著情緒水分，守住內心那把客觀標尺，才不會隨別人臉色劇烈搖擺。",
+          "en": "Both applause and boos carry emotional distortion; an internal scorecard keeps you steady regardless of the crowd.",
+          "ja": "称賛にも批判にも相手の感情が混じる。自分の中に客観的な物差しを持ってこそ、評価に振り回されずに済む。",
+          "ko": "박수에도 야유에도 타인의 감정이 섞여 있다. 내 안의 객관적 기준을 지켜야 남의 시선에 흔들리지 않는다."
+        },
+        "origin": {
+          "cn": "呼应古罗马斯多葛学派的情绪抽离智慧与巴菲特「内部记分卡」原则，强调自我校准。",
+          "tw": "呼應古羅馬斯多葛學派的情緒抽離智慧與巴菲特「內部記分卡」原則，強調自我校準。",
+          "en": "Echoes Stoic equanimity and Warren Buffett's 'inner scorecard'—measuring yourself by truth rather than noise.",
+          "ja": "ストア派の平静の知恵やバフェットの「内なるスコアカード」に通じる、自己基準を保つ姿勢。",
+          "ko": "스토아 학파의 평정심과 워런 버핏의 ‘내부 점수판’ 원칙처럼 스스로를 객관적으로 가늠하는 태도다."
+        },
+        "practice": {
+          "cn": "收到猛夸或狠批时，把情绪词全部划掉，只留下可验证的事实条目，明天头脑冷静后再作反应。",
+          "tw": "收到猛誇或狠批時，把情緒詞全部劃掉，只留下可驗證的事實條目，明天頭腦冷靜後再作反應。",
+          "en": "When hit with effusive praise or harsh critique, strip out the adjectives, list only verifiable facts, and respond tomorrow.",
+          "ja": "絶賛や酷評を受けたら感情的な形容詞を削ぎ落とし、検証できる事実だけをメモして一晩置いてから返答しよう。",
+          "ko": "과한 칭찬이나 거친 비판을 받으면 감정적 수식어를 모두 빼고 검증 가능한 사실만 남긴 뒤 하루 지나 대응하자."
+        },
+        "pitfall": {
+          "cn": "别把「不受外界影响」活成听不进任何真话的铁板一块，清醒是过滤噪音，不是屏蔽信号。",
+          "tw": "別把「不受外界影響」活成聽不進任何真話的鐵板一塊，清醒是過濾噪音，不是屏蔽訊號。",
+          "en": "Stay clear-headed, not impervious; filtering out noise should never mean ignoring honest, grounded feedback.",
+          "ja": "「他人の声に動じない」を「忠告を一切聞かない頑固さ」と取り違えてはいけない。雑音を除き信号は拾うのだ。",
+          "ko": "‘흔들리지 않는다’를 ‘어떤 쓴소리도 안 듣는다’로 오해하지 마라. 잡음은 거르되 진짜 신호는 받아들여야 한다."
+        },
+        "prompt": {
+          "cn": "最近让你飘飘然或彻夜难眠的那句评价，剥掉情绪后还剩下几分真实？",
+          "tw": "最近讓你飄飄然或徹夜難眠的那句評價，剝掉情緒後還剩下幾分真實？",
+          "en": "Strip the emotion from the last comment that thrilled or stung you—how much objective truth remains?",
+          "ja": "最近あなたを舞い上がらせた、あるいは眠れなくさせたその評価から感情を引くと、事実はどれだけ残る？",
+          "ko": "최근 당신을 우쭐하게 하거나 밤잠 설치게 한 그 평가에서 감정을 빼고 나면 사실은 얼마나 남는가?"
+        }
+      }
     },
     {
       "title": {
@@ -678,7 +1936,44 @@
       },
       "id": "sparkly-35",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "把雷达调低一格，别为别人的无心眼神、慢回消息和鸡毛小事反复内耗，情绪续航才会变长。",
+          "tw": "把雷達調低一格，別為別人的無心眼神、慢回訊息和雞毛小事反覆內耗，情緒續航才會變長。",
+          "en": "Turn down your hyper-vigilance; letting minor slights and slow replies slide preserves stamina for what counts.",
+          "ja": "心の感度を少し落とし、他人の些細な表情や返信の遅さに一喜一憂しないことで、気力の持ちが格段に良くなる。",
+          "ko": "마음의 예민함을 한 칸 낮춰 사소한 표정이나 늦은 답장에 흔들리지 않아야 감정 체력이 오래간다."
+        },
+        "origin": {
+          "cn": "由日本作家渡边淳一于 2007 年在同名畅销书《钝感力》中提出，推崇面对小挫的心理韧性。",
+          "tw": "由日本作家渡邊淳一於 2007 年在同名暢銷書《鈍感力》中提出，推崇面對小挫的心理韌性。",
+          "en": "Popularized by Japanese author Junichi Watanabe in his 2007 book Donkanryoku as a form of everyday resilience.",
+          "ja": "作家・渡辺淳一が2007年の著書『鈍感力』で広めた、小さな摩擦を受け流すしなやかなタフさの概念。",
+          "ko": "일본 작가 와타나베 준이치가 2007년 동명 저서 《둔감력》에서 제시한 일상적 심리 회복탄력성 개념이다."
+        },
+        "practice": {
+          "cn": "对方语气冷淡或已读未回时，默认「他此刻正忙」而不是「他在讨厌我」，把注意力拉回自己的事。",
+          "tw": "對方語氣冷淡或已讀未回時，預設「他此刻正忙」而不是「他在討厭我」，把注意力拉回自己的事。",
+          "en": "When a reply is terse or late, default to 'they're busy' instead of 'they're mad at me,' and return to your own day.",
+          "ja": "そっけない返信や既読スルーを見たら「嫌われた」ではなく「今は忙しいだけ」と受け流し、自分の作業に戻ろう。",
+          "ko": "상대 답장이 짧거나 늦을 때 ‘날 싫어하나’ 대신 ‘지금 바쁘겠지’로 넘기고 내 일로 시선을 돌리자."
+        },
+        "pitfall": {
+          "cn": "钝感力是对自己情绪的保护，绝不是对他人痛苦和越界冒犯的迟钝冷漠。",
+          "tw": "鈍感力是對自己情緒的保護，絕不是對他人痛苦和越界冒犯的遲鈍冷漠。",
+          "en": "Healthy thick skin protects your peace; it is never an excuse to be oblivious to others' pain or boundaries.",
+          "ja": "自分の心を守るための鈍さであって、他人の痛みや境界線に無神経でいてよいという免罪符ではない。",
+          "ko": "둔감력은 내 마음을 지키는 방패이지, 타인의 아픔이나 경계에 무신경해도 된다는 면죄부가 아니다."
+        },
+        "prompt": {
+          "cn": "这周哪件芝麻大的小事，其实不值得你花哪怕十分钟在脑子里反复回放？",
+          "tw": "這週哪件芝麻大的小事，其實不值得你花哪怕十分鐘在腦子裡反覆重播？",
+          "en": "Which tiny annoyance this week didn't deserve even ten minutes of mental replay?",
+          "ja": "今週頭の中で何度も再生してしまった出来事のうち、本当は10分悩む価値すらない小事はどれ？",
+          "ko": "이번 주 머릿속으로 되감기했던 일 가운데 사실 10분도 고민할 가치가 없던 사소한 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -697,7 +1992,44 @@
       },
       "id": "sparkly-36",
       "baguaType": "kun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "人生和长跑一样，盯着旁边人的配速猛冲只会提前抽筋，稳住自己的呼吸和步频才能跑完全程。",
+          "tw": "人生和長跑一樣，盯著旁邊人的配速猛衝只會提前抽筋，穩住自己的呼吸和步頻才能跑完全程。",
+          "en": "Life is a distance race; matching someone else's sprint leads to cramps, while owning your pace gets you to the finish.",
+          "ja": "人生は長距離走と同じだ。隣の人のペースにつられて飛ばせば失速する。自分の呼吸を守ってこそ完走できる。",
+          "ko": "인생은 장거리 달리기와 같다. 옆 사람 속도에 맞춰 무리하면 금세 지치지만 내 호흡을 지키면 끝까지 완주한다."
+        },
+        "origin": {
+          "cn": "源自耐力运动配速哲学与精力管理研究，强调张弛有度的可持续输出优于短期透支。",
+          "tw": "源自耐力運動配速哲學與精力管理研究，強調張弛有度的可持續輸出優於短期透支。",
+          "en": "Draws from endurance pacing and energy-management science, favoring sustainable cadence over short-lived burnout.",
+          "ja": "持久系スポーツのペース配分とエネルギー管理の研究に通じ、一時的な無理より持続可能なリズムを重んじる。",
+          "ko": "지구력 스포츠의 페이스 배분과 에너지 관리 연구에서 단기 과열보다 지속 가능한 리듬을 중시하는 원리다."
+        },
+        "practice": {
+          "cn": "记录自己一周内精力最高和最低的时段，把高难度创作排在波峰，低谷时放心处理杂务或彻底充电。",
+          "tw": "記錄自己一週內精力最高和最低的時段，把高難度創作排在波峰，低谷時放心處理雜務或徹底充電。",
+          "en": "Track your natural energy peaks and dips for a week; schedule hard creative work at peaks and routine or rest at troughs.",
+          "ja": "一週間自分の集中力の波を記録し、山に難題を置き、谷の時間帯は雑務や休息に充てる時間割を組もう。",
+          "ko": "일주일간 내 에너지의 고점과 저점을 기록해 고점엔 어려운 일을, 저점엔 단순 업무나 휴식을 배치해 보자."
+        },
+        "pitfall": {
+          "cn": "别拿「我有自己的节奏」掩饰长期拖延和逃避截止期，好节奏既包含休息，也包含准时发力。",
+          "tw": "別拿「我有自己的節奏」掩飾長期拖延和逃避截止期，好節奏既包含休息，也包含準時發力。",
+          "en": "Don't disguise chronic procrastination as 'my own pace'; true rhythm pairs intentional rest with reliable delivery.",
+          "ja": "「自分のペース」を先延ばしや締切軽視の言い訳にしてはいけない。良いリズムには休む力と踏み込む力の両方がある。",
+          "ko": "‘내 페이스대로’를 상습적 미루기의 변명으로 쓰지 마라. 좋은 리듬은 쉼과 제때 몰아치는 힘을 모두 포함한다."
+        },
+        "prompt": {
+          "cn": "你最近的焦躁，是真的落后了，还是被别人的时间表带偏了配速？",
+          "tw": "你最近的焦躁，是真的落後了，還是被別人的時間表帶偏了配速？",
+          "en": "Is your recent restlessness because you're truly behind, or because you let someone else's timeline hijack your pace?",
+          "ja": "最近の焦りは本当に遅れているからなのか、それとも誰かの時計にペースを乱されただけなのか？",
+          "ko": "최근 느끼는 조급함은 진짜 뒤처져서인가, 아니면 남의 시간표에 내 페이스를 빼앗겨서인가?"
+        }
+      }
     },
     {
       "title": {
@@ -716,7 +2048,44 @@
       },
       "id": "sparkly-37",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "不许出错的系统最脆弱，允许小错发生并快速纠偏，才是真实世界里最靠谱的进步方式。",
+          "tw": "不許出錯的系統最脆弱，允許小錯發生並快速糾偏，才是真實世界裡最靠譜的進步方式。",
+          "en": "Zero-error systems are brittle; allowing small, survivable mistakes and correcting fast is how real mastery is built.",
+          "ja": "ミスを一切許さない仕組みほど脆い。小さな失敗を許容し素早く立て直す設計こそ、現実で最も強い成長法だ。",
+          "ko": "실수를 전혀 허용하지 않는 시스템이 가장 취약하다. 작은 실수를 허용하고 빠르게 고치는 쪽이 결국 가장 강하다."
+        },
+        "origin": {
+          "cn": "融汇软件工程的容错架构与哈佛学者艾米·埃德蒙森关于「心理安全感」与试错学习的研究。",
+          "tw": "融匯軟體工程的容錯架構與哈佛學者艾美·艾德蒙森關於「心理安全感」與試錯學習的研究。",
+          "en": "Blends fault-tolerant engineering with Amy Edmondson's research on psychological safety and learning from errors.",
+          "ja": "工学のフォールトトレランス設計と、エイミー・エドモンドソンの「心理的安全性」の研究に通じる考え方。",
+          "ko": "공학의 장애 허용 설계와 에이미 에드먼슨의 ‘심리적 안전감’ 및 시행착오 학습 연구에서 나왔다."
+        },
+        "practice": {
+          "cn": "尝试新方法时先划定可承受的试错预算（如时间上限或小范围灰度），出错后只记改法不翻旧账。",
+          "tw": "嘗試新方法時先劃定可承受的試錯預算（如時間上限或小範圍灰度），出錯後只記改法不翻舊帳。",
+          "en": "Set a safe error budget before trying something new—limited time or small scope—and log the fix instead of dwelling on guilt.",
+          "ja": "新しい試みには先に許容範囲（時間や小規模テスト）を決め、失敗したら反省より修正策だけを書き留めよう。",
+          "ko": "새 시도를 할 때 먼저 감당 가능한 실험 한도(시간·소규모 범위)를 정하고, 실수하면 자책 대신 수정안만 기록하자."
+        },
+        "pitfall": {
+          "cn": "容错容的是探索中的新错，不是对已知红线的敷衍大意，更不是同一个低级错误一犯再犯。",
+          "tw": "容錯容的是探索中的新錯，不是對已知紅線的敷衍大意，更不是同一個低級錯誤一犯再犯。",
+          "en": "Tolerance is for honest exploration, not carelessness on known standards or repeating the exact same sloppy mistake.",
+          "ja": "許容すべきは挑戦に伴う新しい失敗であり、基本の確認漏れや同じ不注意の繰り返しではない。",
+          "ko": "허용할 실수는 탐색 속의 새로운 실수이지, 기본을 어기는 부주의나 같은 실수의 반복이 아니다."
+        },
+        "prompt": {
+          "cn": "你有没有因为太怕犯一个小错，结果连本来稳赚的尝试都不敢开始？",
+          "tw": "你有沒有因為太怕犯一個小錯，結果連本來穩賺的嘗試都不敢開始？",
+          "en": "What worthwhile experiment have you avoided simply because you couldn't bear making a small, visible mistake?",
+          "ja": "小さなミスを恐れるあまり、本来なら試す価値の高い挑戦そのものを避けていないだろうか？",
+          "ko": "작은 실수가 두려워 정작 해 볼 가치가 충분한 시도 자체를 미루고 있지는 않은가?"
+        }
+      }
     },
     {
       "title": {
@@ -735,7 +2104,44 @@
       },
       "id": "sparkly-38",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "大脑天生盯着缺口找麻烦，刻意看见手头已有的支持和幸运，能把紧绷的匮乏感切换回踏实。",
+          "tw": "大腦天生盯著缺口找麻煩，刻意看見手頭已有的支持和幸運，能把緊繃的匱乏感切換回踏實。",
+          "en": "Our brains default to scanning for what's missing; naming what is already working shifts you from scarcity to steadiness.",
+          "ja": "脳は放っておくと欠乏ばかり探す。すでに手にある支えや恵みを意識して数えることで、焦りが落ち着きに変わる。",
+          "ko": "뇌는 본래 부족한 것만 찾아낸다. 이미 가진 지지와 행운을 의식적으로 바라볼 때 결핍의 긴장이 안정으로 바뀐다."
+        },
+        "origin": {
+          "cn": "源自心理学家罗伯特·埃蒙斯的感恩实验，证实具体记录感恩能显著提升幸福感。",
+          "tw": "源自心理學家羅伯特·埃蒙斯的感恩實驗，證實具體記錄感恩能顯著提升幸福感。",
+          "en": "Backed by psychologist Robert Emmons's gratitude studies showing measurable gains in well-being and resilience.",
+          "ja": "ポジティブ心理学者ロバート・エモンズの感謝研究に基づき、具体的な感謝の記録が幸福感と回復力を高める。",
+          "ko": "긍정심리학자 로버트 에먼스의 감사 연구에서 구체적인 감사 기록이 행복감과 회복력을 높인다는 사실이 입증됐다."
+        },
+        "practice": {
+          "cn": "睡前或烦躁时，写下今天具体帮过你的一件小事或一个正常运转的条件，并顺手真诚谢一句帮过你的人。",
+          "tw": "睡前或煩躁時，寫下今天具體幫過你的一件小事或一個正常運轉的條件，並順手真誠謝一句幫過你的人。",
+          "en": "Before bed, note one specific thing that went right today—and send a quick, genuine thank-you to someone who helped.",
+          "ja": "寝る前に今日うまくいった具体的な出来事を一つ書き出し、助けてくれた人へ短いお礼を伝えてみよう。",
+          "ko": "잠들기 전 오늘 나를 도와준 구체적인 일 한 가지를 적고, 고마운 사람에게 짧은 감사 인사를 건네 보자."
+        },
+        "pitfall": {
+          "cn": "别把感恩变成强颜欢笑的「有毒正能量」，遭遇不公或委屈时该维权就维权，不必逼自己感谢伤害。",
+          "tw": "別把感恩變成強顏歡笑的「有毒正能量」，遭遇不公或委屈時該維權就維權，不必逼自己感謝傷害。",
+          "en": "Gratitude isn't toxic positivity; you never owe thanks for mistreatment, and appreciating what's good doesn't silence fair boundaries.",
+          "ja": "理不尽や傷つきまで「感謝しよう」と自分を押し殺してはいけない。健全な感謝は正当な違和感と両立する。",
+          "ko": "감사를 억지 긍정으로 변질시키지 마라. 부당한 대우나 상처에까지 감사할 필요는 없다."
+        },
+        "prompt": {
+          "cn": "今天有哪些你习以为常的顺利，其实背后有别人默默托了一把？",
+          "tw": "今天有哪些你習以為常的順利，其實背後有別人默默托了一把？",
+          "en": "What smooth moment in your day felt automatic, yet quietly depended on someone else's effort?",
+          "ja": "今日あなたが当たり前のように過ごせた順調さの裏で、誰かが静かに支えてくれていた場面はどこだろう？",
+          "ko": "오늘 당연하게 누린 순조로움 가운데 사실 누군가가 조용히 떠받쳐 준 부분은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -754,7 +2160,44 @@
       },
       "id": "sparkly-39",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "真正的底气不是空喊「我最棒」，而是靠一次次亲手拿下具体任务，攒出「我能搞定它」的笃定。",
+          "tw": "真正的底氣不是空喊「我最棒」，而是靠一次次親手拿下具體任務，攢出「我能搞定它」的篤定。",
+          "en": "Real confidence isn't empty pep talk; it is the quiet certainty earned by repeatedly solving specific tasks yourself.",
+          "ja": "本当の自信は「自分はすごい」と唱えることではなく、具体的な課題を自力で乗り越えた実績の積み重ねから生まれる。",
+          "ko": "진짜 자신감은 ‘난 최고야’라는 빈 구호가 아니라 구체적인 과제를 직접 해낸 경험이 쌓여 만드는 확신이다."
+        },
+        "origin": {
+          "cn": "由心理学家班杜拉在 1977 年提出，指出「亲身掌握经验」是效能感最强的来源。",
+          "tw": "由心理學家班杜拉在 1977 年提出，指出「親身掌握經驗」是效能感最強的來源。",
+          "en": "Introduced by psychologist Albert Bandura in 1977, identifying mastery experiences as the strongest builder of self-belief.",
+          "ja": "心理学者アルバート・バンデューラが1977年に提唱し、「自らの達成体験」が最も強い原動力だと示した概念。",
+          "ko": "심리학자 앨버트 반두라가 1977년 제시한 개념으로, 직접 해낸 성취 경험이 효능감의 가장 강력한 원천이다."
+        },
+        "practice": {
+          "cn": "信心跌到谷底时，别硬啃最难的堡垒，先挑一件跳一跳够得着的小硬仗彻底打赢，找回掌控感。",
+          "tw": "信心跌到谷底時，別硬啃最難的堡壘，先挑一件跳一跳夠得著的小硬仗徹底打贏，找回掌控感。",
+          "en": "When confidence hits rock bottom, skip the boss fight and win one slightly stretching, winnable task to rebuild traction.",
+          "ja": "自信を失った時は難攻不落の課題に突っ込まず、背伸びすれば確実に勝てる小さな山を一つ越えて手応えを取り戻そう。",
+          "ko": "자신감이 바닥일 땐 가장 어려운 벽에 부딪히기보다 살짝 힘쓰면 이길 수 있는 작은 과제 하나를 완수해 감각을 되찾자."
+        },
+        "pitfall": {
+          "cn": "别把盲目自大误当自我效能感，脱离真实能力评估的拍胸脯只会让你在硬仗里惨败。",
+          "tw": "別把盲目自大誤當自我效能感，脫離真實能力評估的拍胸脯只會讓你在硬仗裡慘敗。",
+          "en": "Don't confuse self-efficacy with blind bravado; overpromising without real skill checks sets you up for a hard crash.",
+          "ja": "根拠のない過信と取り違えてはいけない。実力の冷静な把握を欠いた強気は、本番で手痛い失敗を招く。",
+          "ko": "근거 없는 허세와 자기효능감을 혼동하지 마라. 냉정한 실력 점검 없는 자신감은 실전에서 크게 무너진다."
+        },
+        "prompt": {
+          "cn": "过去一年，哪次「以为搞不定却真做成了」的经历最该写进你的底气档案？",
+          "tw": "過去一年，哪次「以為搞不定卻真做成了」的經歷最該寫進你的底氣檔案？",
+          "en": "Which tough moment in the past year—one you thought you'd fail at yet pulled off—belongs in your proof file?",
+          "ja": "この一年で「無理かも」と思いながら結局やり遂げた、あなたの自信の根拠になる出来事はどれだろう？",
+          "ko": "지난 1년 동안 ‘못 할 줄 알았는데 결국 해냈다’고 기록해 둘 만한 가장 값진 경험은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -773,7 +2216,44 @@
       },
       "id": "sparkly-40",
       "baguaType": "kan",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "对世界保有「为什么会这样」的追问欲，人就不会被固定套路锁死，年龄增长也不会变成思维老化。",
+          "tw": "對世界保有「為什麼會這樣」的追問欲，人就不會被固定套路鎖死，年齡增長也不會變成思維老化。",
+          "en": "Keeping alive the urge to ask 'why does this work?' prevents habits from hardening into mental rigidity as years pass.",
+          "ja": "「なぜこうなっているのか」と問い続ける限り、人は決まった型に閉じ込められず、年齢を重ねても思考が瑞々しい。",
+          "ko": "세상을 향해 ‘왜 이럴까’ 묻는 마음을 잃지 않으면 관성에 갇히지 않고 나이가 들어도 생각이 늙지 않는다."
+        },
+        "origin": {
+          "cn": "呼应心理学家乔治·勒文斯坦的「信息缺口理论」与科学探索精神，好奇心是最持久的内在驱动力。",
+          "tw": "呼應心理學家喬治·勒文斯坦的「資訊缺口理論」與科學探索精神，好奇心是最持久的內在驅動力。",
+          "en": "Aligns with George Loewenstein's information-gap theory of curiosity—the most durable engine of intrinsic learning.",
+          "ja": "心理学者ジョージ・ローウェンスタインの「情報ギャップ理論」にも通じる、最も息の長い内発的動機。",
+          "ko": "심리학자 조지 로웬스타인의 ‘정보 격차 이론’과 맞닿아 있으며 가장 오래가는 내적 동기다."
+        },
+        "practice": {
+          "cn": "每周刻意接触一个陌生样本：读一篇跨行长文、试一款新工具，或向不同职业者请教半小时。",
+          "tw": "每週刻意接觸一個陌生樣本：讀一篇跨行長文、試一款新工具，或向不同職業者請教半小時。",
+          "en": "Each week, explore one unfamiliar artifact—a deep essay outside your field, a new tool, or a 30-minute chat with another craft.",
+          "ja": "毎週ひとつ未知の領域に触れよう。異分野の良記事を読む、新しい道具を試す、違う職種の人に30分話を聞くのでもいい。",
+          "ko": "매주 낯선 분야 하나를 의식적으로 접해 보자. 다른 업계의 긴 글, 새 도구 체험, 다른 직업군과의 30분 대화가 좋다."
+        },
+        "pitfall": {
+          "cn": "别把沉迷八卦猎奇和刷信息流当成好奇心，真正的好奇心会带你动手验证，而不只是浅尝辄止地围观。",
+          "tw": "別把沉迷八卦獵奇和滑資訊流當成好奇心，真正的好奇心會帶你動手驗證，而不只是淺嘗輒止地圍觀。",
+          "en": "Don't confuse doomscrolling gossip with curiosity; genuine curiosity leads you to dig deeper and test, not just spectate.",
+          "ja": "ゴシップ漁りやSNSの流し見は好奇心ではない。本物の好奇心は「自分で確かめてみる」行動へとつながる。",
+          "ko": "가십 소비나 피드 훑기를 호기심으로 착각하지 마라. 진짜 호기심은 구경에서 끝나지 않고 직접 탐구하게 만든다."
+        },
+        "prompt": {
+          "cn": "你有多久没因为单纯「想知道它怎么运转」，认真钻研过与KPI无关的事了？",
+          "tw": "你有多久沒因為單純「想知道它怎麼運轉」，認真鑽研過與KPI無關的事了？",
+          "en": "How long has it been since you dug into something purely to see how it works, with zero KPIs attached?",
+          "ja": "損得やKPIとは無関係に「仕組みを知りたい」という純粋な理由だけで夢中になったのは、いつが最後だろう？",
+          "ko": "성과나 KPI와 상관없이 그저 ‘어떻게 돌아가는지 궁금해서’ 무언가를 파고든 게 언제 마지막이었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -792,7 +2272,44 @@
       },
       "id": "sparkly-41",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "乐观不是否认眼前的糟糕，而是把挫折看作暂时的局部问题，相信行动能撬动改变。",
+          "tw": "樂觀不是否認眼前的糟糕，而是把挫折看作暫時的局部問題，相信行動能撬動改變。",
+          "en": "Optimism isn't denying how bad things are; it treats setbacks as temporary and solvable through action.",
+          "ja": "楽観主義とは現状の厳しさを否定することではなく、挫折を一時的で行動により変えられる課題と捉える姿勢だ。",
+          "ko": "낙관주의는 눈앞의 어려움을 부정하는 것이 아니라, 좌절을 일시적이고 행동으로 바꿀 수 있는 문제로 보는 태도다."
+        },
+        "origin": {
+          "cn": "源于积极心理学先驱马丁·塞利格曼的“习得性乐观”研究，强调归因方式决定韧性。",
+          "tw": "源於正向心理學先驅馬丁·塞利格曼的「習得性樂觀」研究，強調歸因方式決定韌性。",
+          "en": "Rooted in positive psychologist Martin Seligman's research on learned optimism and explanatory style.",
+          "ja": "ポジティブ心理学の開拓者マーティン・セリグマンの「学習性楽観主義」研究に由来し、解釈の癖が回復力を決める。",
+          "ko": "긍정심리학의 선구자 마틴 셀리그먼의 '학습된 낙관주의' 연구에서 비롯되어, 해석 방식이 회복탄력성을 좌우한다."
+        },
+        "practice": {
+          "cn": "项目受挫复盘时，把“我总是搞砸”改写成“这次哪个环节可控、下次怎么调”。",
+          "tw": "專案受挫覆盤時，把「我總是搞砸」改寫成「這次哪個環節可控、下次怎麼調」。",
+          "en": "In a failed project retro, reframe 'I always mess up' into 'which lever was controllable and what changes next time.'",
+          "ja": "プロジェクト失敗の振り返りで「いつもダメだ」を「今回制御できた要因と次の改善点」へ書き換えよう。",
+          "ko": "프로젝트가 어긋났을 때 '난 늘 망쳐' 대신 '이번에 통제할 수 있던 변수와 다음 조정점'으로 바꿔 적어보라."
+        },
+        "pitfall": {
+          "cn": "别把盲目打鸡血、回避风险当乐观，缺少备选预案的自信只是赌运气。",
+          "tw": "別把盲目打雞血、迴避風險當樂觀，缺少備選預案的自信只是賭運氣。",
+          "en": "Don't confuse blind hype or ignoring risk with optimism; confidence without a fallback plan is just gambling.",
+          "ja": "リスクから目を逸らす根拠なき強気を楽観と混同してはいけない。代替案なき自信はただの賭けだ。",
+          "ko": "위험을 외면한 맹목적 긍정과 낙관을 혼동하지 마라. 대비책 없는 자신감은 그저 운에 맡기는 도박일 뿐이다."
+        },
+        "prompt": {
+          "cn": "最近让你头疼的难题里，哪一小步是今天就能动手的？",
+          "tw": "最近讓你頭疼的難題裡，哪一小步是今天就能動手的？",
+          "en": "Inside the problem stressing you out most right now, what one small step can you actually take today?",
+          "ja": "最近頭を悩ませている問題の中で、今日すぐ着手できる最小の一歩は何だろうか？",
+          "ko": "요즘 가장 골치 아픈 문제 중에서 오늘 당장 실행할 수 있는 가장 작은 한 걸음은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -811,7 +2328,44 @@
       },
       "id": "sparkly-42",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "内观是在情绪上头时暂停反应，像旁观者一样把模糊的烦躁拆成具体念头和诱因。",
+          "tw": "內觀是在情緒上頭時暫停反應，像旁觀者一樣把模糊的煩躁拆成具體念頭和誘因。",
+          "en": "Introspection means pausing mid-emotion to examine vague agitation like an observer, naming the real trigger.",
+          "ja": "内観とは感情が昂ぶった瞬間に反応を止め、傍観者のように漠然とした苛立ちを具体的な思考と引き金へ分解することだ。",
+          "ko": "내관은 감정이 치밀 때 반응을 멈추고, 관찰자처럼 막연한 짜증을 구체적인 생각과 촉발 요인으로 해부하는 일이다."
+        },
+        "origin": {
+          "cn": "融合东方禅修内观传统与现代元认知心理学，核心是跳出情绪去观察情绪本身。",
+          "tw": "融合東方禪修內觀傳統與現代後設認知心理學，核心是跳出情緒去觀察情緒本身。",
+          "en": "Blends Eastern Vipassana contemplative roots with modern metacognition—observing thoughts rather than being swept away.",
+          "ja": "東洋のヴィパッサナー瞑想と現代のメタ認知心理学に根ざし、感情に飲まれず感情そのものを観る技法だ。",
+          "ko": "동양의 위빠사나 수행 전통과 현대 메타인지 심리학이 맞닿아, 감정에 휩쓸리지 않고 감정을 바라보는 데 초점을 둔다."
+        },
+        "practice": {
+          "cn": "心里莫名冒火或拖延时，拿三分钟写下“我在怕什么、想要什么”，往往写完就松了。",
+          "tw": "心裡莫名冒火或拖延時，拿三分鐘寫下「我在怕什麼、想要什麼」，往往寫完就鬆了。",
+          "en": "When irritated or procrastinating, spend three minutes writing 'what am I afraid of or wanting here?' Clarity breaks the loop.",
+          "ja": "理由なく苛立ったり先延ばしするとき、3分だけ「何を恐れ、何を望んでいるか」を書き出すと霧が晴れる。",
+          "ko": "이유 없이 화가 나거나 미루고 있을 때 3분만 '내가 두려워하는 것과 원하는 것'을 적어보면 엉킴이 풀린다."
+        },
+        "pitfall": {
+          "cn": "内观不是钻牛角尖式的精神内耗，反复审判自己只会越想越堵，而不是看清真相。",
+          "tw": "內觀不是鑽牛角尖式的精神內耗，反覆審判自己只會越想越堵，而不是看清真相。",
+          "en": "Introspection is not anxious rumination; putting yourself on trial deepens the spiral instead of bringing clarity.",
+          "ja": "内観は自己批判のループに陥る反芻思考ではない。自分を裁き続けても視界は開けず消耗するだけだ。",
+          "ko": "내관은 끝없이 자책하는 반추와 다르다. 스스로를 심판하기만 하면 진실은 안 보이고 감정 소모만 커진다."
+        },
+        "prompt": {
+          "cn": "此刻让你隐隐不安的那件事，底层真正卡住你的情绪是什么？",
+          "tw": "此刻讓你隱隱不安的那件事，底層真正卡住你的情緒是什麼？",
+          "en": "Beneath the thing quietly bothering you right now, what exact emotion is actually holding you stuck?",
+          "ja": "今あなたを漠然と落ち着かなくさせている件の奥底で、本当につかえている感情は何だろうか？",
+          "ko": "지금 당신을 은근히 불편하게 만드는 그 일의 바닥에는 어떤 감정이 걸려 있는가?"
+        }
+      }
     },
     {
       "title": {
@@ -830,7 +2384,44 @@
       },
       "id": "sparkly-43",
       "baguaType": "kun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "延迟满足不是苦行僧式硬忍，而是看清复利后，主动用眼前的廉价爽感换长期高回报。",
+          "tw": "延遲滿足不是苦行僧式硬忍，而是看清複利後，主動用眼前的廉價爽感換長期高回報。",
+          "en": "Delayed gratification isn't grim self-denial; it's trading cheap instant hits for compounding long-term payoff.",
+          "ja": "遅延満足とは苦行のように我慢することではなく、複利を見据えて目先の安易な快楽を長期の大きな果実と交換する選択だ。",
+          "ko": "만족 지연은 무작정 참는 고행이 아니라, 복리를 내다보고 눈앞의 값싼 쾌감을 장기적인 큰 보상으로 바꾸는 선택이다."
+        },
+        "origin": {
+          "cn": "源自心理学家沃尔特·米歇尔著名的“棉花糖实验”，后续研究更强调环境与信任的作用。",
+          "tw": "源自心理學家華特·米歇爾著名的「棉花糖實驗」，後續研究更強調環境與信任的作用。",
+          "en": "Famous from psychologist Walter Mischel's Stanford Marshmallow Experiment, later refined to highlight trust and environment.",
+          "ja": "心理学者ウォルター・ミシェルの「マシュマロ実験」で広く知られ、後の研究では環境設計や信頼の重要性も示された。",
+          "ko": "심리학자 월터 미셸의 '마시멜로 실험'으로 유명하며, 후속 연구에서는 환경 설계와 신뢰의 중요성도 강조되었다."
+        },
+        "practice": {
+          "cn": "把诱惑移出视线（关推送、手机放客厅），比靠意志力死扛更能稳住深度学习与储蓄。",
+          "tw": "把誘惑移出視線（關推播、手機放客廳），比靠意志力死扛更能穩住深度學習與儲蓄。",
+          "en": "Remove temptations from sight—mute alerts, leave your phone in another room—rather than relying on raw willpower.",
+          "ja": "通知を切る・スマホを別室に置くなど誘惑を視界から消すほうが、根性論より学習や貯蓄を確実に支える。",
+          "ko": "알림을 끄고 휴대폰을 다른 방에 두는 식으로 유혹을 치우는 것이 의지력에 기대는 것보다 훨씬 잘 통한다."
+        },
+        "pitfall": {
+          "cn": "别陷入“永远留到以后享受”的匮乏感，把当下活成苦役反而容易触发报复性放纵。",
+          "tw": "別陷入「永遠留到以後享受」的匱乏感，把當下活成苦役反而容易觸發報復性放縱。",
+          "en": "Don't postpone all joy forever; turning the present into misery usually triggers a boomerang binge.",
+          "ja": "楽しみを永遠に先送りする欠乏思考に陥ると、現在が苦役になり反動的な暴走を招きやすい。",
+          "ko": "기쁨을 영원히 미루는 결핍 마인드에 빠지면 현재가 고통스러워져 오히려 보상 심리로 폭주하게 된다."
+        },
+        "prompt": {
+          "cn": "为了半年后最想要的结果，你愿意从今天起戒掉哪一个随手可得的小诱惑？",
+          "tw": "為了半年後最想要的結果，你願意從今天起戒掉哪一個隨手可得的小誘惑？",
+          "en": "For the outcome you want most six months from now, which easy daily temptation are you willing to drop today?",
+          "ja": "半年後に一番ほしい結果のために、今日から手放せる身近な小さな誘惑は何だろうか？",
+          "ko": "6개월 뒤 가장 원하는 결과를 얻기 위해 오늘부터 내려놓을 작은 유혹 하나는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -849,7 +2440,44 @@
       },
       "id": "sparkly-44",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "自我关怀是在跌倒时不对自己落井下石，承认脆弱是人类共通体验，温和地扶自己起身。",
+          "tw": "自我關懷是在跌倒時不對自己落井下石，承認脆弱是人類共通體驗，溫和地扶自己起身。",
+          "en": "Self-compassion means refusing to kick yourself when down—recognizing struggle as human and helping yourself back up.",
+          "ja": "セルフ・コンパッションとは失敗時に自分を追い詰めず、弱さを人間共通の経験として認め穏やかに立て直す力だ。",
+          "ko": "자기 연민은 넘어졌을 때 스스로를 짓밟지 않고, 취약함을 인간 공통의 경험으로 받아들이며 다정하게 일으켜 세우는 힘이다."
+        },
+        "origin": {
+          "cn": "由心理学家克里斯汀·内夫提出，包含善待自己、共通人性与正念觉察三个核心维度。",
+          "tw": "由心理學家克里斯汀·內夫提出，包含善待自己、共通人性與正念覺察三個核心維度。",
+          "en": "Coined by researcher Kristin Neff around three pillars: self-kindness, common humanity, and mindful awareness.",
+          "ja": "心理学者クリスティン・ネフが提唱し、自己への優しさ・共通の人間性・マインドフルネスの3要素からなる。",
+          "ko": "심리학자 크리스틴 네프가 정립한 개념으로, 자기 친절·보편적 인간성·마음챙김의 세 축으로 구성된다."
+        },
+        "practice": {
+          "cn": "犯错想痛骂自己“真蠢”时，换位想想：如果挚友出这岔子，你会怎么安慰并帮他补救？",
+          "tw": "犯錯想痛罵自己「真蠢」時，換位想想：如果摯友出這岔子，你會怎麼安慰並幫他補救？",
+          "en": "When you're about to call yourself an idiot for a mistake, ask what you'd say to a close friend in the exact same spot.",
+          "ja": "ミスして自分を「馬鹿だ」と責めたくなったら、親友が同じ失敗をしたときに掛ける言葉で自分に語りかけよう。",
+          "ko": "실수하고 스스로를 바보라고 몰아세우고 싶을 때, 절친이 같은 일을 겪었다면 건넬 말을 나에게 먼저 해보라."
+        },
+        "pitfall": {
+          "cn": "自我关怀不是放任摆烂或逃避责任，真正善待自己的人依然会复盘修正、为后果买单。",
+          "tw": "自我關懷不是放任擺爛或逃避責任，真正善待自己的人依然會覆盤修正、為後果買單。",
+          "en": "Self-compassion isn't self-indulgence or dodging accountability; caring for yourself still means owning the fix.",
+          "ja": "自分を甘やかして責任逃れすることではない。本当に自分を大切にする人は、責めずに冷静に修正へ動く。",
+          "ko": "자기 연민은 방임이나 책임 회피가 아니다. 진짜로 나를 아끼는 사람은 자책 대신 냉정하게 복구와 수정을 택한다."
+        },
+        "prompt": {
+          "cn": "最近哪件事上，你对自己说的话其实比对任何人都苛刻？",
+          "tw": "最近哪件事上，你對自己說的話其實比對任何人都苛刻？",
+          "en": "On what recent issue have you spoken to yourself more harshly than you ever would to anyone else?",
+          "ja": "最近あった出来事の中で、他の誰よりも自分自身に厳しすぎる言葉をかけてしまったのは何だろうか？",
+          "ko": "최근 겪은 일 중 다른 누구에게보다 나 자신에게 유독 가혹하게 말했던 순간은 언제인가?"
+        }
+      }
     },
     {
       "title": {
@@ -868,7 +2496,44 @@
       },
       "id": "sparkly-45",
       "baguaType": "li",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "接纳自我就是不再把“全部修好”当成喜欢自己的前提，带着真实短板和长处如实生活。",
+          "tw": "接納自我就是不再把「全部修好」當成喜歡自己的前提，帶著真實短板和長處如實生活。",
+          "en": "Self-acceptance means stopping the habit of making perfection a prerequisite for worth, and working honestly with who you are.",
+          "ja": "自己受容とは「欠点を全部直してから自分を認める」のをやめ、強みも弱みも含めた等身大の自分で生き始めることだ。",
+          "ko": "자기 수용은 '완벽해진 뒤에야 나를 인정하겠다'는 조건을 거두고, 강점과 약점을 있는 그대로 안고 살아가는 태도다."
+        },
+        "origin": {
+          "cn": "人本主义心理学家卡尔·罗杰斯指出：奇怪的悖论在于，当我如实接纳自己时，改变才真正发生。",
+          "tw": "人本主義心理學家卡爾·羅傑斯指出：奇怪的悖論在於，當我如實接納自己時，改變才真正發生。",
+          "en": "Echoes Carl Rogers's famous paradox: 'The curious paradox is that when I accept myself just as I am, then I can change.'",
+          "ja": "人間性心理学者カール・ロジャーズの「ありのままの自分を受け入れたとき初めて変化できる」という逆説に由来する。",
+          "ko": "인본주의 심리학자 칼 로저스가 말한 '있는 그대로의 나를 받아들일 때 비로소 변화가 시작된다'는 역설에서 비롯된다."
+        },
+        "practice": {
+          "cn": "选岗位或定计划时，别硬逼内向者演社牛，而是围绕自己的真实天赋与精力节奏设计打法。",
+          "tw": "選職位或定計畫時，別硬逼內向者演社牛，而是圍繞自己的真實天賦與精力節奏設計打法。",
+          "en": "Design your career and routines around your real strengths and energy rhythm instead of forcing yourself into someone else's mold.",
+          "ja": "仕事や計画は他人の型に無理やり合わせず、自分の気質やエネルギーの波に合う戦い方を設計しよう。",
+          "ko": "직무나 루틴을 남의 틀에 억지로 끼워 맞추지 말고, 내 실제 기질과 에너지 리듬에 맞는 방식으로 설계하라."
+        },
+        "pitfall": {
+          "cn": "接纳不是拿“我就这样”当拒绝成长的挡箭牌，承认现状是起点，不是躺平的终点。",
+          "tw": "接納不是拿「我就這樣」當拒絕成長的擋箭牌，承認現狀是起點，不是躺平的終點。",
+          "en": "Acceptance isn't hiding behind 'that's just how I am' to avoid growth; seeing reality clearly is the starting line, not the finish.",
+          "ja": "「自分はこういう人間だから」と成長を拒む言い訳にしてはならない。現状を認めるのは終着点ではなく出発点だ。",
+          "ko": "'난 원래 이래'라며 성장을 거부하는 방패로 삼지 마라. 현재를 인정하는 것은 멈춤이 아니라 출발선이다."
+        },
+        "prompt": {
+          "cn": "你身上哪个一直想藏起来的不完美，其实换个场景也能成为你的特点？",
+          "tw": "你身上哪個一直想藏起來的不完美，其實換個場景也能成為你的特點？",
+          "en": "Which imperfection you keep trying to hide might actually become a distinct strength in the right context?",
+          "ja": "ずっと隠したかった自分の不完全さのうち、環境を変えれば持ち味になりそうなものは何だろうか？",
+          "ko": "계속 숨기고 싶었던 나의 불완전함 중, 장면을 바꾸면 오히려 나만의 개성이 될 수 있는 부분은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -887,7 +2552,44 @@
       },
       "id": "sparkly-46",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "归零思维是主动清掉过去功劳簿和沉没成本的包袱，用新人的好奇与清醒面对下一局。",
+          "tw": "歸零思維是主動清掉過去功勞簿和沉沒成本的包袱，用新人的好奇與清醒面對下一局。",
+          "en": "Reset thinking means setting down past trophies and sunk costs so you can enter the next chapter with a beginner's clarity.",
+          "ja": "ゼロベース思考とは過去の栄光やサンクコストの荷物を自ら下ろし、初心者の好奇心と冷静さで次の局面に臨む姿勢だ。",
+          "ko": "제로 리셋 사고는 과거의 성과와 매몰 비용이라는 짐을 스스로 내려놓고, 초심자의 시선과 명료함으로 다음 판에 임하는 태도다."
+        },
+        "origin": {
+          "cn": "呼应禅宗“初心”理念与管理学“归零心态”，提醒人在顺境与换赛道时警惕路径依赖。",
+          "tw": "呼應禪宗「初心」理念與管理學「歸零心態」，提醒人在順境與換賽道時警惕路徑依賴。",
+          "en": "Echoes Zen 'beginner's mind' (Shoshin) and management's zero-based mindset, guarding against path dependence after success.",
+          "ja": "禅の「初心」や経営学のゼロベース発想に通じ、成功後や環境変化の局面で過去の成功体験への固執を戒める。",
+          "ko": "선불교의 '초심'과 경영학의 제로 베이스 사고와 맞닿아, 성공 이후나 전환기에 과거 관성에 갇히는 것을 경계한다."
+        },
+        "practice": {
+          "cn": "接手新业务或升职转岗时，先花两周只提问少下结论，把“我以前都这么干”锁进抽屉。",
+          "tw": "接手新業務或升職轉崗時，先花兩週只提問少下結論，把「我以前都這麼幹」鎖進抽屜。",
+          "en": "When stepping into a new role or project, spend two weeks asking questions before prescribing—lock 'how we did it before' away.",
+          "ja": "異動や新規事業では最初の2週間、過去のやり方を封印して結論を急がず質問に徹してみよう。",
+          "ko": "새 직무나 프로젝트를 맡으면 첫 2주는 '예전엔 이렇게 했다'는 말을 접고 질문하며 관찰하는 데 집중해보라."
+        },
+        "pitfall": {
+          "cn": "归零清的是傲慢和执念，不是把辛苦攒下的复盘经验、人脉口碑和底层能力全盘扔掉。",
+          "tw": "歸零清的是傲慢和執念，不是把辛苦攢下的覆盤經驗、人脈口碑和底層能力全盤扔掉。",
+          "en": "Resetting clears ego and rigid habits—not your hard-won lessons, reputation, or transferable skills.",
+          "ja": "リセットするのは慢心と執着であって、積み上げた学びや信頼、基礎スキルまで捨て去ることではない。",
+          "ko": "비워야 할 것은 오만과 집착이지, 힘들게 쌓아 올린 경험과 신뢰, 본질적 역량까지 버리는 것이 아니다."
+        },
+        "prompt": {
+          "cn": "如果你今天是第一天来做现在这份工作，你最先会改掉哪一个旧习惯？",
+          "tw": "如果你今天是第一天來做現在這份工作，你最先會改掉哪一個舊習慣？",
+          "en": "If today were your very first day in your current role, which old habit would you change immediately?",
+          "ja": "もし今日が今の仕事の初日だったとしたら、真っ先に改める古い習慣は何だろうか？",
+          "ko": "만약 오늘이 지금 하는 일의 첫날이라면, 가장 먼저 바꿀 오래된 습관은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -906,7 +2608,44 @@
       },
       "id": "sparkly-47",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "正念当下是把飘在懊悔过去和预演灾祸里的注意力拉回此刻，如实感知正在发生的一切。",
+          "tw": "正念當下是把飄在懊悔過去和預演災禍裡的注意力拉回此刻，如實感知正在發生的一切。",
+          "en": "Mindful presence pulls attention back from replaying the past or catastrophizing the future into what is actually happening now.",
+          "ja": "マインドフルネスとは過去の後悔や未来の不安に散った注意を「今ここ」へ戻し、起きている現実を評価せず感じ取ることだ。",
+          "ko": "마음챙김은 과거의 후회와 미래의 불안에 흩어진 주의를 지금 이 순간으로 되돌려, 현재를 있는 그대로 느끼는 연습이다."
+        },
+        "origin": {
+          "cn": "由乔·卡巴金将东方禅修引入现代医学，发展出正念减压疗法（MBSR）并广泛验证。",
+          "tw": "由喬·卡巴金將東方禪修引入現代醫學，發展出正念減壓療法（MBSR）並廣泛驗證。",
+          "en": "Brought into modern medicine by Jon Kabat-Zinn through Mindfulness-Based Stress Reduction (MBSR), backed by decades of evidence.",
+          "ja": "ジョン・カバットジンが東洋の瞑想を現代医療へ導入し、マインドフルネスストレス低減法（MBSR）として体系化した。",
+          "ko": "존 카밧진이 동양 명상을 현대 의학에 접목해 마음챙김 기반 스트레스 감소(MBSR) 프로그램으로 체계화했다."
+        },
+        "practice": {
+          "cn": "吃饭、走路或切任务前，停下三十秒只专注三次深呼吸和身体触感，给大脑清一次缓存。",
+          "tw": "吃飯、走路或切任務前，停下三十秒只專注三次深呼吸和身體觸感，給大腦清一次快取。",
+          "en": "Between tasks or meals, pause for 30 seconds to feel three slow breaths and your feet on the floor—a quick mental cache clear.",
+          "ja": "食事やタスク切り替えの前に30秒だけ立ち止まり、3回の深い呼吸と身体の感覚に集中して頭のキャッシュを空にしよう。",
+          "ko": "식사 전이나 업무를 전환할 때 30초만 멈춰 세 번의 깊은 호흡과 발바닥 감각에 집중하며 머리의 캐시를 비워보라."
+        },
+        "pitfall": {
+          "cn": "别把正念理解成“脑子必须一片空白”或“不许做未来规划”，走神时轻轻拉回来本身就是练习。",
+          "tw": "別把正念理解成「腦子必須一片空白」或「不許做未來規劃」，走神時輕輕拉回來本身就是練習。",
+          "en": "Mindfulness isn't forcing a blank mind or refusing to plan; noticing you drifted and gently returning is the whole practice.",
+          "ja": "頭を真っ白にすることや未来の計画を禁じることではない。気が逸れたと気づいてそっと戻す行為そのものが訓練だ。",
+          "ko": "머리를 완전히 비우거나 미래 계획을 세우지 말라는 뜻이 아니다. 딴생각을 알아차리고 부드럽게 돌아오는 것 자체가 훈련이다."
+        },
+        "prompt": {
+          "cn": "此时此刻，你脑海里有多少算力正消耗在“还没发生”或“已经翻篇”的事上？",
+          "tw": "此時此刻，你腦海裡有多少算力正消耗在「還沒發生」或「已經翻篇」的事上？",
+          "en": "Right now, how much of your mental bandwidth is being burned on something already over or not yet here?",
+          "ja": "今この瞬間、あなたの思考リソースのどれくらいが「終わったこと」や「まだ起きていないこと」に費やされているだろうか？",
+          "ko": "지금 이 순간, 당신의 정신 에너지 중 얼마나 많은 부분이 이미 끝난 일이나 아직 오지 않은 일에 쓰이고 있는가?"
+        }
+      }
     },
     {
       "title": {
@@ -925,7 +2664,44 @@
       },
       "id": "sparkly-48",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "课题分离是按“最终后果由谁承担”划清界限：做好自己可控的动作，放手他人的情绪和选择。",
+          "tw": "課題分離是按「最終後果由誰承擔」劃清界線：做好自己可控的動作，放手他人的情緒和選擇。",
+          "en": "Separating tasks draws the line by who bears the final consequence: own your actions, release others' reactions and choices.",
+          "ja": "課題の分離とは「最終的な結末を誰が引き受けるか」で線を引き、自分の行動に集中して他人の反応や選択は手放す知恵だ。",
+          "ko": "과제 분리는 '최종 결과를 누가 책임지는가'로 선을 그어, 내가 통제할 행동에 집중하고 타인의 반응과 선택은 내려놓는 지혜다."
+        },
+        "origin": {
+          "cn": "出自个体心理学创始人阿德勒的思想，经《被讨厌的勇气》普及为现代人际减负利器。",
+          "tw": "出自個體心理學創始人阿德勒的思想，經《被討厭的勇氣》普及為現代人際減負利器。",
+          "en": "A core concept of Alfred Adler's individual psychology, popularized widely through 'The Courage to Be Disliked.'",
+          "ja": "アドラー心理学の中核概念で、『嫌われる勇気』を通じて現代の人間関係の悩みを解く鍵として広まった。",
+          "ko": "알프레드 아들러의 개인심리학 핵심 개념으로, 『미움받을 용기』를 통해 현대 관계 스트레스를 푸는 열쇠로 널리 알려졌다."
+        },
+        "practice": {
+          "cn": "提完诚恳建议或发出合理拒绝后，对方接不接受、开不开心交给对方，不再替他演完一整场戏。",
+          "tw": "提完誠懇建議或發出合理拒絕後，對方接不接受、開不開心交給對方，不再替他演完一整場戲。",
+          "en": "After offering honest advice or a fair 'no,' leave how they feel or decide to them instead of rehearsing their reaction for hours.",
+          "ja": "誠実な提案や妥当な断りを伝えた後、相手がどう受け止め気分を害するかは相手の課題として手放そう。",
+          "ko": "진심 어린 조언이나 합당한 거절을 건넨 뒤 상대가 어떻게 받아들이고 기분 나빠할지는 상대의 몫으로 남겨두라."
+        },
+        "pitfall": {
+          "cn": "课题分离不是冷漠甩锅、拒绝沟通，它区分的是“谁来负责”，而不是切断关怀与协作。",
+          "tw": "課題分離不是冷漠甩鍋、拒絕溝通，它區分的是「誰來負責」，而不是切斷關懷與協作。",
+          "en": "Separating tasks isn't cold indifference or dodging teamwork; it clarifies ownership without cutting off care.",
+          "ja": "冷たく突き放したり責任放棄することではない。関わりや思いやりを絶つのではなく、最終責任の所在を分けるのだ。",
+          "ko": "과제 분리는 냉정하게 선을 긋고 책임을 떠넘기는 게 아니다. 배려와 협력을 끊는 것이 아니라 책임의 주체를 나누는 일이다."
+        },
+        "prompt": {
+          "cn": "最近让你精疲力竭的那件事，其实是谁的课题被你悄悄扛到了自己肩上？",
+          "tw": "最近讓你精疲力竭的那件事，其實是誰的課題被你悄悄扛到了自己肩上？",
+          "en": "In whatever is draining you most right now, whose task have you quietly hoisted onto your own shoulders?",
+          "ja": "最近あなたを疲れさせている問題の中で、実は他人の課題なのに自分で背負い込んでいるものは何だろうか？",
+          "ko": "요즘 당신을 가장 지치게 하는 일 중에서 사실은 남의 과제인데 내가 떠안고 있는 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -944,7 +2720,44 @@
       },
       "id": "sparkly-49",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "信任不是靠宏大誓言赢来的，而是由无数次“说到做到、有变数提前说”的小事慢慢攒出来的。",
+          "tw": "信任不是靠宏大誓言贏來的，而是由無數次「說到做到、有變數提前說」的小事慢慢攢出來的。",
+          "en": "Trust isn't won through grand promises; it compounds from countless small moments of keeping your word and flagging risks early.",
+          "ja": "信頼は立派な約束で勝ち取るものではなく、「言ったことを守る・遅れそうなら早めに報せる」小さな積み重ねで育つ。",
+          "ko": "신뢰는 거창한 다짐으로 얻는 것이 아니라, 약속을 지키고 변수가 생기면 미리 알리는 작은 행동들이 쌓여 만들어진다."
+        },
+        "origin": {
+          "cn": "呼应史蒂芬·柯维的“情感账户”与信任公式：可信度等于专业能力、可靠交付与动机透明的总和。",
+          "tw": "呼應史蒂芬·柯維的「情感帳戶」與信任公式：可信度等於專業能力、可靠交付與動機透明的總和。",
+          "en": "Reflects Stephen Covey's Emotional Bank Account and the Trust Equation: credibility, reliability, and transparent intent.",
+          "ja": "スティーブン・コヴィーの「信頼残高」や信頼方程式に通じ、専門性・確実な履行・誠実な動機が土台となる。",
+          "ko": "스티븐 코비의 '감정 은행 계좌'와 신뢰 방정식에서 강조하듯, 전문성·일관된 이행·투명한 의도가 신뢰의 기반이다."
+        },
+        "practice": {
+          "cn": "凡是答应的事记进待办按时闭环；一旦发现可能延期，第一时间同步新时间而非临时失联。",
+          "tw": "凡是答應的事記進待辦按時閉環；一旦發現可能延期，第一時間同步新時間而非臨時失聯。",
+          "en": "Log every commitment you make and close the loop on time; if a slip looms, flag it with a new ETA before anyone has to chase you.",
+          "ja": "約束したことは必ずタスク化して期限内に完了し、遅れそうなら催促される前に新しい見通しを共有しよう。",
+          "ko": "약속한 일은 반드시 기록해 기한 안에 마무리하고, 지연될 것 같으면 재촉받기 전에 새 일정을 먼저 공유하라."
+        },
+        "pitfall": {
+          "cn": "为了讨好人而满口答应、事后悄悄缩水，比当场坦诚拒绝更伤信任，因为后者至少可预期。",
+          "tw": "為了討好人而滿口答應、事後悄悄縮水，比當場坦誠拒絕更傷信任，因為後者至少可預期。",
+          "en": "Overpromising to be liked and quietly underdelivering destroys trust faster than an honest 'no'—predictability matters most.",
+          "ja": "好かれようと安請け合いして後から尻すぼみになる方が、その場で正直に断るより遥かに信頼を損なう。",
+          "ko": "좋은 사람으로 보이려 덜컥 약속하고 나중에 흐지부지하는 것이 솔직하게 거절하는 것보다 신뢰를 훨씬 크게 훼손한다."
+        },
+        "prompt": {
+          "cn": "眼下有没有哪件你随口答应却还没收尾的小事，今天就能给对方一个交代？",
+          "tw": "眼下有沒有哪件你隨口答應卻還沒收尾的小事，今天就能給對方一個交代？",
+          "en": "Is there a small promise you made casually and left hanging that you could cleanly close out today?",
+          "ja": "軽く引き受けたまま未完了になっている小さな約束のうち、今日きちんと区切りをつけられるものはあるだろうか？",
+          "ko": "가볍게 약속해 두고 아직 마무리하지 못한 작은 일 중, 오늘 깔끔하게 매듭지을 수 있는 것이 있는가?"
+        }
+      }
     },
     {
       "title": {
@@ -963,7 +2776,44 @@
       },
       "id": "sparkly-50",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "成熟地处理冲突是把“我和你对着干”转成“我们一起对着问题干”，把情绪摩擦变成信息对齐。",
+          "tw": "成熟地處理衝突是把「我和你對著幹」轉成「我們一起對著問題幹」，把情緒摩擦變成資訊對齊。",
+          "en": "Healthy conflict resolution shifts from 'me vs. you' to 'us vs. the problem,' turning friction into shared clarity.",
+          "ja": "成熟した葛藤解決とは「私対あなた」の勝ち負けから「私たち対問題」へ構図を移し、摩擦を認識合わせに変えることだ。",
+          "ko": "성숙한 갈등 해결은 '나 대 너'의 승부에서 '우리 대 문제'로 구도를 옮겨, 마찰을 정보 정렬의 계기로 바꾸는 일이다."
+        },
+        "origin": {
+          "cn": "脱胎于哈佛谈判项目的“原则谈判法”：把人与问题分开，聚焦底层利益而非表面立场。",
+          "tw": "脫胎於哈佛談判專案的「原則談判法」：把人與問題分開，聚焦底層利益而非表面立場。",
+          "en": "Draws on the Harvard Negotiation Project's principled negotiation: separate the people from the problem and focus on interests.",
+          "ja": "ハーバード流交渉術の「原則立脚型交渉」に由来し、人と問題を切り離して立場ではなく本質的な利害に焦点を当てる。",
+          "ko": "하버드 협상 프로젝트의 '원칙 협상법'에서 비롯되어, 사람과 문제를 분리하고 표면적 입장 대신 핵심 이해관계에 집중한다."
+        },
+        "practice": {
+          "cn": "争执升温时先复述对方最在乎的顾虑，再把各自方案和约束摆上白板，逐条核对共同目标。",
+          "tw": "爭執升溫時先複述對方最在乎的顧慮，再把各自方案和約束擺上白板，逐條核對共同目標。",
+          "en": "When a debate heats up, summarize the other side's core concern first, then put options and constraints side by side against the shared goal.",
+          "ja": "議論が白熱したらまず相手の最大の懸念を言い換えて確認し、双方の案と制約を並べて共通目標と照らし合わせよう。",
+          "ko": "언성이 높아질 때 먼저 상대가 가장 우려하는 지점을 정리해 확인한 뒤, 양측 대안과 제약을 공동 목표에 비춰 비교하라."
+        },
+        "pitfall": {
+          "cn": "一味回避冲突装作一团和气，并不会让分歧消失，只会把小别扭憋成日后翻旧账的大雷。",
+          "tw": "一味迴避衝突裝作一團和氣，並不會讓分歧消失，只會把小彆扭憋成日後翻舊帳的大雷。",
+          "en": "Avoiding conflict to keep fake harmony never erases disagreement—it just stores resentment for a bigger blowup later.",
+          "ja": "波風を立てまいと衝突を避け続けても不一致は消えず、小さな違和感が後から大きな爆弾となって噴き出す。",
+          "ko": "분위기를 깨지 않으려 갈등을 무조건 회피하면 이견이 사라지는 게 아니라, 묵힌 감정이 나중에 더 크게 터진다."
+        },
+        "prompt": {
+          "cn": "在最近那次让你窝火的分歧里，你真正想守住的是方案结果，还是争一口气？",
+          "tw": "在最近那次讓你窩火的分歧裡，你真正想守住的是方案結果，還是爭一口氣？",
+          "en": "In your most recent frustrating disagreement, were you fighting for the best outcome—or just to prove you were right?",
+          "ja": "最近イラッとした意見の対立で、あなたが本当に守りたかったのは最善の結果か、それとも自分の正しさか？",
+          "ko": "최근 속상했던 의견 충돌에서 당신이 정말 지키려 했던 것은 더 나은 결과였는가, 아니면 이기고 싶은 자존심이었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -982,7 +2832,44 @@
       },
       "id": "sparkly-51",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "有效反馈不是发泄不满或贴标签，而是针对具体行为说清影响与改进方向，帮对方立刻能改。",
+          "tw": "有效回饋不是發洩不滿或貼標籤，而是針對具體行為說清影響與改進方向，幫對方立刻能改。",
+          "en": "Effective feedback isn't venting or labeling; it names a specific behavior, its impact, and a clear next adjustment.",
+          "ja": "有効なフィードバックとは不満の吐露やレッテル貼りではなく、具体的な行動と影響、次の改善点を伝えて動けるようにすることだ。",
+          "ko": "효과적인 피드백은 불만 표출이나 낙인이 아니라, 구체적 행동과 그 영향, 바로 실행할 개선 방향을 짚어주는 일이다."
+        },
+        "origin": {
+          "cn": "源于组织行为学SBI反馈模型与金·斯科特的“坦诚直接”理念：既真诚关心人，又直指问题。",
+          "tw": "源於組織行為學SBI回饋模型與金·斯科特的「坦誠直接」理念：既真誠關心人，又直指問題。",
+          "en": "Grounded in the SBI (Situation-Behavior-Impact) model and Kim Scott's Radical Candor: care personally, challenge directly.",
+          "ja": "組織行動学のSBIモデルやキム・スコットの「ラディカル・キャンダー」に由来し、相手への配慮と率直な指摘を両立させる。",
+          "ko": "조직행동학의 SBI 모델과 킴 스콧의 '완전한 솔직함'에 바탕을 두며, 개인적 배려와 직접적 지적을 함께 실천한다."
+        },
+        "practice": {
+          "cn": "用“刚才会上你打断了两次，导致后端没说完风险，下次等他讲完再补充”替代“你太强势”。",
+          "tw": "用「剛才會上你打斷了兩次，導致後端沒說完風險，下次等他講完再補充」替代「你太強勢」。",
+          "en": "Replace 'you're too pushy' with 'you cut in twice during the review, so backend risks went unheard—next time let them finish first.'",
+          "ja": "「押しが強い」ではなく「会議で2度遮ったため懸念が出切らなかった、次は最後まで聞いてから補足してほしい」と伝えよう。",
+          "ko": "'너무 독단적이다' 대신 '회의에서 두 번 말을 끊어 리스크가 덜 나왔으니 다음엔 끝까지 듣고 보태달라'고 말해보라."
+        },
+        "pitfall": {
+          "cn": "别迷信“先夸再批再夸”的虚伪三明治话术，兜圈子只会稀释重点，让对方摸不着头脑。",
+          "tw": "別迷信「先誇再批再誇」的虛偽三明治話術，兜圈子只會稀釋重點，讓對方摸不著頭腦。",
+          "en": "Skip the fake 'compliment sandwich'; burying a real issue inside filler praise only blurs the message and breeds distrust.",
+          "ja": "褒めて叱って褒める形式的なサンドイッチ話法は逆効果になりやすい。遠回しにすると本質がぼやけて伝わらない。",
+          "ko": "칭찬 사이에 비판을 숨기는 형식적인 샌드위치 화법을 맹신하지 마라. 돌려 말하면 핵심이 흐려지고 진정성만 떨어진다."
+        },
+        "prompt": {
+          "cn": "最近你憋着没说的一条建议，如果只陈述事实和期待，你会怎么在三句话内说清？",
+          "tw": "最近你憋著沒說的一條建議，如果只陳述事實和期待，你會怎麼在三句話內說清？",
+          "en": "Take one piece of feedback you've been holding back—how would you state just the facts and your request in three sentences?",
+          "ja": "最近言わずに飲み込んだ指摘を、事実と期待だけで3文以内にまとめるとしたらどう伝えるだろうか？",
+          "ko": "최근 속으로만 삼킨 피드백 하나를 사실과 기대만으로 세 문장 안에 전한다면 어떻게 말하겠는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1001,7 +2888,44 @@
       },
       "id": "sparkly-52",
       "baguaType": "dui",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "给予者心态是先主动释放善意、信息与便利，用长期声誉和互助飞轮撬动比精算更大的回报。",
+          "tw": "給予者心態是先主動釋放善意、資訊與便利，用長期聲譽和互助飛輪撬動比精算更大的回報。",
+          "en": "A giver mindset leads by sharing insight, introductions, and help—building a reputation flywheel that outperforms rigid scorekeeping.",
+          "ja": "ギバー思考とは見返りを細かく計算する前に知見や助けを差し出し、長期的な評判と互恵の好循環で大きな成果を生む姿勢だ。",
+          "ko": "기버 마인드는 당장의 대가를 따지기 전에 지식과 도움을 먼저 나누어, 장기적 평판과 상호 신뢰의 선순환을 만드는 태도다."
+        },
+        "origin": {
+          "cn": "出自沃顿商学院教授亚当·格兰特《给予与索取》，指出高段位给予者最常站在成功金字塔顶端。",
+          "tw": "出自華頓商學院教授亞當·格蘭特《給予與索取》，指出高段位給予者最常站在成功金字塔頂端。",
+          "en": "From Wharton professor Adam Grant's 'Give and Take,' showing that strategic givers consistently reach the very top of performance.",
+          "ja": "ウォートン校のアダム・グラント著『GIVE & TAKE』に由来し、賢く与える人こそ長期的に最も高い成果を上げると示す。",
+          "ko": "와튼스쿨 애덤 그랜트 교수의 『기브 앤 테이크』에서 제시되었으며, 현명한 기버가 장기적으로 가장 높은 성과를 낸다는 연구에 근거한다."
+        },
+        "practice": {
+          "cn": "践行“五分钟善意”：顺手帮同行牵线、分享一份踩坑清单或开源模板，低成本却能结下深缘分。",
+          "tw": "實踐「五分鐘善意」：順手幫同行牽線、分享一份踩坑清單或開源範本，低成本卻能結下深緣分。",
+          "en": "Practice the 'five-minute favor': make a quick intro, share a checklist, or send a useful note—low cost to you, high value to them.",
+          "ja": "5分でできる親切を習慣にしよう。紹介や失敗リストの共有、小さな資料提供は自分の負担が少なく大きな信頼を生む。",
+          "ko": "'5분 호의'를 실천해보라. 간단한 소개, 시행착오 체크리스트 공유, 짧은 조언은 부담은 적지만 깊은 신뢰를 남긴다."
+        },
+        "pitfall": {
+          "cn": "别当毫无底线的老好人：亚当·格兰特同样发现，不懂设边界的给予者最容易被索取者榨干垫底。",
+          "tw": "別當毫無底線的老好人：亞當·格蘭特同樣發現，不懂設邊界的給予者最容易被索取者榨乾墊底。",
+          "en": "Don't become a selfless doormat: Grant also found that boundaryless givers burn out at the bottom when takers exploit them.",
+          "ja": "境界線のないお人好しになってはいけない。断れないギバーはテイカーに搾取され、最も燃え尽きやすいことも示されている。",
+          "ko": "경계 없는 착한 사람이 되지 마라. 그랜트의 연구에서도 선을 긋지 못하는 기버는 테이커에게 소진되어 최하위로 떨어진다."
+        },
+        "prompt": {
+          "cn": "今天你手头有没有一份现成的经验、资料或人脉，花五分钟就能帮某个人少走弯路？",
+          "tw": "今天你手頭有沒有一份現成的經驗、資料或人脈，花五分鐘就能幫某個人少走彎路？",
+          "en": "What insight, resource, or contact do you already have today that could save someone else hours in just five minutes?",
+          "ja": "今あなたが持っている経験や資料、人脈のうち、5分差し出すだけで誰かの遠回りを減らせるものは何だろうか？",
+          "ko": "오늘 당신이 이미 가진 경험·자료·인맥 중 단 5분만 나누어도 누군가의 시행착오를 크게 줄여줄 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1020,7 +2944,44 @@
       },
       "id": "sparkly-53",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "真正的影响力不靠头衔压人，而是让人因为信你的判断、懂你的逻辑，心甘情愿跟着行动。",
+          "tw": "真正的影響力不靠頭銜壓人，而是讓人因為信你的判斷、懂你的邏輯，心甘情願跟著行動。",
+          "en": "Real influence doesn't lean on a title; it moves people because they trust your judgment and see why the idea works for them.",
+          "ja": "本当の影響力とは肩書で押し切ることではなく、判断への信頼と納得感によって相手が自ら動きたくなる力だ。",
+          "ko": "진짜 영향력은 직함으로 누르는 힘이 아니라, 당신의 판단을 신뢰하고 논리에 공감해 상대가 스스로 움직이게 만드는 힘이다."
+        },
+        "origin": {
+          "cn": "源自社会心理学家罗伯特·西奥迪尼《影响力》与现代无职权领导力研究，拆解说服的底层规律。",
+          "tw": "源自社會心理學家羅伯特·西奧迪尼《影響力》與現代無職權領導力研究，拆解說服的底層規律。",
+          "en": "Draws on psychologist Robert Cialdini's 'Influence' and modern leadership studies on leading without formal authority.",
+          "ja": "社会心理学者ロバート・チャルディーニの『影響力の武器』や権限なきリーダーシップ研究に根ざす説得の原理だ。",
+          "ko": "사회심리학자 로버트 치알디니의 『설득의 심리학』과 직책 없는 리더십 연구에서 설득의 작동 원리를 정리했다."
+        },
+        "practice": {
+          "cn": "推跨部门方案前，先找关键干系人一对一聊清他的KPI痛点，把你的提案翻译成帮他省事的方案。",
+          "tw": "推跨部門方案前，先找關鍵利害關係人一對一聊清他的KPI痛點，把你的提案翻譯成幫他省事的方案。",
+          "en": "Before pitching across teams, meet key stakeholders 1-on-1 to learn their pain points and frame your proposal as relief for them.",
+          "ja": "部署横断の提案をする前に主要関係者と個別に対話し、相手の課題を聞いた上で提案を相手の利益に翻訳しよう。",
+          "ko": "타 부서와 협업을 제안하기 전 핵심 이해관계자와 1:1로 만나 상대의 고민을 듣고, 내 제안을 상대에게 유리한 언어로 번역하라."
+        },
+        "pitfall": {
+          "cn": "把操纵人心、制造焦虑或拉帮结派当影响力，短期或许得手，一旦被识破信誉就会永久透支。",
+          "tw": "把操縱人心、製造焦慮或拉幫結派當影響力，短期或許得手，一旦被識破信譽就會永久透支。",
+          "en": "Mistaking manipulation, fear-mongering, or office politics for influence may win once, then permanently bankrupts your credibility.",
+          "ja": "不安を煽ったり裏工作で人を操ることを影響力と勘違いすると、一度見抜かれた瞬間に信用を永久に失う。",
+          "ko": "불안을 조장하거나 사람을 조종하는 일을 영향력으로 착각하면 단기 효과는 있어도 들통나는 순간 평판이 영구히 무너진다."
+        },
+        "prompt": {
+          "cn": "如果你想说服一个与你没有上下级关系的人支持你的想法，你手里最硬的筹码是什么？",
+          "tw": "如果你想說服一個與你沒有上下級關係的人支持你的想法，你手裡最硬的籌碼是什麼？",
+          "en": "If you had to rally someone you have zero authority over behind your idea, what would be your strongest proof of value?",
+          "ja": "上下関係のない相手に自分の案へ賛同してもらうとしたら、あなたが差し出せる最も確かな根拠は何だろうか？",
+          "ko": "상하 관계가 전혀 없는 사람에게 내 아이디어를 지지해 달라고 설득해야 한다면, 당신이 내밀 가장 단단한 근거는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1039,7 +3000,44 @@
       },
       "id": "sparkly-54",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "主动倾听不是闭嘴等轮到自己发言，而是全神贯注听懂对方话里的事实、情绪和没说出口的诉求。",
+          "tw": "主動傾聽不是閉嘴等輪到自己發言，而是全神貫注聽懂對方話裡的事實、情緒和沒說出口的訴求。",
+          "en": "Active listening isn't staying quiet while rehearsing your reply—it's tuning in to the facts, feelings, and unspoken need.",
+          "ja": "傾聴とは黙って自分の発言番を待つことではなく、相手の言葉の奥にある事実・感情・言外のニーズまで受け取ることだ。",
+          "ko": "적극적 경청은 내 차례를 기다리며 입을 다무는 게 아니라, 상대 말 속 사실과 감정, 숨은 욕구까지 온전히 읽어내는 일이다."
+        },
+        "origin": {
+          "cn": "由心理学家卡尔·罗杰斯与理查德·法森在1957年正式提出，成为咨询、管理与谈判的基本功。",
+          "tw": "由心理學家卡爾·羅傑斯與理查德·法森在1957年正式提出，成為諮商、管理與談判的基本功。",
+          "en": "Formally coined by psychologists Carl Rogers and Richard Farson in 1957, now a cornerstone of coaching and negotiation.",
+          "ja": "1957年に心理学者カール・ロジャーズとリチャード・ファーソンが提唱し、カウンセリングや対話の基本技法となった。",
+          "ko": "1957년 심리학자 칼 로저스와 리처드 파슨이 정립한 개념으로, 상담·리더십·협상의 기본기가 되었다."
+        },
+        "practice": {
+          "cn": "对方说完后别急着给建议，先用自己的话复述一遍“你的核心意思是……我理解对吗？”再往下聊。",
+          "tw": "對方說完後別急著給建議，先用自己的話複述一遍「你的核心意思是……我理解對嗎？」再往下聊。",
+          "en": "Before jumping in with advice, paraphrase what you heard—'So the main issue for you is..., did I get that right?'—then respond.",
+          "ja": "相手が話し終えたらすぐ助言せず、「つまり一番の懸念は〜という理解で合っていますか？」と要約確認を挟もう。",
+          "ko": "상대가 말을 마치면 곧장 조언하지 말고 '핵심은 ~라는 말씀이 맞나요?'라고 내 말로 요약해 확인한 뒤 대화를 이어가라."
+        },
+        "pitfall": {
+          "cn": "边刷手机边“嗯嗯嗯”，或者急着把话题抢过来讲自己类似经历，都是披着倾听外衣的敷衍。",
+          "tw": "邊滑手機邊「嗯嗯嗯」，或者急著把話題搶過來講自己類似經歷，都是披著傾聽外衣的敷衍。",
+          "en": "Nodding 'uh-huh' while glancing at your phone—or hijacking the story with your own—is fake listening that shuts people down.",
+          "ja": "スマホを見ながら相槌を打ったり、すぐ自分の体験談へ話を奪ったりするのは、傾聴を装った無関心と同じだ。",
+          "ko": "휴대폰을 보며 건성으로 맞장구치거나 내 경험담으로 화제를 가로채는 행동은 경청을 가장한 무관심일 뿐이다."
+        },
+        "prompt": {
+          "cn": "上一次和人深聊时，你是真的在听对方，还是早就忙着在脑子里打自己的腹稿？",
+          "tw": "上一次和人深聊時，你是真的在聽對方，還是早就忙著在腦子裡打自己的腹稿？",
+          "en": "During your last important conversation, were you truly absorbing their words—or busy drafting your comeback in your head?",
+          "ja": "直近の大切な会話で、あなたは本当に相手の話を聴いていたか、それとも頭の中で自分の反論を組み立てていただけか？",
+          "ko": "최근 중요한 대화를 나눌 때 당신은 정말 상대의 말을 듣고 있었는가, 아니면 머릿속으로 내 대답만 준비하고 있었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1058,7 +3056,44 @@
       },
       "id": "sparkly-55",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "双赢思维是跳出“你多我就少”的零和执念，先一起把蛋糕做大，再设计双方都觉得划算的分配。",
+          "tw": "雙贏思維是跳出「你多我就少」的零和執念，先一起把蛋糕做大，再設計雙方都覺得划算的分配。",
+          "en": "Win-win thinking steps out of zero-sum scarcity to expand the pie first, then crafts terms where both sides genuinely gain.",
+          "ja": "Win-Win思考とは「相手が得すれば自分が損する」というゼロサム発想を離れ、まずパイを広げて双方が納得する形を探ることだ。",
+          "ko": "윈윈 사고는 '네가 얻으면 내가 잃는다'는 제로섬 틀에서 벗어나, 먼저 파이를 키운 뒤 양쪽 모두 이득이 되는 구조를 짜는 것이다."
+        },
+        "origin": {
+          "cn": "来自史蒂芬·柯维《高效能人士的七个习惯》第四习惯，同时契合博弈论中的非零和合作解。",
+          "tw": "來自史蒂芬·柯維《高效能人士的七個習慣》第四習慣，同時契合賽局理論中的非零和合作解。",
+          "en": "Habit 4 of Stephen Covey's 'The 7 Habits of Highly Effective People,' grounded in non-zero-sum game theory.",
+          "ja": "スティーブン・コヴィー『7つの習慣』の第4の習慣であり、ゲーム理論の非ゼロ和ゲームにおける協調解とも響き合う。",
+          "ko": "스티븐 코비 『성공하는 사람들의 7가지 습관』의 네 번째 습관으로, 게임이론의 비제로섬 협력 해법과 맞닿아 있다."
+        },
+        "practice": {
+          "cn": "谈价格或资源卡死时，别只盯单一数字，把账期、排期、署名权、长期复购等新筹码拉进桌面换着配。",
+          "tw": "談價格或資源卡死時，別只盯單一數字，把帳期、排期、署名權、長期復購等新籌碼拉進桌面換著配。",
+          "en": "When a price or resource negotiation stalls, add new variables—timeline, payment terms, scope, or future referrals—to unlock a trade.",
+          "ja": "価格や条件で膠着したら単一の数字だけで争わず、納期・支払条件・長期契約など別の変数をテーブルに載せて組み替えよう。",
+          "ko": "가격이나 조건 협상이 막히면 숫자 하나만 붙잡지 말고 일정·결제 조건·장기 협업 같은 새 변수를 올려 조합을 바꿔보라."
+        },
+        "pitfall": {
+          "cn": "双赢不是自己委屈退让去成全对方，如果找不到双方都满意的方案，柯维的完整原则是“好聚好散”。",
+          "tw": "雙贏不是自己委屈退讓去成全對方，如果找不到雙方都滿意的方案，柯維的完整原則是「好聚好散」。",
+          "en": "Win-win isn't sacrificing yourself to keep peace; Covey's full principle is 'Win-Win or No Deal' when mutual gain doesn't exist.",
+          "ja": "自分が泣き寝入りして相手に譲ることではない。双方の利益が成り立たないなら合意しない「Win-Winか無取引か」が原則だ。",
+          "ko": "윈윈은 내가 손해 보며 양보하는 것이 아니다. 양쪽 다 만족할 답이 없다면 거래하지 않는 '윈윈 아니면 무거래'가 원래 원칙이다."
+        },
+        "prompt": {
+          "cn": "你正在推进的一场合作或谈判里，有什么对你成本很低、但对对方价值极高的筹码？",
+          "tw": "你正在推進的一場合作或談判裡，有什麼對你成本很低、但對對方價值極高的籌碼？",
+          "en": "In a partnership or negotiation you're in right now, what costs you very little yet holds huge value for the other side?",
+          "ja": "今進めている協力や交渉の中で、あなたには低コストだが相手にとっては価値が非常に大きい要素は何だろうか？",
+          "ko": "지금 진행 중인 협업이나 협상에서 나에게는 비용이 적지만 상대에게는 가치가 아주 큰 카드는 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1077,7 +3112,44 @@
       },
       "id": "sparkly-56",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "同理心是暂时放下自己的评判滤镜，准确感知对方此刻的情绪温度，并让他知道“我接住了”。",
+          "tw": "同理心是暫時放下自己的評判濾鏡，準確感知對方此刻的情緒溫度，並讓他知道「我接住了」。",
+          "en": "Empathy means setting aside your own judgment long enough to feel the weight of someone's moment and let them know they're seen.",
+          "ja": "共感力とは自分の評価フィルターをいったん外し、相手が今感じている温度を正確に受け取って「わかった」と伝える力だ。",
+          "ko": "공감 능력은 내 판단의 안경을 잠시 내려놓고 상대의 감정 온도를 정확히 느낀 뒤 '네 마음을 안다'고 건네는 힘이다."
+        },
+        "origin": {
+          "cn": "心理学与神经科学区分认知同理与情绪同理，布琳·布朗曾精准指出：同理心是陪伴，同情心是俯视。",
+          "tw": "心理學與神經科學區分認知同理與情緒同理，布琳·布朗曾精準指出：同理心是陪伴，同情心是俯視。",
+          "en": "Psychology distinguishes cognitive and emotional empathy; Brené Brown notes empathy climbs into the hole with you, sympathy looks down.",
+          "ja": "心理学では認知的共感と情動的共感を区別し、ブレネー・ブラウンは「同情は距離を生むが、共感はつながりを生む」と説いた。",
+          "ko": "심리학은 인지적 공감과 정서적 공감을 구분하며, 브레네 브라운은 '동정은 거리를 두지만 공감은 곁에 함께 앉는 것'이라 말했다."
+        },
+        "practice": {
+          "cn": "朋友或同事吐苦水时，先别急着说“至少……”“你应该……”，一句“这事搁谁身上都憋屈”更有力量。",
+          "tw": "朋友或同事吐苦水時，先別急著說「至少……」「你應該……」，一句「這事擱誰身上都憋屈」更有力量。",
+          "en": "When someone vents, skip 'at least...' or 'you should...'; simply saying 'that sounds genuinely exhausting' opens the door.",
+          "ja": "誰かが弱音を吐いたとき「せめて〜」「こうすべき」と急がず、「それは本当にきつかったね」とまず受け止めよう。",
+          "ko": "동료나 친구가 속상함을 털어놓을 때 '그나마 다행이네'나 '이렇게 해봐' 대신 '그 상황이면 정말 답답했겠다'고 먼저 받아주라."
+        },
+        "pitfall": {
+          "cn": "同理不等于必须赞同对方的所有做法，也不必把别人的痛苦全吸进自己身体里一起沉没。",
+          "tw": "同理不等於必須贊同對方的所有做法，也不必把別人的痛苦全吸進自己身體裡一起沉沒。",
+          "en": "Empathy doesn't mean endorsing every choice they make, nor absorbing their distress until you drown alongside them.",
+          "ja": "共感は相手の行動すべてに賛成することでも、他人の苦しみを丸ごと吸い込んで一緒に沈むことでもない。",
+          "ko": "공감은 상대의 모든 행동에 동의해야 한다는 뜻이 아니며, 남의 고통을 온몸으로 떠안아 함께 무너지는 것도 아니다."
+        },
+        "prompt": {
+          "cn": "最近哪位让你觉得“难以沟通”的人，如果从他此刻承受的压力看，他的反应会突然变得合理吗？",
+          "tw": "最近哪位讓你覺得「難以溝通」的人，如果從他此刻承受的壓力看，他的反應會突然變得合理嗎？",
+          "en": "Think of someone who felt 'difficult' lately—if you picture the pressure they're under right now, does their reaction make more sense?",
+          "ja": "最近「話が通じない」と感じた相手も、その人が今背負っているプレッシャーから見直すと反応に納得がいくだろうか？",
+          "ko": "최근 '소통이 안 된다'고 느꼈던 그 사람도 지금 짊어진 압박의 자리에서 보면 그 반응이 조금은 이해되는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1096,7 +3168,44 @@
       },
       "id": "sparkly-57",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "合作思维的核心不是平摊任务，而是把不同人的长板拼成互补系统，让产出远超个人相加。",
+          "tw": "合作思維的核心不是平攤任務，而是把不同人的長板拼成互補系統，讓產出遠超個人相加。",
+          "en": "True collaboration isn't splitting chores equally; it's combining complementary strengths so the whole far exceeds the sum of parts.",
+          "ja": "協働思考の本質は作業の均等割りではなく、異なる強みを噛み合わせて個人の足し算を超える成果を生むことだ。",
+          "ko": "협업 사고의 핵심은 일을 똑같이 나누는 게 아니라, 서로 다른 강점을 맞물려 개인의 합을 넘는 결과를 만드는 것이다."
+        },
+        "origin": {
+          "cn": "源于进化生物学互惠合作机制与现代组织分工理论，复杂时代的难题几乎都超出单兵能力上限。",
+          "tw": "源於演化生物學互惠合作機制與現代組織分工理論，複雜時代的難題幾乎都超出單兵能力上限。",
+          "en": "Rooted in evolutionary cooperation and modern specialization—complex modern problems routinely exceed any solo hero's ceiling.",
+          "ja": "進化生物学の互恵的協力や現代の組織分業論に根ざし、複雑な課題ほど単独の英雄では越えられない壁がある。",
+          "ko": "진화생물학의 호혜적 협력과 현대 조직 분업 이론에 뿌리를 두며, 복잡한 문제일수록 개인의 한계를 넘어서기 때문이다."
+        },
+        "practice": {
+          "cn": "启动项目前先对齐三件事：共同验收标准、接口交接节点、各自兜底范围，减少互相猜和返工。",
+          "tw": "啟動專案前先對齊三件事：共同驗收標準、介面交接節點、各自兜底範圍，減少互相猜和返工。",
+          "en": "Before kicking off teamwork, align on three things: shared definition of done, handoff checkpoints, and clear ownership boundaries.",
+          "ja": "協業の開始前に「共通の完了条件」「引き継ぎの節目」「各自の責任範囲」の3点を揃えると手戻りが激減する。",
+          "ko": "협업을 시작하기 전 '공통 완료 기준·인수인계 시점·각자의 책임 범위' 세 가지를 먼저 맞추면 불필요한 재작업이 줄어든다."
+        },
+        "pitfall": {
+          "cn": "把所有事都拉大群开会投票叫伪协作，分工不清的集体负责往往演变成谁也不负责。",
+          "tw": "把所有事都拉大群開會投票叫偽協作，分工不清的集體負責往往演變成誰也不負責。",
+          "en": "Pulling everyone into endless meetings is fake collaboration; blurry shared ownership usually means nobody owns it at all.",
+          "ja": "何でも大人数の会議や多数決に掛けるのは偽の協働だ。役割が曖昧な全員責任は、結局だれも責任を取らない状態になる。",
+          "ko": "사소한 일까지 전부 회의와 투표로 끌고 가는 것은 가짜 협업이다. 역할이 흐린 공동 책임은 결국 아무도 책임지지 않게 만든다."
+        },
+        "prompt": {
+          "cn": "你现在死磕的哪块短板，其实找一位互补搭档合作就能又快又好地解决？",
+          "tw": "你現在死磕的哪塊短板，其實找一位互補搭檔合作就能又快又好地解決？",
+          "en": "Which weak spot are you grinding on alone right now that a complementary partner could help solve twice as well?",
+          "ja": "今あなたが一人で苦戦している弱点のうち、強みの違う相手と組めば一気に突破できるものは何だろうか？",
+          "ko": "지금 혼자 끙끙대며 붙잡고 있는 약점 중, 강점이 다른 파트너와 손잡으면 훨씬 빠르고 깔끔하게 풀릴 일은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1115,7 +3224,44 @@
       },
       "id": "sparkly-58",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "管理期望不是刻意压低标准，而是在事情开始前把目标、边界和风险摊在明面上，避免落差伤人。",
+          "tw": "管理期望不是刻意壓低標準，而是在事情開始前把目標、邊界和風險攤在明面上，避免落差傷人。",
+          "en": "Managing expectations isn't sandbagging; it's putting scope, timelines, and risks on the table early so surprises don't erode trust.",
+          "ja": "期待値調整とはわざと目標を低く見せることではなく、着手前に範囲・期限・リスクを明示して認識のズレを防ぐことだ。",
+          "ko": "기대치 관리는 일부러 눈높이를 낮추는 게 아니라, 시작 전에 목표·범위·리스크를 투명하게 맞춰 실망과 오해를 막는 일이다."
+        },
+        "origin": {
+          "cn": "源自行为经济学“期望-实绩差距”理论与项目管理实践：人的满意度往往取决于结果与预期的差值。",
+          "tw": "源自行為經濟學「期望-實績差距」理論與專案管理實踐：人的滿意度往往取決於結果與預期的差值。",
+          "en": "Rooted in behavioral economics' expectation-disconfirmation theory: satisfaction depends heavily on reality minus expectation.",
+          "ja": "行動経済学の期待不一致理論とプロジェクト管理の実務に由来し、満足度は「実績と事前の期待の差」で大きく決まる。",
+          "ko": "행동경제학의 기대 불일치 이론과 프로젝트 관리 실무에서 비롯되며, 만족도는 결국 결과와 사전 기대의 차이에서 결정된다."
+        },
+        "practice": {
+          "cn": "接需求时先写清“这次做什么、不做什么、周五先交哪一版”，有延期苗头提前半程预警。",
+          "tw": "接需求時先寫清「這次做什麼、不做什麼、週五先交哪一版」，有延期苗頭提前半程預警。",
+          "en": "When taking on a request, state 'what's in, what's out, and what lands Friday'—and flag any risk halfway through, not at the deadline.",
+          "ja": "依頼を受けたら「今回やること・やらないこと・金曜に出す範囲」を明文化し、遅れの兆しは折り返し地点で報せよう。",
+          "ko": "요청을 받을 때 '이번에 할 것·안 할 것·금요일 1차 산출물'을 먼저 적고, 지연 조짐은 마감 당일이 아니라 중간에 미리 알려라."
+        },
+        "pitfall": {
+          "cn": "把管理期望玩成处处留三倍余量、消极摆烂，同事和客户很快就会看出你在敷衍塞责。",
+          "tw": "把管理期望玩成處處留三倍餘量、消極擺爛，同事和客戶很快就會看出你在敷衍塞責。",
+          "en": "Turning expectation management into chronic sandbagging or padded estimates quickly signals low ambition and loses respect.",
+          "ja": "常に過大なバッファを積んで手を抜く言い訳に使えば、周囲にはすぐ見透かされ信頼も評価も下がる。",
+          "ko": "기대치 관리를 핑계로 매번 여유를 과도하게 부풀리고 소극적으로 일하면 동료와 고객은 금세 진심을 알아챈다."
+        },
+        "prompt": {
+          "cn": "你手头正在进行的项目或关系里，哪一个“以为对方懂了”的默契其实最该今天就说透？",
+          "tw": "你手頭正在進行的專案或關係裡，哪一個「以為對方懂了」的默契其實最該今天就說透？",
+          "en": "In your current project or relationship, which unspoken assumption you think 'they already know' most needs saying out loud today?",
+          "ja": "今進めている仕事や人間関係の中で、「相手もわかっているはず」と放置している前提のうち今日確認すべきものは何だろうか？",
+          "ko": "지금 진행 중인 일이나 관계에서 '상대도 알겠지' 하고 넘긴 암묵적 전제 중 오늘 꼭 명확히 짚어야 할 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1134,7 +3280,44 @@
       },
       "id": "sparkly-59",
       "baguaType": "dui",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "真正的人脉不是通讯录里攒了几千个名片，而是你平时能提供价值、关键时刻彼此愿搭把手的信任网。",
+          "tw": "真正的人脈不是通訊錄裡攢了幾千張名片，而是你平時能提供價值、關鍵時刻彼此願搭把手的信任網。",
+          "en": "A real network isn't thousands of contacts in your phone—it's a web of mutual respect where you create value long before you need help.",
+          "ja": "本当の人脈とは名刺の枚数ではなく、普段から価値を届け合い、いざという時に自然と手を貸し合える信頼の網だ。",
+          "ko": "진짜 인맥은 연락처에 쌓인 명함 수가 아니라, 평소에 가치를 나누며 결정적 순간에 기꺼이 손 내밀 수 있는 신뢰망이다."
+        },
+        "origin": {
+          "cn": "社会学家马克·格兰诺维特提出“弱关系的力量”，指出跨圈层的轻量连接往往带来最多新机会。",
+          "tw": "社會學家馬克·格蘭諾維特提出「弱連結的力量」，指出跨圈層的輕量連結往往帶來最多新機會。",
+          "en": "Sociologist Mark Granovetter's 'Strength of Weak Ties' showed that light cross-circle connections bring the freshest opportunities.",
+          "ja": "社会学者マーク・グラノヴェッターの「弱い紐帯の強み」が示す通り、異なる界隈との緩やかなつながりほど新しい機会を運ぶ。",
+          "ko": "사회학자 마크 그라노베터의 '약한 연결의 힘'은 서로 다른 영역을 잇는 가벼운 관계가 가장 많은 새 기회를 가져온다고 밝힌다."
+        },
+        "practice": {
+          "cn": "别等跳槽或求救才群发问候；看到某篇好文章或机会正好适合旧友，顺手转过去附两句真诚备注。",
+          "tw": "別等跳槽或求救才群發問候；看到某篇好文章或機會正好適合舊友，順手轉過去附兩句真誠備註。",
+          "en": "Don't wait until you need a favor to reach out; when an article, lead, or tool fits an old contact, send it with a thoughtful two-line note.",
+          "ja": "困ったときだけ連絡するのではなく、知人に役立ちそうな記事や機会を見つけたときに一言添えて送る習慣を持とう。",
+          "ko": "아쉬울 때만 안부를 묻지 말고, 지인에게 딱 맞을 기사나 기회를 봤을 때 진심 어린 두 줄 메모를 붙여 먼저 건네보라."
+        },
+        "pitfall": {
+          "cn": "功利地向上舔、向下踩，把聚会变成换名片流水线，不仅换不来真支持，反而透支个人口碑。",
+          "tw": "功利地向上舔、向下踩，把聚會變成換名片流水線，不僅換不來真支持，反而透支個人口碑。",
+          "en": "Sucking up to VIPs while ignoring peers turns networking into a transactional show that repels the very people you want to know.",
+          "ja": "目上の人にだけ擦り寄って名刺を集める損得勘定の振る舞いは、真の支援を生まないどころか評判を落とす。",
+          "ko": "유명한 사람에게만 매달리고 명함만 모으는 계산적인 태도는 진짜 지지를 얻지 못할 뿐 아니라 평판만 깎아먹는다."
+        },
+        "prompt": {
+          "cn": "通讯录里哪位你欣赏却久未联系的朋友，今天可以不带任何目的去真心问候一句？",
+          "tw": "通訊錄裡哪位你欣賞卻久未聯繫的朋友，今天可以不帶任何目的去真心問候一句？",
+          "en": "Who in your contacts do you genuinely admire but haven't checked in on lately—with zero agenda attached?",
+          "ja": "連絡先の中で、尊敬しているのにしばらく疎遠になっている人のうち、見返りなしで今日ひと言近況を尋ねたい相手は誰だろうか？",
+          "ko": "연락처 속에 존경하지만 오래 연락하지 못한 사람 중, 아무 목적 없이 오늘 진심 어린 안부를 건네고 싶은 이는 누구인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1153,7 +3336,44 @@
       },
       "id": "sparkly-60",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "高段位的赞美是看见别人隐蔽的用心与具体贡献，并及时点亮它，让好行为被确认、被延续。",
+          "tw": "高段位的讚美是看見別人隱蔽的用心與具體貢獻，並及時點亮它，讓好行為被確認、被延續。",
+          "en": "Meaningful praise spots the quiet effort behind a result and names it specifically, reinforcing what makes people great.",
+          "ja": "質の高い称賛とは結果だけでなく裏にある細やかな工夫や具体的な貢献を見つけて言語化し、良い行動を定着させることだ。",
+          "ko": "품격 있는 칭찬은 결과 뒤에 숨은 정성과 구체적 기여를 알아보고 제때 밝혀주어, 좋은 행동이 이어지게 만드는 힘이다."
+        },
+        "origin": {
+          "cn": "心理学行为强化原理与盖洛普敬业度调研均证实：及时且具体的认可，是最被低估的内驱燃料。",
+          "tw": "心理學行為強化原理與蓋洛普敬業度調研均證實：及時且具體的認可，是最被低估的內驅燃料。",
+          "en": "Backed by behavioral reinforcement and Gallup engagement research: timely, specific recognition is one of the strongest motivators.",
+          "ja": "心理学の正の強化やギャラップの調査でも、適時かつ具体的な承認こそ最も過小評価されている動機づけ要因だと示されている。",
+          "ko": "심리학의 정적 강화 원리와 갤럽의 몰입도 조사 모두, 시의적절하고 구체적인 인정이 가장 강력한 동기 부여임을 입증한다."
+        },
+        "practice": {
+          "cn": "把敷衍的“你真棒”换成“你把报错日志提前归类好了，帮我省了至少一小时排查”，细节越真越戳心。",
+          "tw": "把敷衍的「你真棒」換成「你把報錯日誌提前歸類好了，幫我省了至少一小時排查」，細節越真越戳心。",
+          "en": "Swap generic 'great job' for 'grouping those error logs beforehand saved me an hour of debugging'—specifics prove you noticed.",
+          "ja": "「すごいね」で済ませず「エラーログを先に分類してくれたおかげで調査が1時間短縮できた」と具体例を添えて伝えよう。",
+          "ko": "막연한 '수고했어요' 대신 '오류 로그를 미리 분류해 준 덕분에 원인 찾는 시간을 한 시간이나 아꼈어요'처럼 구체적으로 말하라."
+        },
+        "pitfall": {
+          "cn": "逢人就吹的廉价彩虹屁很快就会通货膨胀；而只挑刺从不夸的“严师做派”，则会慢慢浇灭热忱。",
+          "tw": "逢人就吹的廉價彩虹屁很快就會通貨膨脹；而只挑刺從不誇的「嚴師做派」，則會慢慢澆滅熱忱。",
+          "en": "Empty flattery quickly loses value, while only pointing out flaws and never naming wins quietly drains everyone's energy.",
+          "ja": "誰にでも配るお世辞はすぐ価値を失い、逆に欠点ばかり指摘して一切褒めない厳しさは周囲の熱意を静かに枯らす。",
+          "ko": "누구에게나 남발하는 빈말은 금방 가치가 떨어지고, 반대로 흠만 잡으며 인정하지 않는 태도는 주변의 열정을 서서히 식힌다."
+        },
+        "prompt": {
+          "cn": "这周有哪位身边人的默默付出被你当成了理所当然，值得你现在就具体夸他一句？",
+          "tw": "這週有哪位身邊人的默默付出被你當成了理所當然，值得你現在就具體誇他一句？",
+          "en": "Whose quiet effort this week have you taken for granted—and what exact detail could you thank them for right now?",
+          "ja": "今週、当たり前のように受け取っていた身近な人の陰の努力のうち、今すぐ具体的に感謝を伝えられるものは何だろうか？",
+          "ko": "이번 주 당연하게 여기고 지나쳤던 주변 사람의 묵묵한 수고 중, 지금 바로 구체적으로 칭찬해 줄 수 있는 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1172,7 +3392,44 @@
       },
       "id": "sparkly-61",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "边界意识是清晰划出“我能给什么、不接受什么”的刻度，既尊重别人时间，也护住自己能量。",
+          "tw": "邊界意識是清晰劃出「我能給什麼、不接受什麼」的刻度，既尊重別人時間，也護住自己能量。",
+          "en": "Boundary awareness defines what you can offer and what you won't accept—respecting others' time while protecting your own energy.",
+          "ja": "境界線意識とは「引き受けられること」と「受け入れないこと」を明確にし、相手の時間も自分のエネルギーも守る姿勢だ。",
+          "ko": "경계 의식은 내가 해줄 수 있는 것과 받아들일 수 없는 선을 분명히 해, 상대의 시간과 나의 에너지를 함께 지키는 태도다."
+        },
+        "origin": {
+          "cn": "源于家庭系统治疗与亨利·克劳德《过犹不及》，核心洞见是：清晰界限反而是健康亲密的前提。",
+          "tw": "源於家庭系統治療與亨利·克勞德《過猶不及》，核心洞見是：清晰界限反而是健康親密的前提。",
+          "en": "Rooted in family systems therapy and Henry Cloud's 'Boundaries': clear limits aren't walls against closeness—they make it sustainable.",
+          "ja": "家族システム療法やヘンリー・クラウドの『境界線』に根ざし、明確な線引きこそ健やかな親密さの前提だと説く。",
+          "ko": "가족체계치료와 헨리 클라우드의 『경계선』에서 비롯되었으며, 분명한 선 긋기가 오히려 건강한 친밀함의 전제임을 보여준다."
+        },
+        "practice": {
+          "cn": "拒绝越界请求时无需编一堆借口，温和而坚定地说“我这周排满帮不上忙，你可以试试找谁”即可。",
+          "tw": "拒絕越界請求時無需編一堆藉口，溫和而堅定地說「我這週排滿幫不上忙，你可以試試找誰」即可。",
+          "en": "Decline out-of-bounds asks without elaborate excuses: 'My plate is full this week so I can't take this on—try X instead.'",
+          "ja": "無理な頼みは言い訳を並べず、「今週は手一杯で引き受けられません、代わりに〜を試してみて」と穏やかかつ明確に断ろう。",
+          "ko": "선을 넘는 부탁에는 구구절절 변명하지 말고 '이번 주는 일정이 꽉 차서 어렵습니다, 대신 ~를 추천해요'라고 담백하게 거절하라."
+        },
+        "pitfall": {
+          "cn": "别把边界感变成竖起高墙、动辄拉黑的防备心，好的边界是带门锁的院子，而非封闭的孤岛。",
+          "tw": "別把邊界感變成豎起高牆、動輒拉黑的防備心，好的邊界是帶門鎖的院子，而非封閉的孤島。",
+          "en": "Don't turn boundaries into rigid walls that shut everyone out; healthy boundaries are a gate you control, not an isolated fortress.",
+          "ja": "境界線を高い壁や過剰な警戒心と取り違えてはいけない。良い境界線は孤島ではなく、自分で開閉できる門のある庭だ。",
+          "ko": "경계심을 모두를 밀어내는 높은 담장으로 오해하지 마라. 건강한 경계는 고립된 성벽이 아니라 내가 여닫을 수 있는 문이다."
+        },
+        "prompt": {
+          "cn": "最近哪一类让你勉强答应、事后暗自懊恼的请求，其实该立一条明确的个人规则了？",
+          "tw": "最近哪一類讓你勉強答應、事後暗自懊惱的請求，其實該立一條明確的個人規則了？",
+          "en": "What recurring request do you grudgingly say yes to and later resent—and what simple personal rule would end that cycle?",
+          "ja": "最近しぶしぶ引き受けて後から後悔した頼みごとのうち、明確なマイルールを決めておくべきものは何だろうか？",
+          "ko": "최근 마지못해 수락했다가 뒤늦게 후회한 부탁 중, 이제는 나만의 명확한 원칙을 세워야 할 영역은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1191,7 +3448,44 @@
       },
       "id": "sparkly-62",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "换位思考不是脑补“如果是我会怎样”，而是按对方的信息、约束和激励机制去推演他的选择。",
+          "tw": "換位思考不是腦補「如果是我會怎樣」，而是按對方的資訊、約束和激勵機制去推演他的選擇。",
+          "en": "Perspective taking isn't asking 'what would I do?'; it's modeling how they decide given their information, constraints, and incentives.",
+          "ja": "視点取得とは「自分ならどうするか」の想像ではなく、相手の情報・制約・インセンティブからその選択を読み解く思考だ。",
+          "ko": "역지사지는 '나라면 어떻게 했을까'를 떠올리는 게 아니라, 상대가 가진 정보·제약·보상 구조 안에서 그 선택을 추론하는 것이다."
+        },
+        "origin": {
+          "cn": "源于发展心理学“心理理论”与博弈分析，提醒人们警惕“知识的诅咒”——误以为别人都知道自己知道的。",
+          "tw": "源於發展心理學「心智理論」與賽局分析，提醒人們警惕「知識的詛咒」——誤以為別人都知道自己知道的。",
+          "en": "Draws on developmental psychology's Theory of Mind and game analysis, countering the Curse of Knowledge.",
+          "ja": "発達心理学の「心の理論」やゲーム分析に通じ、自分の知る前提を相手も知っていると思い込む「知識の呪い」を解く。",
+          "ko": "발달심리학의 '마음 이론'과 게임 분석에서 비롯되며, 내가 아는 것을 남도 알 거라 착각하는 '지식의 저주'를 경계한다."
+        },
+        "practice": {
+          "cn": "发重要邮件、做产品页或提方案前，假设自己是只有30秒耐心的收件人，通读一遍删掉所有自嗨废话。",
+          "tw": "發重要郵件、做產品頁或提方案前，假設自己是只有30秒耐心的收件人，通讀一遍刪掉所有自嗨廢話。",
+          "en": "Before sending a key email or deck, read it as a busy recipient with 30 seconds of patience—cut everything that only makes sense to you.",
+          "ja": "重要なメールや資料を出す前に、30秒しか時間がない受け手の立場で読み直し、自分本位な前置きを削ぎ落とそう。",
+          "ko": "중요한 메일이나 제안서를 보내기 전, 30초밖에 여유가 없는 수신자 입장에서 다시 읽고 자기만족용 군더더기를 덜어내라."
+        },
+        "pitfall": {
+          "cn": "拿自己的三观去套别人，说“我设身处地想过了，他就是不对”，那叫投射，不叫换位思考。",
+          "tw": "拿自己的三觀去套別人，說「我設身處地想過了，他就是不對」，那叫投射，不叫換位思考。",
+          "en": "Running someone else's situation through your own values and concluding 'they're just wrong' is projection, not perspective taking.",
+          "ja": "自分の価値観のまま相手を裁いて「立場を変えて考えても相手が悪い」と言うのは、視点取得ではなく単なる投影だ。",
+          "ko": "내 가치관을 그대로 대입해 놓고 '역지사지해 봐도 저 사람이 틀렸다'고 결론 내리는 것은 투사일 뿐 역지사지가 아니다."
+        },
+        "prompt": {
+          "cn": "如果把你现在最想吐槽的那个人换到你的位置，再把你换到他的KPI和处境下，你会做不同的决定吗？",
+          "tw": "如果把你現在最想吐槽的那個人換到你的位置，再把你換到他的KPI和處境下，你會做不同的決定嗎？",
+          "en": "If you stepped into the exact constraints and incentives of the person frustrating you most right now, would you truly act differently?",
+          "ja": "今一番不満を抱いている相手の立場と評価基準に自分が置かれたとしたら、あなたは本当に違う判断をするだろうか？",
+          "ko": "지금 가장 불만인 그 사람의 제약과 평가 기준 속에 당신이 직접 들어가 있다면, 과연 다른 결정을 내렸을까?"
+        }
+      }
     },
     {
       "title": {
@@ -1210,7 +3504,44 @@
       },
       "id": "sparkly-63",
       "baguaType": "xun",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "求同存异是在大方向达成共识后，允许细节风格与观点保留差异，不把“统一口径”当协作前提。",
+          "tw": "求同存異是在大方向達成共識後，允許細節風格與觀點保留差異，不把「統一口徑」當協作前提。",
+          "en": "Seeking common ground locks in shared goals while letting differing styles and opinions coexist without forcing total uniformity.",
+          "ja": "求同存異とは大目的で合意した上で細部の見解や流儀の違いを許容し、全員の完全一致を協働の条件にしない知恵だ。",
+          "ko": "구동존이는 큰 목표에 합의한 뒤 세부 관점과 스타일의 차이를 인정하며, 획일적 일치를 협업의 전제로 삼지 않는 지혜다."
+        },
+        "origin": {
+          "cn": "源自《礼记》“和而不同”的东方政治哲学与现代多元团队决策原则，平衡凝聚力与多样性。",
+          "tw": "源自《禮記》「和而不同」的東方政治哲學與現代多元團隊決策原則，平衡凝聚力與多樣性。",
+          "en": "Echoes the classical Eastern ideal of 'harmony without uniformity' alongside modern pluralistic teamwork principles.",
+          "ja": "古典の「和して同ぜず」の思想と現代の多様なチーム運営原則に根ざし、結束力と多様性のバランスを取る。",
+          "ko": "고전의 '화이부동(和而不同)' 철학과 현대 다원적 팀 의사결정 원칙에 뿌리를 두고 결속과 다양성의 균형을 맞춘다."
+        },
+        "practice": {
+          "cn": "讨论陷进细节争吵时，把议题分成“必须对齐的底线”和“允许各干各的选项”，先签底线再各自推进。",
+          "tw": "討論陷進細節爭吵時，把議題分成「必須對齊的底線」和「允許各幹各的選項」，先簽底線再各自推進。",
+          "en": "When a debate bogs down in details, split items into 'must-align invariants' and 'local choices,' lock the former, and move on.",
+          "ja": "細部で議論が止まったら「必ず揃える原則」と「各自に委ねる領域」に分け、原則だけ合意して前進しよう。",
+          "ko": "세부 논쟁으로 회의가 멈추면 '반드시 맞출 원칙'과 '각자 선택할 영역'으로 나누어 원칙만 합의하고 전진하라."
+        },
+        "pitfall": {
+          "cn": "求同存异不是在原则底线或核心事实面前和稀泥，真冲突被糊弄过去，执行阶段一定会各唱各调。",
+          "tw": "求同存異不是在原則底線或核心事實面前和稀泥，真衝突被糊弄過去，執行階段一定會各唱各調。",
+          "en": "Don't use 'agree to disagree' to paper over core contradictions; unresolved fundamental clashes will derail execution later.",
+          "ja": "核心的な原則や事実の対立まで曖昧に丸め込んではならない。本質的な矛盾を放置すれば実行段階で必ず破綻する。",
+          "ko": "핵심 원칙이나 사실관계의 충돌까지 적당히 덮어두는 타협으로 쓰지 마라. 본질적 모순을 넘기면 실행 단계에서 반드시 어긋난다."
+        },
+        "prompt": {
+          "cn": "最近让你忍不住想说服对方的某个分歧，其实有必要非分出对错，还是各自保留也能合作？",
+          "tw": "最近讓你忍不住想說服對方的某個分歧，其實有必要非分出對錯，還是各自保留也能合作？",
+          "en": "In a recent disagreement where you felt compelled to convince someone, did you actually need them to agree—or just align on the goal?",
+          "ja": "最近どうしても相手を説得したくなった意見の違いは、本当に白黒つける必要があったか、それとも違いを残したまま進めたか？",
+          "ko": "최근 상대를 꼭 설득하고 싶었던 의견 차이 중, 정말 옳고 그름을 가려야 했던 일인가 아니면 차이를 둔 채 협업할 수 있었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1229,7 +3560,44 @@
       },
       "id": "sparkly-64",
       "baguaType": "xun",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "非暴力沟通不是说话轻声细语，而是拆掉指责与评判的刺，用“观察、感受、需要、请求”直白对话。",
+          "tw": "非暴力溝通不是說話輕聲細語，而是拆掉指責與評斷的刺，用「觀察、感受、需要、請求」直白對話。",
+          "en": "Nonviolent communication isn't whispering politely; it strips out blame and speaks plainly through observation, feeling, need, and request.",
+          "ja": "非暴力コミュニケーションとは小声で丁寧に話すことではなく、非難を外して「観察・感情・ニーズ・リクエスト」で率直に伝える技法だ。",
+          "ko": "비폭력 대화는 무조건 부드럽게 말하는 게 아니라, 비난의 가시를 빼고 '관찰·느낌·욕구·부탁'으로 명료하게 소통하는 방법이다."
+        },
+        "origin": {
+          "cn": "由美国心理学家马歇尔·卢森堡创立，旨在化解人际防卫心理，让双方听见彼此真正的需要。",
+          "tw": "由美國心理學家馬歇爾·盧森堡創立，旨在化解人際防衛心理，讓雙方聽見彼此真正的需要。",
+          "en": "Developed by psychologist Marshall Rosenberg to lower interpersonal defensiveness and surface real underlying needs.",
+          "ja": "米国の心理学者マーシャル・ローゼンバーグが体系化し、防衛反応を和らげて互いの本当のニーズを聴き合うために生まれた。",
+          "ko": "미국 심리학자 마셜 로젠버그가 창안한 대화법으로, 방어 심리를 낮추고 서로의 진짜 욕구를 듣도록 돕는다."
+        },
+        "practice": {
+          "cn": "把“你从来不尊重我”换成“连续两次改期没提前告诉我，我很焦虑，我需要提前一天知道变动，下次能先发条消息吗”。",
+          "tw": "把「你從來不尊重我」換成「連續兩次改期沒提前告訴我，我很焦慮，我需要提前一天知道變動，下次能先發條訊息嗎」。",
+          "en": "Swap 'you never respect me' for 'twice the schedule changed without notice; I felt stressed because I need a day's heads-up—can you ping me earlier next time?'",
+          "ja": "「いつも私を軽視している」を「2回続けて事前連絡なく予定変更され不安になった。前日までに知りたいので次は先に連絡してほしい」と言い換えよう。",
+          "ko": "'넌 날 무시해' 대신 '두 번 연속 사전 안내 없이 일정이 바뀌어 불안했어. 하루 전엔 알고 싶으니 다음엔 미리 연락해 줄 수 있을까?'로 바꿔 말하라."
+        },
+        "pitfall": {
+          "cn": "别把非暴力沟通套成机械背公式或伪装没脾气，压抑真实愤怒、暗中道德绑架反而更伤关系。",
+          "tw": "別把非暴力溝通套成機械背公式或偽裝沒脾氣，壓抑真實憤怒、暗中道德綁架反而更傷關係。",
+          "en": "Don't recite it like a robotic script or pretend you aren't upset; disguising a demand as a polite request still feels coercive.",
+          "ja": "型どおりの台詞を棒読みしたり怒りを押し殺す道具にしてはならない。丁寧な言い方で相手を操ろうとすれば余計に不信を生む。",
+          "ko": "공식을 기계처럼 읊거나 화가 안 난 척 연기하는 도구로 쓰지 마라. 정중한 말투로 요구를 강요하면 오히려 관계가 더 상한다."
+        },
+        "prompt": {
+          "cn": "你最近脱口而出的一句抱怨或指责，背后其实藏着哪一个你不好意思直说的具体请求？",
+          "tw": "你最近脫口而出的一句抱怨或指責，背後其實藏著哪一個你不好意思直說的具體請求？",
+          "en": "Behind the last complaint or accusation that slipped out of you, what specific, concrete request were you actually hoping for?",
+          "ja": "最近つい口に出た不満や非難の裏側には、本当はストレートに頼みたかったどんな具体的なリクエストが隠れていただろうか？",
+          "ko": "최근 무심코 내뱉은 불평이나 비난 뒤에는, 사실 솔직히 말하기 어색했던 어떤 구체적인 부탁이 숨어 있었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1248,7 +3616,44 @@
       },
       "id": "sparkly-65",
       "baguaType": "li",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "讲故事不是编段子煽情，而是把抽象道理装进“处境—冲突—转折—结果”的叙事弧里，让人记住并共鸣。",
+          "tw": "講故事不是編段子煽情，而是把抽象道理裝進「處境—衝突—轉折—結果」的敘事弧裡，讓人記住並共鳴。",
+          "en": "Storytelling isn't melodrama; it wraps an abstract point inside context, tension, turning point, and outcome so people actually remember it.",
+          "ja": "ストーリーテリングとは大げさな演出ではなく、抽象論を「状況・葛藤・転機・結果」の弧に載せて記憶と共感を残す力だ。",
+          "ko": "스토리텔링은 과장된 감성팔이가 아니라, 추상적 주장을 '상황—갈등—전환—결과'의 서사에 담아 기억과 공감을 이끄는 기술이다."
+        },
+        "origin": {
+          "cn": "从亚里士多德《诗学》到认知神经科学都证明：人类大脑天生按因果故事而非干瘪罗列来编码记忆。",
+          "tw": "從亞里斯多德《詩學》到認知神經科學都證明：人類大腦天生按因果故事而非乾癟羅列來編碼記憶。",
+          "en": "From Aristotle's Poetics to cognitive neuroscience: human brains are wired to encode causal stories far better than bullet lists.",
+          "ja": "アリストテレスの『詩学』から現代の認知神経科学まで、人の脳は箇条書きより因果のある物語を深く記憶すると裏付けられている。",
+          "ko": "아리스토텔레스의 『시학』부터 현대 인지신경과학까지, 인간의 뇌는 단순 나열보다 인과가 있는 이야기를 훨씬 오래 기억함을 보여준다."
+        },
+        "practice": {
+          "cn": "做汇报或面试时，别干念“我提升了转化率20%”，先用两句话讲清当时卡在什么死局、怎么破的题。",
+          "tw": "做簡報或面試時，別乾念「我提升了轉換率20%」，先用兩句話講清當時卡在什麼死局、怎麼破的題。",
+          "en": "In interviews or pitches, don't just recite 'boosted conversion 20%'; open with the stuck moment, the risky turn, and what changed.",
+          "ja": "報告や面接で「成約率を20%上げた」と結果だけ並べず、当時の詰まりと打開の一手を2文で添えて立体感を出そう。",
+          "ko": "발표나 면접에서 '전환율 20% 상승'만 읊지 말고, 당시 막혀 있던 상황과 돌파한 결정적 한 수를 두 문장으로 먼저 풀어보라."
+        },
+        "pitfall": {
+          "cn": "缺少真实数据与硬核逻辑支撑的“画大饼故事”，听完只剩廉价鸡血，经不起哪怕一次追问。",
+          "tw": "缺少真實數據與硬核邏輯支撐的「畫大餅故事」，聽完只剩廉價雞血，經不起哪怕一次追問。",
+          "en": "A slick story with no facts or logic underneath is just hype—it collapses the moment anyone asks one hard question.",
+          "ja": "事実やロジックの裏付けがない美談や大風呂敷は、聞き心地が良くても一度の突っ込みで簡単に崩れ去る。",
+          "ko": "사실과 논리가 빠진 화려한 이야기는 그저 허풍일 뿐이며, 날카로운 질문 하나만 받아도 금세 무너진다."
+        },
+        "prompt": {
+          "cn": "你最近想向别人证明的一个观点，能否用一个你亲历的真实小案例在30秒内讲活？",
+          "tw": "你最近想向別人證明的一個觀點，能否用一個你親歷的真實小案例在30秒內講活？",
+          "en": "Take one point you've been trying to explain lately—what real 30-second moment from your own experience brings it to life?",
+          "ja": "最近だれかに伝えたいと考えている主張を、自分の実体験の小さなエピソードを使って30秒で語るとしたら何を選ぶだろうか？",
+          "ko": "최근 누군가에게 설득하고 싶은 주장 하나를, 당신이 직접 겪은 짧은 실화로 30초 안에 생생히 들려준다면 어떤 장면인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1267,7 +3672,44 @@
       },
       "id": "sparkly-66",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "终身学习不是不停囤课考证，而是把工作与生活里的每次新问题都当教材，持续更新自己的认知版本。",
+          "tw": "終身學習不是不停囤課考證，而是把工作與生活裡的每次新問題都當教材，持續更新自己的認知版本。",
+          "en": "Lifelong learning isn't hoarding courses or certificates; it's treating every fresh real-world problem as curriculum to upgrade your mental OS.",
+          "ja": "生涯学習とは講座や資格を集めることではなく、仕事や暮らしの新しい課題を教材にして自分のOSを更新し続ける姿勢だ。",
+          "ko": "평생 학습은 강의나 자격증을 모으는 일이 아니라, 일과 삶의 새 문제를 교과서 삼아 내 사고 버전을 계속 업데이트하는 태도다."
+        },
+        "origin": {
+          "cn": "联合国教科文组织早在1972年《学会生存》中便将其确立为现代人生存基石，知识半衰期缩短更使其成为刚需。",
+          "tw": "聯合國教科文組織早在1972年《學會生存》中便將其確立為現代人生存基石，知識半衰期縮短更使其成為剛需。",
+          "en": "Anchored by UNESCO's 1972 'Learning to Be' report—and made urgent today as the half-life of technical skills keeps shrinking.",
+          "ja": "1972年のユネスコ報告『未来の学習』以来の柱であり、知識の半減期が縮む現代では生存戦略そのものになっている。",
+          "ko": "1972년 유네스코 보고서 『존재를 위한 학습』에서 제시된 이후, 지식의 반감기가 짧아진 오늘날 생존의 기본기가 되었다."
+        },
+        "practice": {
+          "cn": "坚持“以用促学”：每学一个新概念，48小时内写200字笔记或直接用到手头任务里，不让输入烂在收藏夹。",
+          "tw": "堅持「以用促學」：每學一個新概念，48小時內寫200字筆記或直接用到手頭任務裡，不讓輸入爛在收藏夾。",
+          "en": "Learn just-in-time: within 48 hours of learning a concept, apply it to a live task or write a 200-word summary instead of bookmarking it.",
+          "ja": "「使うために学ぶ」を徹底し、新しい知識を得たら48時間以内に実務で試すか200字で自分の言葉にまとめて定着させよう。",
+          "ko": "'쓰기 위해 배우기'를 실천하라. 새 개념을 익히면 48시간 안에 실제 업무에 써보거나 200자로 정리해 저장소에만 묵히지 마라."
+        },
+        "pitfall": {
+          "cn": "把焦虑驱动的“买课收藏、刷完播客却从不输出”当成努力，那只是消费学习感，而非真正长本事。",
+          "tw": "把焦慮驅動的「買課收藏、刷完Podcast卻從不輸出」當成努力，那只是消費學習感，而非真正長本事。",
+          "en": "Buying courses and bingeing podcasts out of anxiety without applying anything only buys the feeling of learning, not real skill.",
+          "ja": "不安から教材を買い込み、動画や音声を流し聞きするだけで実践しないのは「学んだ気分」の消費にすぎない。",
+          "ko": "불안감에 강의를 사 모으고 콘텐츠만 소비하면서 적용하지 않는 것은 '공부하는 기분'을 살 뿐 실력을 키우지 못한다."
+        },
+        "prompt": {
+          "cn": "过去一个月你收藏或读过的内容里，真正改变了你某一次具体行动的是哪一条？",
+          "tw": "過去一個月你收藏或讀過的內容裡，真正改變了你某一次具體行動的是哪一條？",
+          "en": "Of everything you read, watched, or bookmarked in the last month, which single idea actually changed something you did?",
+          "ja": "この1か月で読んだり保存したりした情報のうち、あなたの具体的な行動を一つでも変えたものはどれだろうか？",
+          "ko": "지난 한 달간 읽거나 저장해 둔 콘텐츠 중, 실제로 당신의 행동을 단 하나라도 바꾼 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1286,7 +3728,44 @@
       },
       "id": "sparkly-67",
       "baguaType": "zhen",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "试错迭代是把“一次就对”的包袱换成“低成本快跑、拿真实反馈修正”，让错误变成最便宜的学费。",
+          "tw": "試錯迭代是把「一次就對」的包袱換成「低成本快跑、拿真實反饋修正」，讓錯誤變成最便宜的學費。",
+          "en": "Trial-and-error iteration trades the pressure to be right on try one for cheap experiments that turn real feedback into fast upgrades.",
+          "ja": "試行錯誤と反復とは「一発で正解を出す」重圧を手放し、小さな実験と現実の反応で素早く軌道修正する進め方だ。",
+          "ko": "시행착오와 반복은 '한 번에 완벽히 맞히기'라는 부담을 내려놓고, 작은 실험과 실제 피드백으로 빠르게 궤도를 수정하는 방식이다."
+        },
+        "origin": {
+          "cn": "源于科学实验法、丰田精益改进与埃里克·莱斯《精益创业》的“构建—衡量—学习”闭环。",
+          "tw": "源於科學實驗法、豐田精實改進與艾瑞克·萊斯《精實創業》的「建構—衡量—學習」閉環。",
+          "en": "Rooted in the scientific method, Toyota Kaizen, and Eric Ries's Lean Startup Build-Measure-Learn loop.",
+          "ja": "科学的実験法やトヨタのカイゼン、エリック・リースの『リーン・スタートアップ』における構築・計測・学習のループに由来する。",
+          "ko": "과학적 실험법, 도요타 카이젠, 그리고 에릭 리스의 『린 스타트업』이 제시한 '구축—측정—학습' 순환에 뿌리를 둔다."
+        },
+        "practice": {
+          "cn": "做新功能或新副业先出两天能跑通的最小雏形给五个真实用户用，拿回刺耳反馈立刻改第二版。",
+          "tw": "做新功能或新副業先出兩天能跑通的最小雛形給五個真實用戶用，拿回刺耳回饋立刻改第二版。",
+          "en": "Ship a two-day rough prototype to five real users first; let their blunt reactions shape v2 instead of polishing v1 in secret.",
+          "ja": "新企画や新機能は2日で作れる最小プロトタイプを5人の実ユーザーに見せ、率直な反応をもとにすぐ第2版へ進めよう。",
+          "ko": "새 기획이나 기능은 이틀 만에 만든 최소 시제품을 실제 사용자 다섯 명에게 먼저 보여주고, 거친 피드백으로 곧바로 2판을 고쳐라."
+        },
+        "pitfall": {
+          "cn": "不复盘、不设验证假设的瞎撞不叫迭代，那只是把同一个低级错误换个姿势重复十遍。",
+          "tw": "不覆盤、不設驗證假設的瞎撞不叫迭代，那只是把同一個低級錯誤換個姿勢重複十遍。",
+          "en": "Flailing without a hypothesis or post-mortem isn't iteration—it's just repeating the same mistake ten slightly different ways.",
+          "ja": "仮説も振り返りもなく闇雲に繰り返すのはイテレーションではない。同じ失敗を形を変えて何度も踏んでいるだけだ。",
+          "ko": "가설도 복기도 없이 무작정 부딪히는 건 반복 개선이 아니라, 같은 실수를 모양만 바꿔 열 번 되풀이하는 일이다."
+        },
+        "prompt": {
+          "cn": "你目前憋了很久不敢出手的一个想法，如果把试错成本压到一天以内，最小实验该怎么做？",
+          "tw": "你目前憋了很久不敢出手的一個想法，如果把試錯成本壓到一天以內，最小實驗該怎麼做？",
+          "en": "Take an idea you've been hesitant to launch—how could you shrink the first test so it takes less than a single day?",
+          "ja": "温めたまま踏み出せていないアイデアを、1日以内で検証できる最小の実験に縮めるとしたら何をするだろうか？",
+          "ko": "오래 품고만 있던 아이디어 하나를 하루 안에 검증할 수 있는 최소 실험으로 줄인다면 어떻게 시작하겠는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1305,7 +3784,44 @@
       },
       "id": "sparkly-68",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "知识迁移是抽离出某个领域的底层结构，再把它搬到陌生场景里解决问题，实现“学一通十”。",
+          "tw": "知識遷移是抽離出某個領域的底層結構，再把它搬到陌生場景裡解決問題，實現「學一通十」。",
+          "en": "Knowledge transfer extracts the underlying structure from one domain and applies it to an unfamiliar problem—turning one lesson into ten.",
+          "ja": "知識転移とはある分野の根底にある構造を抽象化し、まったく別の場面の問題解決へ応用して「一を知って十を知る」力だ。",
+          "ko": "지식 전이는 한 영역의 핵심 구조를 추상화해 낯선 상황의 문제 해결에 적용함으로써 하나를 배워 열을 여는 힘이다."
+        },
+        "origin": {
+          "cn": "认知心理学将迁移分为近迁移与远迁移，查理·芒格的“多元思维模型格栅”正是远迁移的典范。",
+          "tw": "認知心理學將遷移分為近遷移與遠遷移，查理·蒙格的「多元思維模型格柵」正是遠遷移的典範。",
+          "en": "Cognitive psychology distinguishes near and far transfer—exemplified by Charlie Munger's latticework of mental models.",
+          "ja": "認知心理学の近転移・遠転移の研究に基づき、チャーリー・マンガーの「思考モデルの格子」は遠転移の好例とされる。",
+          "ko": "인지심리학의 근전이·원전이 개념에 바탕을 두며, 찰리 멍거의 '다학제적 멘털 모델 격자'가 대표적인 실천 사례다."
+        },
+        "practice": {
+          "cn": "学完一个方法或读完一本书，强迫自己多问一句：“如果把这套逻辑搬到团队管理或家庭理财上，对应什么？”",
+          "tw": "學完一個方法或讀完一本書，強迫自己多問一句：「如果把這套邏輯搬到團隊管理或家庭理財上，對應什麼？」",
+          "en": "After mastering any framework, ask: 'If I drop this exact logic into team management or personal finance, what maps to what?'",
+          "ja": "新しい手法を学んだら「この構造をチーム運営や家計管理に当てはめると何に対応するか？」と別分野へ写像してみよう。",
+          "ko": "새 방법론을 익힌 뒤 '이 원리를 팀 관리나 개인 재무에 옮겨 놓으면 무엇에 대응할까?'라고 한 번 더 질문해보라."
+        },
+        "pitfall": {
+          "cn": "忽略前提条件硬套公式叫“负迁移”——就像拿着手里唯一的锤子，看什么新问题都像钉子。",
+          "tw": "忽略前提條件硬套公式叫「負遷移」——就像拿著手裡唯一的鐵鎚，看什麼新問題都像釘子。",
+          "en": "Forcing an old formula onto a new context without checking assumptions is negative transfer—treating every new problem like a nail.",
+          "ja": "前提条件を確かめず昔の解法を無理に当てはめるのは負の転移だ。金槌しか持たない目にはすべてが釘に見えてしまう。",
+          "ko": "전제 조건을 살피지 않고 옛 공식을 억지로 끼워 맞추는 것은 부적 전이다. 망치만 들면 모든 문제가 못으로 보이는 함정이다."
+        },
+        "prompt": {
+          "cn": "你最拿手的一项旧技能里，哪条底层心法可以直接借来破解你眼前完全不同的难题？",
+          "tw": "你最拿手的一項舊技能裡，哪條底層心法可以直接借來破解你眼前完全不同的難題？",
+          "en": "From the skill you know best, what single underlying principle could you borrow right now to crack a totally different problem?",
+          "ja": "あなたが最も得意とする分野の原則のうち、今直面している別ジャンルの難題にそのまま応用できそうなものは何だろうか？",
+          "ko": "당신이 가장 능숙한 분야의 핵심 원리 중, 지금 마주한 전혀 다른 영역의 난제를 푸는 데 곧바로 빌려 쓸 수 있는 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1324,7 +3840,44 @@
       },
       "id": "sparkly-69",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "简化思维不是偷工减料，而是穿透层层噪音与修饰，狠心砍掉次要枝节，只留真正起决定作用的核心。",
+          "tw": "簡化思維不是偷工減料，而是穿透層層噪音與修飾，狠心砍掉次要枝節，只留真正起決定作用的核心。",
+          "en": "Simplify thinking isn't cutting corners; it cuts through noise and clutter to leave only the few levers that truly decide the outcome.",
+          "ja": "シンプル思考とは手抜きではなく、ノイズや装飾を削ぎ落とし、結果を本当に左右する核だけを残す決断の技だ。",
+          "ko": "단순화 사고는 대충 줄이는 게 아니라, 소음과 군더더기를 과감히 걷어내고 결과를 결정짓는 본질만 남기는 힘이다."
+        },
+        "origin": {
+          "cn": "一脉相承自“奥卡姆剃刀”原则与工业设计大师迪特·拉姆斯的“少即是多”，越复杂越考验减法功力。",
+          "tw": "一脈相承自「奧卡姆剃刀」原則與工業設計大師迪特·拉姆斯的「少即是多」，越複雜越考驗減法功力。",
+          "en": "Descends from Occam's Razor and designer Dieter Rams's 'less, but better'—true mastery shows up in what you dare to remove.",
+          "ja": "オッカムの剃刀や工業デザイナー、ディーター・ラムスの「より少なく、しかしより良く」に通じ、引き算こそ高度な知性を要する。",
+          "ko": "오컴의 면도날과 산업 디자이너 디터 람스의 '적지만 더 낫게' 철학에 잇닿아 있으며, 복잡한 시대일수록 덜어내는 힘이 실력이다."
+        },
+        "practice": {
+          "cn": "写方案、排待办或做产品时，给页面设硬上限：如果只能保留三件事或一句话，你会删掉哪七成内容？",
+          "tw": "寫方案、排待辦或做產品時，給頁面設硬上限：如果只能保留三件事或一句話，你會刪掉哪七成內容？",
+          "en": "Put a hard cap on decks, to-do lists, or features: if only three items or one sentence can stay, which 70% gets cut today?",
+          "ja": "企画書やタスクに上限を設け、「3項目だけ・1文だけ残すならどれか」と問いかけて残りの7割を思い切って削ろう。",
+          "ko": "기획서·할 일 목록·기능에 상한선을 두어라. 딱 세 가지나 한 문장만 남길 수 있다면 나머지 70% 중 무엇을 덜어낼 것인가?"
+        },
+        "pitfall": {
+          "cn": "爱因斯坦提醒过“应尽可能简单，但不能过于简单”：把关键约束和必要风险一起砍掉，叫草率而非简洁。",
+          "tw": "愛因斯坦提醒過「應盡可能簡單，但不能過於簡單」：把關鍵約束和必要風險一起砍掉，叫草率而非簡潔。",
+          "en": "As Einstein warned, make things as simple as possible, but no simpler—stripping out real constraints is recklessness, not clarity.",
+          "ja": "「できる限りシンプルに、しかしそれ以上に単純にしてはならない」。必要な制約やリスクまで削れば簡潔ではなく杜撰になる。",
+          "ko": "'가능한 한 단순하되 그보다 더 단순해서는 안 된다.' 핵심 제약과 필수 리스크까지 잘라내는 것은 간결함이 아니라 무모함이다."
+        },
+        "prompt": {
+          "cn": "你当前最纠结的一份计划或工作流里，如果必须砍掉一半环节，哪一半删了反而跑得更顺？",
+          "tw": "你當前最糾結的一份計畫或工作流裡，如果必須砍掉一半環節，哪一半刪了反而跑得更順？",
+          "en": "In the plan or workflow feeling heaviest right now, which half could you cut today so the remaining half runs twice as smoothly?",
+          "ja": "今いちばん重たく感じている計画や手順から半分を削るなら、どれを捨てるとかえって滑らかに回るだろうか？",
+          "ko": "지금 가장 복잡하고 무겁게 느껴지는 계획이나 업무 흐름에서 절반을 과감히 덜어낸다면, 무엇을 뺐을 때 오히려 더 잘 굴러갈까?"
+        }
+      }
     },
     {
       "title": {
@@ -1343,7 +3896,44 @@
       },
       "id": "sparkly-70",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "模式识别是在看似散乱的个体事件中揪出反复出现的因果套路，让你在事情刚露头时就预判走向。",
+          "tw": "模式識別是在看似散亂的個體事件中揪出反覆出現的因果套路，讓你在事情剛露頭時就預判走向。",
+          "en": "Pattern recognition spots recurring causal shapes beneath noisy events, letting you read what's coming the moment early signals appear.",
+          "ja": "パターン認識とはバラバラに見える出来事の奥に繰り返される因果の型を見つけ、兆しの段階で先の展開を読む力だ。",
+          "ko": "패턴 인식은 제각각처럼 보이는 사건들 속에서 되풀이되는 인과의 틀을 포착해, 초기 신호만으로 다음 흐름을 내다보는 힘이다."
+        },
+        "origin": {
+          "cn": "认知科学家赫伯特·西蒙研究国际象棋大师发现：高手所谓“直觉”，本质是脑中存了上万种高频模式。",
+          "tw": "認知科學家赫伯特·西蒙研究西洋棋大師發現：高手所謂「直覺」，本質是腦中存了上萬種高頻模式。",
+          "en": "Cognitive scientist Herbert Simon's chess studies showed that expert 'intuition' is really a deep library of recognized patterns.",
+          "ja": "認知科学者ハーバート・サイモンのチェス名人研究が示した通り、達人の「直感」の正体は蓄積された膨大なパターン認識だ。",
+          "ko": "인지과학자 허버트 사이먼의 체스 고수 연구가 밝혔듯, 전문가의 '직관'은 사실 수많은 패턴을 축적하고 즉시 알아보는 능력이다."
+        },
+        "practice": {
+          "cn": "把最近三次踩坑、客户流失或高效完成的经历并排写在同一张表里，圈出每次都同时出现的两个共同前兆。",
+          "tw": "把最近三次踩坑、客戶流失或高效完成的經歷並排寫在同一張表裡，圈出每次都同時出現的兩個共同前兆。",
+          "en": "Put your last three failures—or wins—side by side on one page and circle the two early conditions that showed up every single time.",
+          "ja": "直近3回の失敗や成功を1枚の表に並べ、毎回共通して現れていた前兆を2つ丸で囲んで自分のチェックリストにしよう。",
+          "ko": "최근 세 번의 실패나 성공 사례를 한 표에 나란히 적어 두고, 매번 공통으로 나타났던 전조 신호 두 가지를 동그라미 쳐보라."
+        },
+        "pitfall": {
+          "cn": "警惕“空想性错视”和幸存者偏差：只靠一两个巧合就硬编规律，会把随机噪音当成铁律而踩大坑。",
+          "tw": "警惕「空想性錯視」和倖存者偏差：只靠一兩個巧合就硬編規律，會把隨機噪音當成鐵律而踩大坑。",
+          "en": "Beware apophenia and tiny sample sizes: inventing a 'rule' from two coincidences turns random noise into a costly blind spot.",
+          "ja": "偶然の一致を法則と誤認する錯覚に要注意。1〜2回の例だけで決めつけると、ノイズを鉄則と信じて大きく外す。",
+          "ko": "우연의 일치를 법칙으로 착각하는 오류를 경계하라. 한두 번의 우연만으로 규칙을 단정하면 노이즈를 진리로 믿고 크게 빗나간다."
+        },
+        "prompt": {
+          "cn": "回看过去一年你反复遇到的同一种麻烦，它在爆发前通常都会先亮起哪一个信号灯？",
+          "tw": "回看過去一年你反覆遇到的同一種麻煩，它在爆發前通常都會先亮起哪一個信號燈？",
+          "en": "Look back at one headache that kept repeating over the past year—what early warning light flashed right before it hit each time?",
+          "ja": "この1年で何度も繰り返した同じ種類のトラブルを振り返ると、爆発する直前に毎回灯っていた警告サインは何だっただろうか？",
+          "ko": "지난 1년간 반복해서 겪은 똑같은 골칫거리를 돌아보면, 일이 터지기 직전에 매번 먼저 켜졌던 경고등은 무엇이었는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1362,7 +3952,44 @@
       },
       "id": "sparkly-71",
       "baguaType": "kan",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "跨界思维是把甲行业早已成熟的老办法搬进乙行业，在学科交界处制造降维打击式的创新。",
+          "tw": "跨界思維是把甲行業早已成熟的老辦法搬進乙行業，在學科交界處製造降維打擊式的創新。",
+          "en": "Cross-domain thinking imports proven methods from one field into another, creating breakthrough ideas right at the intersection.",
+          "ja": "越境思考とはある業界では当たり前の成熟手法を別業界へ持ち込み、境界線の交差点で鮮やかな革新を生む発想だ。",
+          "ko": "경계 넘기 사고는 한 업계에서 이미 검증된 해법을 다른 영역으로 가져와, 분야의 교차점에서 혁신을 만들어내는 힘이다."
+        },
+        "origin": {
+          "cn": "弗朗斯·约翰松在《美第奇效应》中指出：文艺复兴以来多数颠覆性创意，都诞生于不同领域碰撞的十字路口。",
+          "tw": "弗朗斯·約翰松在《梅迪奇效應》中指出：文藝復興以來多數顛覆性創意，都誕生於不同領域碰撞的十字路口。",
+          "en": "Coined as the 'Medici Effect' by Frans Johansson: major breakthroughs erupt where distinct disciplines collide.",
+          "ja": "フランス・ヨハンソンの『メディチ・インパクト』が示す通り、革新的な創造の多くは異分野が交わる交差点から生まれる。",
+          "ko": "프란스 요한슨의 『메디치 효과』에서 밝혔듯, 르네상스 이래 파괴적 혁신의 상당수는 서로 다른 분야가 만나는 교차로에서 탄생했다."
+        },
+        "practice": {
+          "cn": "每月刻意读一本本行之外的书或和异业朋友深聊一次，比如用游戏关卡设计改造枯燥的团队入职培训。",
+          "tw": "每月刻意讀一本本行之外的書或和異業朋友深聊一次，比如用遊戲關卡設計改造枯燥的團隊入職培訓。",
+          "en": "Read one outside-your-field book a month or chat with peers in unrelated industries—like borrowing game level design for onboarding.",
+          "ja": "月に一度は異業種の本や人に触れ、例えばゲームのレベル設計を退屈な新人研修へ応用するなど仕組みを借りてみよう。",
+          "ko": "한 달에 한 번은 완전히 다른 분야의 책을 읽거나 타 업계 사람과 대화하며, 게임 레벨 디자인을 온보딩에 빌려오는 식으로 접목하라."
+        },
+        "pitfall": {
+          "cn": "别把每个领域都只懂点皮毛的“浅尝辄止”当跨界，没有至少一门扎实的专业根基，跨界只剩空壳概念。",
+          "tw": "別把每個領域都只懂點皮毛的「淺嘗輒止」當跨界，沒有至少一門扎實的專業根基，跨界只剩空殼概念。",
+          "en": "Skimming five fields superficially isn't cross-domain mastery; without at least one deep pillar, 'interdisciplinary' is just buzzwords.",
+          "ja": "どの分野も薄くかじるだけの器用貧乏は越境ではない。核となる専門性を最低一つ深めてこそ異分野融合が効いてくる。",
+          "ko": "여러 분야를 겉핥기만 하는 것은 융합이 아니다. 적어도 한 분야의 단단한 전문성이 있어야 경계를 넘을 때 진짜 힘이 생긴다."
+        },
+        "prompt": {
+          "cn": "如果你把目前最头疼的本行难题，丢给厨师、导演或急诊医生去解，他们会怎么拆招？",
+          "tw": "如果你把目前最頭疼的本行難題，丟給廚師、導演或急診醫生去解，他們會怎麼拆招？",
+          "en": "If you handed your toughest current work problem to a chef, a film director, or an ER doctor, how would they attack it?",
+          "ja": "今抱えている本業の難題を、料理人や映画監督、救急医に丸投げしたらどんな発想で切り込むだろうか？",
+          "ko": "지금 가장 골치 아픈 본업의 문제를 셰프·영화감독·응급의학과 의사에게 맡긴다면 그들은 어떤 방식으로 풀까?"
+        }
+      }
     },
     {
       "title": {
@@ -1381,7 +4008,44 @@
       },
       "id": "sparkly-72",
       "baguaType": "kan",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "刻意好奇是不把理所当然当终点，主动追问“为什么非得这样”和“如果反过来会怎样”，撕开惯性盲区。",
+          "tw": "刻意好奇是不把理所當然當終點，主動追問「為什麼非得這樣」和「如果反過來會怎樣」，撕開慣性盲區。",
+          "en": "Deliberate curiosity refuses to accept 'that's just how it's done,' actively asking 'why?' and 'what if we flipped it?' to break blind spots.",
+          "ja": "意図的な好奇心とは「当たり前」で思考を止めず、「なぜそうなのか」「逆にしたらどうなるか」と問い続けて盲点を破る力だ。",
+          "ko": "의도적 호기심은 당연함에 안주하지 않고 '왜 꼭 그래야 하는가', '거꾸로 하면 어떨까'를 물으며 관성의 사각지대를 깨는 힘이다."
+        },
+        "origin": {
+          "cn": "呼应丰田“五问法（5 Whys）”与心理学对好奇心作为认知引擎的研究：好问题往往比标准答案更稀缺。",
+          "tw": "呼應豐田「五問法（5 Whys）」與心理學對好奇心作為認知引擎的研究：好問題往往比標準答案更稀缺。",
+          "en": "Echoes Toyota's 5 Whys and cognitive research on curiosity as a learning engine—sharp questions outlast standard answers.",
+          "ja": "トヨタの「なぜを5回繰り返す」手法や好奇心の認知研究に通じ、定型解よりも鋭い問いこそが発見の扉を開く。",
+          "ko": "도요타의 '5 Whys' 기법과 호기심을 인지 엔진으로 보는 심리학 연구에 닿아 있으며, 정답보다 날카로운 질문이 돌파구를 연다."
+        },
+        "practice": {
+          "cn": "遇到反常数据、客户怪行为或行业潜规则时，别急着下判断，先连写三个“为什么会这样”和两个“如果……会怎样”。",
+          "tw": "遇到反常數據、客戶怪行為或行業潛規則時，別急著下判斷，先連寫三個「為什麼會這樣」和兩個「如果……會怎樣」。",
+          "en": "When you spot weird metrics, odd user behavior, or industry dogma, pause judgment and jot three 'whys' plus two 'what ifs.'",
+          "ja": "異常な数値や顧客の意外な行動を見たら即断せず、「なぜ起きたか」を3つ、「もし〜なら」を2つ書き出してから判断しよう。",
+          "ko": "이상한 지표나 고객의 의외의 행동을 보았을 때 성급히 판단하지 말고 '왜 그럴까' 세 가지와 '만약 ~라면' 두 가지를 먼저 적어보라."
+        },
+        "pitfall": {
+          "cn": "把不停刷八卦热搜、追逐新鲜刺激当好奇心，只会切碎注意力；真好奇是对着一个真问题往深处刨。",
+          "tw": "把不停刷八卦熱搜、追逐新鮮刺激當好奇心，只會切碎注意力；真好奇是對著一個真問題往深處刨。",
+          "en": "Scrolling gossip and novelty feeds isn't curiosity—it's distraction; real curiosity digs deeper into a question that matters.",
+          "ja": "ゴシップや目新しい刺激を次々追いかけるのは好奇心ではなく注意散漫だ。本物の好奇心は一つの問いを深く掘り下げる。",
+          "ko": "가십이나 자극적인 트렌드를 쫓는 건 호기심이 아니라 주의 분산이다. 진짜 호기심은 중요한 질문 하나를 깊게 파고드는 힘이다."
+        },
+        "prompt": {
+          "cn": "你每天习以为常的一个流程或说法里，有哪一处你其实从来没追问过“它最初为什么长这样”？",
+          "tw": "你每天習以為常的一個流程或說法裡，有哪一處你其實從來沒追問過「它最初為什麼長這樣」？",
+          "en": "In a routine or rule you follow every single day, what's one piece you've never once stopped to ask 'why was it built like this?'",
+          "ja": "毎日当たり前のように従っている手順や常識の中で、「そもそもなぜこうなっているのか」と一度も疑ったことがないものは何だろうか？",
+          "ko": "매일 당연하게 따르고 있는 절차나 통념 중 '원래 왜 이렇게 만들어졌을까?' 하고 한 번도 물어보지 않은 것은 무엇인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1400,7 +4064,44 @@
       },
       "id": "sparkly-73",
       "baguaType": "kan",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "成长思维把“我现在做不到”看作“我暂时还做不到”，相信能力像肌肉一样，会随刻意练习与反馈变强。",
+          "tw": "成長思維把「我現在做不到」看作「我暫時還做不到」，相信能力像肌肉一樣，會隨刻意練習與回饋變強。",
+          "en": "Growth mindset reframes 'I can't do this' into 'I can't do this yet,' treating ability like a muscle built through practice and feedback.",
+          "ja": "成長マインドセットとは「できない」を「まだできない」と捉え直し、能力は練習とフィードバックで鍛えられる筋肉だと信じる姿勢だ。",
+          "ko": "성장 마인드셋은 '나는 못해'를 '나는 아직 못해'로 바꾸고, 능력은 연습과 피드백으로 자라는 근육이라고 믿는 태도다."
+        },
+        "origin": {
+          "cn": "由斯坦福大学心理学家卡罗尔·德韦克提出，通过数十年教育与职场实验区分了固定型与成长型思维。",
+          "tw": "由史丹佛大學心理學家卡羅爾·德韋克提出，透過數十年教育與職場實驗區分了固定型與成長型思維。",
+          "en": "Developed by Stanford psychologist Carol Dweck across decades of research contrasting fixed and growth mindsets.",
+          "ja": "スタンフォード大学の心理学者キャロル・ドゥエックが長年の研究から提唱し、硬直マインドセットとの違いを明らかにした。",
+          "ko": "스탠퍼드대 심리학자 캐럴 드웩이 수십 년간의 연구로 정립했으며, 고정 마인드셋과 성장 마인드셋의 차이를 밝혔다."
+        },
+        "practice": {
+          "cn": "搞砸汇报或写不出代码时，把标签从“我没天赋”改成“我还缺哪一步拆解方法”，立刻找样本练三遍。",
+          "tw": "搞砸簡報或寫不出程式碼時，把標籤從「我沒天賦」改成「我還缺哪一步拆解方法」，立刻找樣本練三遍。",
+          "en": "After a rough pitch or coding block, replace 'I'm bad at this' with 'which sub-skill am I missing?' and drill a model example three times.",
+          "ja": "発表や実装で詰まったら「才能がない」と決めつけず、「どの分解スキルが足りないか」を特定して手本を3回なぞろう。",
+          "ko": "발표나 작업이 막혔을 때 '난 재능이 없어' 대신 '어떤 세부 기술이 부족한가'를 짚어내고 좋은 예시를 세 번 따라 연습해보라."
+        },
+        "pitfall": {
+          "cn": "德韦克本人反复提醒：成长思维不是“只要拼命努力就啥都能成”的廉价口号，方法不对时硬熬只会原地打转。",
+          "tw": "德韋克本人反覆提醒：成長思維不是「只要拚命努力就啥都能成」的廉價口號，方法不對時硬熬只會原地打轉。",
+          "en": "Dweck herself warns against 'false growth mindset': praising blind effort when the strategy is broken just rewards spinning your wheels.",
+          "ja": "ドゥエック自身も「努力さえすれば何でもできる」という安易な精神論を戒めている。戦略を変えず根性で空回りしては意味がない。",
+          "ko": "드웩 본인도 '노력만 하면 다 된다'는 가짜 성장 마인드셋을 경계했다. 전략을 바꾸지 않고 무작정 버티는 건 제자리걸음일 뿐이다."
+        },
+        "prompt": {
+          "cn": "你嘴上常说“我天生不擅长”的那件事，其实是你还没找对练法，还是你根本不想学？",
+          "tw": "你嘴上常說「我天生不擅長」的那件事，其實是你還沒找對練法，還是你根本不想學？",
+          "en": "Think of one thing you often say you're 'just naturally bad at'—have you truly tested better methods, or simply avoided learning it?",
+          "ja": "「生まれつき苦手だ」と口癖にしているその分野は、本当に才能の問題か、それとも適切な練習法を試していないだけか？",
+          "ko": "'난 원래 이게 약해'라고 습관처럼 말하는 그 일은 정말 재능의 문제인가, 아니면 제대로 된 연습법을 아직 시도하지 않은 것인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1419,7 +4120,44 @@
       },
       "id": "sparkly-74",
       "baguaType": "kan",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "关联思维是在两件看似八竿子打不着的事物之间搭起逻辑或隐喻桥梁，把零散信息点织成洞察网。",
+          "tw": "關聯思維是在兩件看似八竿子打不著的事物之間搭起邏輯或隱喻橋樑，把零散資訊點織成洞察網。",
+          "en": "Associative thinking builds bridges between seemingly unrelated dots, weaving isolated facts into original insight.",
+          "ja": "連想・関連づけ思考とは一見無関係な二つの事象の間に論理や比喩の橋を架け、点在する情報を洞察の網へ編み上げる力だ。",
+          "ko": "연관 사고는 겉보기에 전혀 무관한 두 대상 사이에 논리나 은유의 다리를 놓아, 흩어진 정보들을 통찰의 그물로 엮어내는 힘이다."
+        },
+        "origin": {
+          "cn": "呼应乔布斯“创造力只是把点连起来”的名言及卢曼卡片盒笔记法（Zettelkasten），强调连接生发新知。",
+          "tw": "呼應賈伯斯「創造力只是把點連起來」的名言及魯曼卡片盒筆記法（Zettelkasten），強調連結生發新知。",
+          "en": "Echoes Steve Jobs's 'creativity is just connecting things' and Niklas Luhmann's Zettelkasten method of networked notes.",
+          "ja": "スティーブ・ジョブズの「創造とは点と点をつなぐこと」やルーマンのツェッテルカステン（カード箱）に通じる知の結合法だ。",
+          "ko": "스티브 잡스의 '창의성은 점들을 연결하는 것'이라는 말과 니클라스 루만의 제텔카스텐 메모법이 강조하는 연결의 원리다."
+        },
+        "practice": {
+          "cn": "每记一条新笔记或看到一条行业新闻，别只分类归档，顺手多写一句“它和过去我遇到的哪件事相似或相反”。",
+          "tw": "每記一條新筆記或看到一條行業新聞，別只分類歸檔，順手多寫一句「它和過去我遇到的哪件事相似或相反」。",
+          "en": "Whenever you save a note or read industry news, don't just file it—add one line linking it to something similar or opposite you already know.",
+          "ja": "新しいメモやニュースを保存するとき分類だけで終えず、「過去のどの経験と似ているか・逆か」を一行だけ書き添えよう。",
+          "ko": "새 메모를 남기거나 업계 뉴스를 볼 때 폴더 분류만 하지 말고 '내가 겪은 어떤 일과 닮았거나 정반대인가'를 한 줄 덧붙여보라."
+        },
+        "pitfall": {
+          "cn": "把牵强附会、阴谋论式硬凑关联当成深度洞察，没有实证验证的脑洞只会让你陷入自洽的幻觉。",
+          "tw": "把牽強附會、陰謀論式硬湊關聯當成深度洞察，沒有實證驗證的腦洞只會讓你陷入自洽的幻覺。",
+          "en": "Forced links and conspiracy-style leaps aren't insight; without evidence checking, clever associations just build a self-consistent illusion.",
+          "ja": "こじつけや陰謀論めいた強引な結びつけを深い洞察と勘違いすると、検証抜きの自己完結した幻想に陥る。",
+          "ko": "억지 끼워 맞추기나 음모론식 비약을 깊은 통찰로 착각하면, 검증 없는 그럴듯한 환상 속에 갇히게 된다."
+        },
+        "prompt": {
+          "cn": "你这周遇到的两件看似毫不相干的烦恼或灵感，放在一起看会不会指向同一个底层原因？",
+          "tw": "你這週遇到的兩件看似毫不相干的煩惱或靈感，放在一起看會不會指向同一個底層原因？",
+          "en": "Take two seemingly unrelated frustrations or ideas from this week—put side by side, could they point to the exact same root?",
+          "ja": "今週起きた一見無関係な二つの悩みやひらめきを並べてみると、同じ根本原因につながってはいないだろうか？",
+          "ko": "이번 주에 겪은 전혀 상관없어 보이는 두 가지 고민이나 아이디어가, 나란히 놓고 보면 같은 뿌리를 가리키고 있지는 않은가?"
+        }
+      }
     },
     {
       "title": {
@@ -1438,7 +4176,44 @@
       },
       "id": "sparkly-75",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "分散思维是用不完全同涨同跌的多元配置对抗黑天鹅，牺牲一点暴富幻想，换来绝不出局的底气。",
+          "tw": "分散思維是用不完全同漲同跌的多元配置對抗黑天鵝，犧牲一點暴富幻想，換來絕不出局的底氣。",
+          "en": "Diversification pairs assets or bets that don't crash together—trading a shot at overnight riches for staying power through any storm.",
+          "ja": "分散思考とは同時に崩れない複数の選択肢を組み合わせてブラックスワンに備え、一攫千金より退場しない強さを選ぶ知恵だ。",
+          "ko": "분산 사고는 함께 무너지지 않는 여러 자산과 선택지를 조합해 블랙스완에 대비하며, 일확천금 대신 끝까지 살아남는 힘을 택하는 지혜다."
+        },
+        "origin": {
+          "cn": "由诺贝尔经济学奖得主哈里·马科维茨以现代投资组合理论奠基，被称为金融界“唯一的免费午餐”。",
+          "tw": "由諾貝爾經濟學獎得主哈里·馬科維茨以現代投資組合理論奠基，被稱為金融界「唯一的免費午餐」。",
+          "en": "Formalized by Nobel laureate Harry Markowitz's Modern Portfolio Theory—famously called the 'only free lunch in finance.'",
+          "ja": "ノーベル経済学賞のハリー・マーコウィッツが現代ポートフォリオ理論で定式化し、金融界「唯一のタダ飯」と呼ばれる。",
+          "ko": "노벨 경제학상 수상자 해리 마코위츠의 현대 포트폴리오 이론으로 정립되었으며, 금융계의 '유일한 공짜 점심'으로 불린다."
+        },
+        "practice": {
+          "cn": "不只管钱，也管事业：把储蓄按低相关性资产分层，同时在主业之外保留第二技能或客户渠道防单点断流。",
+          "tw": "不只管錢，也管事業：把儲蓄按低相關性資產分層，同時在主業之外保留第二技能或客戶管道防單點斷流。",
+          "en": "Apply it to both money and career: hold uncorrelated asset classes, and avoid relying on one single client, platform, or skill.",
+          "ja": "資産だけでなくキャリアにも応用し、相関の低い資産配分に加え、単一の顧客やプラットフォームに依存しない柱を持とう。",
+          "ko": "돈뿐 아니라 커리어에도 적용하라. 상관관계가 낮은 자산으로 나누고, 단일 거래처·단일 플랫폼·단일 기술에 생계를 몰지 마라."
+        },
+        "pitfall": {
+          "cn": "买十只同行业股票叫“伪分散”，一跌全跌；而撒胡椒面式过度分散到自己根本看不懂的标的，也只会稀释收益。",
+          "tw": "買十檔同產業股票叫「偽分散」，一跌全跌；而撒胡椒面式過度分散到自己根本看不懂的標的，也只會稀釋收益。",
+          "en": "Owning ten stocks in the same sector is fake diversification—they sink together; spreading blindly into things you don't understand just dilutes focus.",
+          "ja": "同じ業界の銘柄を10社買っても暴落時は共倒れする偽の分散だ。理解できない対象へ闇雲に広げすぎるのも逆効果になる。",
+          "ko": "같은 업종 주식 열 개를 사는 건 함께 떨어지는 가짜 분산이며, 이해도 못 하는 대상에 무작정 쪼개 넣는 것도 수익만 희석한다."
+        },
+        "prompt": {
+          "cn": "无论是收入、资产还是情绪寄托，你现在有没有哪一根“如果断了就彻底崩盘”的单一支柱？",
+          "tw": "無論是收入、資產還是情緒寄託，你現在有沒有哪一根「如果斷了就徹底崩盤」的單一支柱？",
+          "en": "Across your income, savings, or emotional support, where do you currently have a single point of failure that could knock you out?",
+          "ja": "収入・資産・心の支えのいずれかにおいて、「これ一本が折れたら崩れる」という単一依存の柱を抱えてはいないだろうか？",
+          "ko": "수입·자산·정서적 지지 중 '이 기둥 하나가 부러지면 전체가 흔들린다'고 느껴지는 단일 의존 지점이 지금 있는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1457,7 +4232,44 @@
       },
       "id": "sparkly-76",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "刚需思维是穿透营销包装，紧盯“人离了就真难受、真愿掏钱”的高频痛点，用确定性对抗周期波动。",
+          "tw": "剛需思維是穿透行銷包裝，緊盯「人離了就真難受、真願掏錢」的高頻痛點，用確定性對抗週期波動。",
+          "en": "Essential-need thinking cuts past hype to focus on recurring problems people genuinely must solve—anchoring value against market swings.",
+          "ja": "必需ニーズ思考とは流行の包装を剥がし、「なくなると本当に困って対価を払う」確かな需要に軸足を置いて景気変動に耐える発想だ。",
+          "ko": "필수 수요 사고는 화려한 포장을 걷어내고 '없으면 정말 불편해 기꺼이 지갑을 여는' 확실한 문제에 집중해 경기 변동을 버티는 관점이다."
+        },
+        "origin": {
+          "cn": "源于经济学需求价格弹性与价值投资护城河理论：越贴近底层生存与效率刚需，经济下行时越抗跌。",
+          "tw": "源於經濟學需求價格彈性與價值投資護城河理論：越貼近底層生存與效率剛需，經濟下行時越抗跌。",
+          "en": "Grounded in price elasticity of demand and value investing: essentials retain pricing power even when budgets tighten.",
+          "ja": "経済学の需要の価格弾力性やバリュー投資の理論に根ざし、生活や業務の基盤に近いほど不況下でも需要が底堅い。",
+          "ko": "경제학의 수요 가격탄력성과 가치투자 이론에 뿌리를 두며, 생존과 핵심 효율에 가까울수록 불황에도 수요가 단단하다."
+        },
+        "practice": {
+          "cn": "选项目、挑职业或做产品前，问一句：如果明天客户预算砍半，他会先砍掉你，还是必须留下你？",
+          "tw": "選專案、挑職業或做產品前，問一句：如果明天客戶預算砍半，他會先砍掉你，還是必須留下你？",
+          "en": "Before picking a product, job, or investment, ask: if the customer's budget gets cut in half tomorrow, are you cut first or kept last?",
+          "ja": "事業・職種・投資先を選ぶ前に「明日予算が半減したとき、真っ先に削られる側か、最後まで残る側か」を問いかけよう。",
+          "ko": "사업·직무·투자처를 고르기 전 스스로 물어보라. 내일 고객 예산이 반토막 나면 가장 먼저 잘릴 것인가, 끝까지 남을 것인가?"
+        },
+        "pitfall": {
+          "cn": "别把“行业必需”直接等同于“随便投就能赚”——刚需赛道往往竞争最惨烈，没壁垒、买贵了一样会亏钱。",
+          "tw": "別把「產業必需」直接等同於「隨便投就能賺」——剛需賽道往往競爭最慘烈，沒壁壘、買貴了一样會虧錢。",
+          "en": "An essential industry isn't an automatic goldmine; essentials draw fierce competition, and overpaying or lacking a moat still loses money.",
+          "ja": "必需産業だから必ず儲かるとは限らない。定番分野ほど競争は激しく、優位性がなかったり高値掴みすれば普通に損をする。",
+          "ko": "필수 산업이라고 무조건 돈을 버는 것은 아니다. 필수 영역일수록 경쟁이 치열해, 해자가 없거나 비싸게 사면 똑같이 손해를 본다."
+        },
+        "prompt": {
+          "cn": "你现在花最多时间打磨的产品或技能，对付费方来说是“锦上添花的甜点”，还是“非买不可的止痛药”？",
+          "tw": "你現在花最多時間打磨的產品或技能，對付費方來說是「錦上添花的甜點」，還是「非買不可的止痛藥」？",
+          "en": "For the people who pay you, is the product or skill you spend most time on a 'nice-to-have vitamin' or a 'must-have painkiller'?",
+          "ja": "あなたが今いちばん時間を注いでいるスキルや商品は、買い手にとって「あれば嬉しい装飾」か「なくては困る鎮痛剤」か？",
+          "ko": "지금 당신이 가장 공들이는 상품이나 역량은 돈을 내는 상대에게 '있으면 좋은 디저트'인가, '꼭 필요한 진통제'인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1476,7 +4288,44 @@
       },
       "id": "sparkly-77",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "止损思维是在入场前就写死“错到哪一步必须认赔离场”，不让一次判断失误把你拖进不可逆的深渊。",
+          "tw": "止損思維是在入場前就寫死「錯到哪一步必須認賠離場」，不讓一次判斷失誤把你拖進不可逆的深淵。",
+          "en": "Stop-loss thinking sets your exit line before emotions take over, ensuring one bad call never turns into a ruinous spiral.",
+          "ja": "損切り思考とは参入前に「ここまで外れたら撤退する」線を決め、一度の判断ミスで致命傷を負うのを防ぐ規律だ。",
+          "ko": "손절 사고는 감정이 개입하기 전에 '여기까지 틀리면 빠져나온다'는 기준선을 미리 정해, 한 번의 오판이 치명타로 번지는 것을 막는 규율이다."
+        },
+        "origin": {
+          "cn": "源自金融风控与行为经济学对“沉没成本谬误”及“损失厌恶”的对抗——人天生讨厌确认亏损，反而越套越深。",
+          "tw": "源自金融風控與行為經濟學對「沉沒成本謬誤」及「損失厭惡」的對抗——人天生討厭確認虧損，反而越套越深。",
+          "en": "Rooted in risk management and behavioral economics' fight against sunk-cost fallacy and loss aversion.",
+          "ja": "金融リスク管理と行動経済学のサンクコスト効果・損失回避への対策から生まれ、損を確定したくない心理に歯止めを掛ける。",
+          "ko": "금융 리스크 관리와 행동경제학의 매몰 비용 오류·손실 회피 연구에서 비롯되어, 손실을 인정하기 싫어 더 깊이 빠지는 심리를 제어한다."
+        },
+        "practice": {
+          "cn": "不只用于投资，也用于耗人的项目和关系：提前写好退出条件（时间、金额或底线），触发就按纪律执行。",
+          "tw": "不只用於投資，也用於耗人的專案和關係：提前寫好退出條件（時間、金額或底線），觸發就按紀律執行。",
+          "en": "Use it beyond stocks—for projects, jobs, and draining commitments: write your kill criteria in advance and execute when triggered.",
+          "ja": "投資だけでなく仕事や人間関係でも「撤退条件（期間・金額・限界線）」を事前に紙へ書き、条件に触れたら機械的に引こう。",
+          "ko": "투자뿐 아니라 소모적인 프로젝트나 관계에도 적용하라. 시간·비용·한계선의 철수 기준을 미리 적어 두고 도달하면 원칙대로 멈춰라."
+        },
+        "pitfall": {
+          "cn": "把毫无耐心的频繁割肉、一遇正常波动就慌忙离场当止损，只会反复交手续费和错失真正该拿住的长期价值。",
+          "tw": "把毫無耐心的頻繁割肉、一遇正常波動就慌忙離場當止損，只會反覆交手續費和錯失真正該拿住的長期價值。",
+          "en": "Panic-selling at every normal dip isn't stop-loss discipline—it's whipsawing yourself out of sound long-term bets.",
+          "ja": "通常の値動きに怯えてすぐ投げ出すのは損切りではなく狼狽売りだ。根拠が崩れた時と単なる揺れを混同してはならない。",
+          "ko": "정상적인 흔들림에도 겁먹고 수시로 털고 나오는 건 손절이 아니라 뇌동매매다. 전제가 무너진 것과 일시적 변동을 구분하라."
+        },
+        "prompt": {
+          "cn": "此刻你手里还在硬撑的一笔投入、一个项目或一段消耗，如果今天是重新选择，你还会再进场吗？",
+          "tw": "此刻你手裡還在硬撐的一筆投入、一個專案或一段消耗，如果今天是重新選擇，你還會再進場嗎？",
+          "en": "Look at one investment, project, or commitment you're still clinging to—if you were starting fresh today, would you enter it again?",
+          "ja": "今あなたが意地で持ち続けている投資や案件、人間関係を、もし今日ゼロから選び直すとしたらもう一度入るだろうか？",
+          "ko": "지금 억지로 버티고 있는 투자·프로젝트·관계 중, 오늘 백지에서 다시 선택한다면 과연 다시 들어갈 것인가?"
+        }
+      }
     },
     {
       "title": {
@@ -1495,7 +4344,44 @@
       },
       "id": "sparkly-78",
       "baguaType": "gen",
-      "realm": "earth"
+      "realm": "earth",
+      "reading": {
+        "meaning": {
+          "cn": "杠杆警惕是看清借债的双向放大效应：顺风时它把收益翻倍，逆风时它把本该扛过去的波动变成直接清零。",
+          "tw": "槓桿警惕是看清借債的雙向放大效應：順風時它把收益翻倍，逆風時它把本該扛過去的波動變成直接清零。",
+          "en": "Leverage caution respects debt's two-way amplifier: it doubles gains in calm weather, but turns survivable dips into instant wipeouts.",
+          "ja": "レバレッジ警戒とは借金の両刃の性質を直視することだ。追い風では利益を倍増させるが、逆風では耐えられる揺れを破綻に変える。",
+          "ko": "레버리지 경계는 빚의 양면성을 직시하는 태도다. 순풍에선 수익을 키우지만 역풍에선 충분히 버틸 변동성마저 즉시 파산으로 바꾼다."
+        },
+        "origin": {
+          "cn": "巴菲特与芒格反复告诫：聪明人破产最常见的方式就是加杠杆，因为任何数字乘以零结果都是零。",
+          "tw": "巴菲特與蒙格反覆告誡：聰明人破產最常見的方式就是加槓桿，因為任何數字乘以零結果都是零。",
+          "en": "Warren Buffett and Charlie Munger's perennial warning: leverage is how smart people go broke—anything multiplied by zero equals zero.",
+          "ja": "バフェットとマンガーが「賢い人が破産する一番の原因はレバレッジだ」と戒める通り、何を掛けても一度ゼロになれば終わりだ。",
+          "ko": "워런 버핏과 찰리 멍거가 거듭 경고했듯 똑똑한 사람이 망하는 가장 흔한 길은 레버리지다. 어떤 숫자든 0을 곱하면 0이 된다."
+        },
+        "practice": {
+          "cn": "做大额借贷或融资决策前，先按“收入腰斩+市场跌三成”做压力测试，确保最坏情况也不至于被迫贱卖底牌。",
+          "tw": "做大額借貸或融資決策前，先按「收入腰斬+市場跌三成」做壓力測試，確保最壞情況也不至於被迫賤賣底牌。",
+          "en": "Before taking on debt or margin, stress-test for 'income halved plus a 30% drop' to ensure you're never forced to liquidate at the bottom.",
+          "ja": "借入や信用取引の前に「収入半減＋相場3割下落」でストレステストを行い、最悪時でも強制売却に追い込まれない水準に抑えよう。",
+          "ko": "큰 대출이나 빚투를 결정하기 전 '소득 반토막 + 시장 30% 하락' 시나리오로 스트레스 테스트를 해, 바닥에서 강제 청산되지 않을 선만 지켜라."
+        },
+        "pitfall": {
+          "cn": "别把一切杠杆一棍子打死：纳瓦尔区分过资金杠杆与代码、内容等“无许可杠杆”，真正危险的是赔不起的债务杠杆。",
+          "tw": "別把一切槓桿一棍子打死：納瓦爾區分過資金槓桿與程式碼、內容等「無許可槓桿」，真正危險的是賠不起的債務槓桿。",
+          "en": "Don't lump all leverage together: Naval distinguishes risky debt leverage from permissionless leverage like code and media that can't bankrupt you.",
+          "ja": "あらゆるレバレッジを悪と決めつける必要はない。危険なのは破産を招く借金レバレッジであり、コードや発信のレバレッジは別物だ。",
+          "ko": "모든 레버리지를 한데 묶어 피할 필요는 없다. 위험한 것은 파산을 부르는 부채 레버리지이며, 코드·콘텐츠 같은 무허가 레버리지는 다르다."
+        },
+        "prompt": {
+          "cn": "你目前背负的财务账单、时间承诺或人情债里，有没有哪一项一旦遇到意外就会让你瞬间失去回旋余地？",
+          "tw": "你目前背負的財務帳單、時間承諾或人情債裡，有沒有哪一項一旦遇到意外就會讓你瞬間失去迴旋餘地？",
+          "en": "Among your current financial obligations or overbooked commitments, which one leaves you zero margin if one unexpected shock hits?",
+          "ja": "今あなたが背負っているローンや過密な約束のうち、想定外の出来事が一つ起きただけで身動きが取れなくなるものはあるだろうか？",
+          "ko": "지금 짊어진 금융 부채나 과도한 일정 약속 중, 예상치 못한 변수 하나만 터져도 곧장 숨통이 막힐 만한 위험 요소는 없는가?"
+        }
+      }
     },
     {
       "title": {
@@ -1514,7 +4400,44 @@
       },
       "id": "sparkly-79",
       "baguaType": "dui",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "IP思维是把你一次次交付的信任、审美和独特解法沉淀成可识别的“活招牌”，让好口碑替你持续获客。",
+          "tw": "IP思維是把你一次次交付的信任、審美和獨特解法沉澱成可識別的「活招牌」，讓好口碑替你持續獲客。",
+          "en": "IP thinking distills your recurring craft, point of view, and trust into a recognizable signature that keeps attracting demand.",
+          "ja": "IP思考とは積み上げた信頼・美意識・独自の解法を「あの人・あのブランド」と想起される看板へ結晶化し、選ばれ続ける資産にすることだ。",
+          "ko": "IP 사고는 반복해 증명한 신뢰·안목·독자적 해법을 누구나 떠올리는 '고유한 간판'으로 축적해, 평판이 스스로 기회를 부르게 만드는 힘이다."
+        },
+        "origin": {
+          "cn": "从知识产权（Intellectual Property）延伸至现代品牌与个人超级个体时代：信任溢价本质是降低他人选择成本。",
+          "tw": "從智慧財產權（Intellectual Property）延伸至現代品牌與個人超級個體時代：信任溢價本質是降低他人選擇成本。",
+          "en": "Evolved from Intellectual Property into modern brand building: a trusted signature earns a premium because it lowers buyers' search cost.",
+          "ja": "知的財産（IP）から現代のブランド・個人発信戦略へ広がり、信頼の看板は相手の選択コストを下げるからこそ価値を生む。",
+          "ko": "지식재산권(IP)에서 현대 브랜딩과 개인 브랜드 전략으로 확장되었으며, 신뢰의 간판은 타인의 선택 비용을 낮추기에 프리미엄을 얻는다."
+        },
+        "practice": {
+          "cn": "别只闷头做完就翻篇，把你解决过的代表性难题、方法论和作品固定公开沉淀，让人一提某个领域就立刻想到你。",
+          "tw": "別只悶頭做完就翻篇，把你解決過的代表性難題、方法論和作品固定公開沉澱，讓人一提某個領域就立刻想到你。",
+          "en": "Don't let great work vanish silently; document your signature cases, frameworks, and takeaways in public so one specific topic points straight to you.",
+          "ja": "仕事をやりっ放しにせず、代表的な課題解決の記録や手法を継続的に公開し、「この分野ならあの人」と想起される資産を積もう。",
+          "ko": "좋은 결과를 조용히 묻어두지 말고 대표 사례와 방법론을 꾸준히 공개 기록해, 특정 주제가 나오면 가장 먼저 당신이 떠오르게 하라."
+        },
+        "pitfall": {
+          "cn": "把凹人设、博眼球、追热点当做IP，缺少过硬作品和持续交付托底，流量来得越猛反噬塌房得越快。",
+          "tw": "把凹人設、博眼球、追熱點當做IP，缺少過硬作品和持續交付托底，流量來得越猛反噬塌房得越快。",
+          "en": "Confusing a loud persona or viral stunts with real IP backfires fast—without real craft underneath, attention only speeds up the crash.",
+          "ja": "キャラ作りやバズ狙いだけをIPと勘違いすると危険だ。実力と継続的な価値提供が伴わなければ、注目が速いほど失墜も速い。",
+          "ko": "과장된 캐릭터나 어그로를 IP로 착각하면 위험하다. 탄탄한 실력과 지속적 결과물이 받쳐주지 않으면 관심이 클수록 몰락도 빠르다."
+        },
+        "prompt": {
+          "cn": "如果去掉你现在的公司名和头衔，别人提到哪一个具体问题时，会第一个想起你的名字？",
+          "tw": "如果去掉你現在的公司名和頭銜，別人提到哪一個具體問題時，會第一個想起你的名字？",
+          "en": "Strip away your company name and job title—what specific problem makes people think of your name first?",
+          "ja": "今の会社名や肩書を外したとき、周囲が「この課題なら真っ先に思い浮かべる」あなたの強みは何だろうか？",
+          "ko": "지금의 회사 이름과 직함을 떼어냈을 때, 사람들이 어떤 구체적인 문제를 떠올리면 가장 먼저 당신의 이름을 부를까?"
+        }
+      }
     },
     {
       "title": {
@@ -1533,7 +4456,44 @@
       },
       "id": "sparkly-80",
       "baguaType": "qian",
-      "realm": "human"
+      "realm": "human",
+      "reading": {
+        "meaning": {
+          "cn": "趋势思维是先抬头看清技术、人口与需求的大水流向，再把努力放进顺流航道，用时代势能放大个人勤奋。",
+          "tw": "趨勢思維是先抬頭看清技術、人口與需求的大水流向，再把努力放進順流航道，用時代勢能放大個人勤奮。",
+          "en": "Trend thinking looks up to read the major currents of tech, demographics, and demand—placing your effort where the tide multiplies it.",
+          "ja": "トレンド思考とは技術・人口・需要の大きな潮流を先に見極め、努力を追い風の航路へ投じて時代の勢いを味方につける視点だ。",
+          "ko": "트렌드 사고는 기술·인구·수요의 큰 물줄기를 먼저 읽고, 나의 노력을 순풍이 부는 항로에 배치해 시대의 힘으로 성과를 키우는 관점이다."
+        },
+        "origin": {
+          "cn": "契合《孙子兵法》“任势”思想与商业周期研究：逆着结构性大潮划桨，再拼命也常常事倍功半。",
+          "tw": "契合《孫子兵法》「任勢」思想與商業週期研究：逆著結構性大潮划槳，再拚命也常常事倍功半。",
+          "en": "Echoes Sun Tzu's concept of strategic momentum (Shi) and business-cycle studies: rowing against structural tides exhausts even the strongest.",
+          "ja": "『孫子』の「勢」の思想や産業サイクル研究に通じ、構造的な逆風に逆らって漕いでも労力ばかり消耗しやすいことを示す。",
+          "ko": "『손자병법』의 '세(勢)' 사상과 산업 주기 연구에 잇닿아 있으며, 구조적 역류를 거슬러 노를 저으면 애를 써도 성과가 작다는 원리다."
+        },
+        "practice": {
+          "cn": "每半年做一次“电梯体检”：看看你所在行业的人才、资本和年轻用户是在持续涌入还是加速撤离，提前微调站位。",
+          "tw": "每半年做一次「電梯體檢」：看看你所在產業的人才、資本和年輕用戶是在持續湧入還是加速撤離，提前微調站位。",
+          "en": "Run a semi-annual 'escalator check': are top talent, capital, and younger users flowing into your space or quietly leaving? Adjust early.",
+          "ja": "半年に一度、自分の業界へ優秀な人材・資金・若い顧客が流入しているか流出しているかを点検し、早めに立ち位置を微調整しよう。",
+          "ko": "반년마다 내 분야로 인재·자본·젊은 사용자가 들어오고 있는지 빠져나가고 있는지 점검하고, 늦기 전에 포지션을 미세 조정하라."
+        },
+        "pitfall": {
+          "cn": "把短期泡沫和热搜风口当长期趋势，看啥火就半年换一次赛道，结果每次都在高点接盘、还没扎根就散场。",
+          "tw": "把短期泡沫和熱搜風口當長期趨勢，看啥火就半年換一次賽道，結果每次都在高點接盤、還沒紮根就散場。",
+          "en": "Mistaking short-lived hype cycles for structural trends makes you chase peaks every six months—always arriving late and never compounding.",
+          "ja": "一過性のバブルや流行を長期トレンドと誤認して半年ごとに乗り換えれば、毎回高値掴みで根付く前に終わってしまう。",
+          "ko": "단기 거품과 유행을 장기 트렌드로 착각해 반년마다 갈아타면 매번 꼭대기에서 진입하고 뿌리도 내리기 전에 끝나버린다."
+        },
+        "prompt": {
+          "cn": "你现在每天拼命划桨的这艘船，所处的赛道大水流是在推着你往前走，还是正悄悄往后退？",
+          "tw": "你現在每天拚命划槳的這艘船，所處的賽道大水流是在推著你往前走，還是正悄悄往後退？",
+          "en": "In the lane where you're rowing hardest every day right now, is the underlying current pushing you forward—or quietly pulling you back?",
+          "ja": "今あなたが毎日必死に漕いでいるその船の航路は、大きな潮流に背中を押されているか、それとも静かに逆流しているか？",
+          "ko": "지금 매일 온 힘을 다해 노를 젓고 있는 이 영역의 큰 물살은 당신을 앞으로 밀어주고 있는가, 아니면 조용히 뒤로 끌어당기고 있는가?"
+        }
+      }
     }
   ]
 }

@@ -2,5 +2,45 @@
     {
         "id": "mao",
         "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/mao.json"
+    },
+    {
+        "id": "daodejing",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/daodejing.json"
+    },
+    {
+        "id": "lunyu",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/lunyu.json"
+    },
+    {
+        "id": "zhuangzi",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/zhuangzi.json"
+    },
+    {
+        "id": "yijing",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/yijing.json"
+    },
+    {
+        "id": "yangming",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/yangming.json"
+    },
+    {
+        "id": "sunzi",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/sunzi.json"
+    },
+    {
+        "id": "zengguofan",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/zengguofan.json"
+    },
+    {
+        "id": "caigentan",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/caigentan.json"
+    },
+    {
+        "id": "stoic",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/stoic.json"
+    },
+    {
+        "id": "modern_wisdom",
+        "url": "https://raw.githubusercontent.com/xue160709/Sparkly/main/modern_wisdom.json"
     }
 ]
